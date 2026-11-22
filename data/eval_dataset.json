@@ -1,0 +1,2402 @@
+[
+    {
+        "id": "Q1",
+        "type": "Chỉ định",
+        "question": "Thuốc Paracetamol có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Paracetamol",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "paracetamol"
+        ]
+    },
+    {
+        "id": "Q2",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Paracetamol như thế nào là hợp lý?",
+        "drug_entity": "Paracetamol",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "paracetamol"
+        ]
+    },
+    {
+        "id": "Q3",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Paracetamol mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Paracetamol",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "paracetamol"
+        ]
+    },
+    {
+        "id": "Q4",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Paracetamol?",
+        "drug_entity": "Paracetamol",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "paracetamol"
+        ]
+    },
+    {
+        "id": "Q5",
+        "type": "Tương tác thuốc",
+        "question": "Uống Paracetamol có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Paracetamol",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "paracetamol"
+        ]
+    },
+    {
+        "id": "Q6",
+        "type": "Chỉ định",
+        "question": "Thuốc Ibuprofen có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Ibuprofen",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "ibuprofen"
+        ]
+    },
+    {
+        "id": "Q7",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Ibuprofen như thế nào là hợp lý?",
+        "drug_entity": "Ibuprofen",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "ibuprofen"
+        ]
+    },
+    {
+        "id": "Q8",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Ibuprofen mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Ibuprofen",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "ibuprofen"
+        ]
+    },
+    {
+        "id": "Q9",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Ibuprofen?",
+        "drug_entity": "Ibuprofen",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "ibuprofen"
+        ]
+    },
+    {
+        "id": "Q10",
+        "type": "Tương tác thuốc",
+        "question": "Uống Ibuprofen có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Ibuprofen",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "ibuprofen"
+        ]
+    },
+    {
+        "id": "Q11",
+        "type": "Chỉ định",
+        "question": "Thuốc Amoxicillin có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Amoxicillin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "amoxicillin"
+        ]
+    },
+    {
+        "id": "Q12",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Amoxicillin như thế nào là hợp lý?",
+        "drug_entity": "Amoxicillin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "amoxicillin"
+        ]
+    },
+    {
+        "id": "Q13",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Amoxicillin mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Amoxicillin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "amoxicillin"
+        ]
+    },
+    {
+        "id": "Q14",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Amoxicillin?",
+        "drug_entity": "Amoxicillin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "amoxicillin"
+        ]
+    },
+    {
+        "id": "Q15",
+        "type": "Tương tác thuốc",
+        "question": "Uống Amoxicillin có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Amoxicillin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "amoxicillin"
+        ]
+    },
+    {
+        "id": "Q16",
+        "type": "Chỉ định",
+        "question": "Thuốc Omeprazole có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Omeprazole",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "omeprazole"
+        ]
+    },
+    {
+        "id": "Q17",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Omeprazole như thế nào là hợp lý?",
+        "drug_entity": "Omeprazole",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "omeprazole"
+        ]
+    },
+    {
+        "id": "Q18",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Omeprazole mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Omeprazole",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "omeprazole"
+        ]
+    },
+    {
+        "id": "Q19",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Omeprazole?",
+        "drug_entity": "Omeprazole",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "omeprazole"
+        ]
+    },
+    {
+        "id": "Q20",
+        "type": "Tương tác thuốc",
+        "question": "Uống Omeprazole có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Omeprazole",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "omeprazole"
+        ]
+    },
+    {
+        "id": "Q21",
+        "type": "Chỉ định",
+        "question": "Thuốc Metformin có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Metformin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "metformin"
+        ]
+    },
+    {
+        "id": "Q22",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Metformin như thế nào là hợp lý?",
+        "drug_entity": "Metformin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "metformin"
+        ]
+    },
+    {
+        "id": "Q23",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Metformin mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Metformin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "metformin"
+        ]
+    },
+    {
+        "id": "Q24",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Metformin?",
+        "drug_entity": "Metformin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "metformin"
+        ]
+    },
+    {
+        "id": "Q25",
+        "type": "Tương tác thuốc",
+        "question": "Uống Metformin có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Metformin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "metformin"
+        ]
+    },
+    {
+        "id": "Q26",
+        "type": "Chỉ định",
+        "question": "Thuốc Amlodipine có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Amlodipine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "amlodipine"
+        ]
+    },
+    {
+        "id": "Q27",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Amlodipine như thế nào là hợp lý?",
+        "drug_entity": "Amlodipine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "amlodipine"
+        ]
+    },
+    {
+        "id": "Q28",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Amlodipine mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Amlodipine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "amlodipine"
+        ]
+    },
+    {
+        "id": "Q29",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Amlodipine?",
+        "drug_entity": "Amlodipine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "amlodipine"
+        ]
+    },
+    {
+        "id": "Q30",
+        "type": "Tương tác thuốc",
+        "question": "Uống Amlodipine có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Amlodipine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "amlodipine"
+        ]
+    },
+    {
+        "id": "Q31",
+        "type": "Chỉ định",
+        "question": "Thuốc Losartan có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Losartan",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "losartan"
+        ]
+    },
+    {
+        "id": "Q32",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Losartan như thế nào là hợp lý?",
+        "drug_entity": "Losartan",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "losartan"
+        ]
+    },
+    {
+        "id": "Q33",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Losartan mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Losartan",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "losartan"
+        ]
+    },
+    {
+        "id": "Q34",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Losartan?",
+        "drug_entity": "Losartan",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "losartan"
+        ]
+    },
+    {
+        "id": "Q35",
+        "type": "Tương tác thuốc",
+        "question": "Uống Losartan có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Losartan",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "losartan"
+        ]
+    },
+    {
+        "id": "Q36",
+        "type": "Chỉ định",
+        "question": "Thuốc Atorvastatin có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Atorvastatin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "atorvastatin"
+        ]
+    },
+    {
+        "id": "Q37",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Atorvastatin như thế nào là hợp lý?",
+        "drug_entity": "Atorvastatin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "atorvastatin"
+        ]
+    },
+    {
+        "id": "Q38",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Atorvastatin mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Atorvastatin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "atorvastatin"
+        ]
+    },
+    {
+        "id": "Q39",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Atorvastatin?",
+        "drug_entity": "Atorvastatin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "atorvastatin"
+        ]
+    },
+    {
+        "id": "Q40",
+        "type": "Tương tác thuốc",
+        "question": "Uống Atorvastatin có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Atorvastatin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "atorvastatin"
+        ]
+    },
+    {
+        "id": "Q41",
+        "type": "Chỉ định",
+        "question": "Thuốc Aspirin có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Aspirin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "aspirin"
+        ]
+    },
+    {
+        "id": "Q42",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Aspirin như thế nào là hợp lý?",
+        "drug_entity": "Aspirin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "aspirin"
+        ]
+    },
+    {
+        "id": "Q43",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Aspirin mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Aspirin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "aspirin"
+        ]
+    },
+    {
+        "id": "Q44",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Aspirin?",
+        "drug_entity": "Aspirin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "aspirin"
+        ]
+    },
+    {
+        "id": "Q45",
+        "type": "Tương tác thuốc",
+        "question": "Uống Aspirin có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Aspirin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "aspirin"
+        ]
+    },
+    {
+        "id": "Q46",
+        "type": "Chỉ định",
+        "question": "Thuốc Clopidogrel có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Clopidogrel",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "clopidogrel"
+        ]
+    },
+    {
+        "id": "Q47",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Clopidogrel như thế nào là hợp lý?",
+        "drug_entity": "Clopidogrel",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "clopidogrel"
+        ]
+    },
+    {
+        "id": "Q48",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Clopidogrel mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Clopidogrel",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "clopidogrel"
+        ]
+    },
+    {
+        "id": "Q49",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Clopidogrel?",
+        "drug_entity": "Clopidogrel",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "clopidogrel"
+        ]
+    },
+    {
+        "id": "Q50",
+        "type": "Tương tác thuốc",
+        "question": "Uống Clopidogrel có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Clopidogrel",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "clopidogrel"
+        ]
+    },
+    {
+        "id": "Q51",
+        "type": "Chỉ định",
+        "question": "Thuốc Azithromycin có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Azithromycin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "azithromycin"
+        ]
+    },
+    {
+        "id": "Q52",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Azithromycin như thế nào là hợp lý?",
+        "drug_entity": "Azithromycin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "azithromycin"
+        ]
+    },
+    {
+        "id": "Q53",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Azithromycin mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Azithromycin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "azithromycin"
+        ]
+    },
+    {
+        "id": "Q54",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Azithromycin?",
+        "drug_entity": "Azithromycin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "azithromycin"
+        ]
+    },
+    {
+        "id": "Q55",
+        "type": "Tương tác thuốc",
+        "question": "Uống Azithromycin có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Azithromycin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "azithromycin"
+        ]
+    },
+    {
+        "id": "Q56",
+        "type": "Chỉ định",
+        "question": "Thuốc Ciprofloxacin có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Ciprofloxacin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "ciprofloxacin"
+        ]
+    },
+    {
+        "id": "Q57",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Ciprofloxacin như thế nào là hợp lý?",
+        "drug_entity": "Ciprofloxacin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "ciprofloxacin"
+        ]
+    },
+    {
+        "id": "Q58",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Ciprofloxacin mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Ciprofloxacin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "ciprofloxacin"
+        ]
+    },
+    {
+        "id": "Q59",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Ciprofloxacin?",
+        "drug_entity": "Ciprofloxacin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "ciprofloxacin"
+        ]
+    },
+    {
+        "id": "Q60",
+        "type": "Tương tác thuốc",
+        "question": "Uống Ciprofloxacin có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Ciprofloxacin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "ciprofloxacin"
+        ]
+    },
+    {
+        "id": "Q61",
+        "type": "Chỉ định",
+        "question": "Thuốc Levofloxacin có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Levofloxacin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "levofloxacin"
+        ]
+    },
+    {
+        "id": "Q62",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Levofloxacin như thế nào là hợp lý?",
+        "drug_entity": "Levofloxacin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "levofloxacin"
+        ]
+    },
+    {
+        "id": "Q63",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Levofloxacin mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Levofloxacin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "levofloxacin"
+        ]
+    },
+    {
+        "id": "Q64",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Levofloxacin?",
+        "drug_entity": "Levofloxacin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "levofloxacin"
+        ]
+    },
+    {
+        "id": "Q65",
+        "type": "Tương tác thuốc",
+        "question": "Uống Levofloxacin có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Levofloxacin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "levofloxacin"
+        ]
+    },
+    {
+        "id": "Q66",
+        "type": "Chỉ định",
+        "question": "Thuốc Ceftriaxone có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Ceftriaxone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "ceftriaxone"
+        ]
+    },
+    {
+        "id": "Q67",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Ceftriaxone như thế nào là hợp lý?",
+        "drug_entity": "Ceftriaxone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "ceftriaxone"
+        ]
+    },
+    {
+        "id": "Q68",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Ceftriaxone mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Ceftriaxone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "ceftriaxone"
+        ]
+    },
+    {
+        "id": "Q69",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Ceftriaxone?",
+        "drug_entity": "Ceftriaxone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "ceftriaxone"
+        ]
+    },
+    {
+        "id": "Q70",
+        "type": "Tương tác thuốc",
+        "question": "Uống Ceftriaxone có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Ceftriaxone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "ceftriaxone"
+        ]
+    },
+    {
+        "id": "Q71",
+        "type": "Chỉ định",
+        "question": "Thuốc Cefuroxime có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Cefuroxime",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "cefuroxime"
+        ]
+    },
+    {
+        "id": "Q72",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Cefuroxime như thế nào là hợp lý?",
+        "drug_entity": "Cefuroxime",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "cefuroxime"
+        ]
+    },
+    {
+        "id": "Q73",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Cefuroxime mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Cefuroxime",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "cefuroxime"
+        ]
+    },
+    {
+        "id": "Q74",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Cefuroxime?",
+        "drug_entity": "Cefuroxime",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "cefuroxime"
+        ]
+    },
+    {
+        "id": "Q75",
+        "type": "Tương tác thuốc",
+        "question": "Uống Cefuroxime có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Cefuroxime",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "cefuroxime"
+        ]
+    },
+    {
+        "id": "Q76",
+        "type": "Chỉ định",
+        "question": "Thuốc Pantoprazole có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Pantoprazole",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "pantoprazole"
+        ]
+    },
+    {
+        "id": "Q77",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Pantoprazole như thế nào là hợp lý?",
+        "drug_entity": "Pantoprazole",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "pantoprazole"
+        ]
+    },
+    {
+        "id": "Q78",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Pantoprazole mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Pantoprazole",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "pantoprazole"
+        ]
+    },
+    {
+        "id": "Q79",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Pantoprazole?",
+        "drug_entity": "Pantoprazole",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "pantoprazole"
+        ]
+    },
+    {
+        "id": "Q80",
+        "type": "Tương tác thuốc",
+        "question": "Uống Pantoprazole có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Pantoprazole",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "pantoprazole"
+        ]
+    },
+    {
+        "id": "Q81",
+        "type": "Chỉ định",
+        "question": "Thuốc Esomeprazole có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Esomeprazole",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "esomeprazole"
+        ]
+    },
+    {
+        "id": "Q82",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Esomeprazole như thế nào là hợp lý?",
+        "drug_entity": "Esomeprazole",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "esomeprazole"
+        ]
+    },
+    {
+        "id": "Q83",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Esomeprazole mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Esomeprazole",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "esomeprazole"
+        ]
+    },
+    {
+        "id": "Q84",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Esomeprazole?",
+        "drug_entity": "Esomeprazole",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "esomeprazole"
+        ]
+    },
+    {
+        "id": "Q85",
+        "type": "Tương tác thuốc",
+        "question": "Uống Esomeprazole có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Esomeprazole",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "esomeprazole"
+        ]
+    },
+    {
+        "id": "Q86",
+        "type": "Chỉ định",
+        "question": "Thuốc Gliclazide có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Gliclazide",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "gliclazide"
+        ]
+    },
+    {
+        "id": "Q87",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Gliclazide như thế nào là hợp lý?",
+        "drug_entity": "Gliclazide",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "gliclazide"
+        ]
+    },
+    {
+        "id": "Q88",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Gliclazide mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Gliclazide",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "gliclazide"
+        ]
+    },
+    {
+        "id": "Q89",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Gliclazide?",
+        "drug_entity": "Gliclazide",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "gliclazide"
+        ]
+    },
+    {
+        "id": "Q90",
+        "type": "Tương tác thuốc",
+        "question": "Uống Gliclazide có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Gliclazide",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "gliclazide"
+        ]
+    },
+    {
+        "id": "Q91",
+        "type": "Chỉ định",
+        "question": "Thuốc Sitagliptin có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Sitagliptin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "sitagliptin"
+        ]
+    },
+    {
+        "id": "Q92",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Sitagliptin như thế nào là hợp lý?",
+        "drug_entity": "Sitagliptin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "sitagliptin"
+        ]
+    },
+    {
+        "id": "Q93",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Sitagliptin mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Sitagliptin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "sitagliptin"
+        ]
+    },
+    {
+        "id": "Q94",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Sitagliptin?",
+        "drug_entity": "Sitagliptin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "sitagliptin"
+        ]
+    },
+    {
+        "id": "Q95",
+        "type": "Tương tác thuốc",
+        "question": "Uống Sitagliptin có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Sitagliptin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "sitagliptin"
+        ]
+    },
+    {
+        "id": "Q96",
+        "type": "Chỉ định",
+        "question": "Thuốc Vildagliptin có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Vildagliptin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "vildagliptin"
+        ]
+    },
+    {
+        "id": "Q97",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Vildagliptin như thế nào là hợp lý?",
+        "drug_entity": "Vildagliptin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "vildagliptin"
+        ]
+    },
+    {
+        "id": "Q98",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Vildagliptin mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Vildagliptin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "vildagliptin"
+        ]
+    },
+    {
+        "id": "Q99",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Vildagliptin?",
+        "drug_entity": "Vildagliptin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "vildagliptin"
+        ]
+    },
+    {
+        "id": "Q100",
+        "type": "Tương tác thuốc",
+        "question": "Uống Vildagliptin có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Vildagliptin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "vildagliptin"
+        ]
+    },
+    {
+        "id": "Q101",
+        "type": "Chỉ định",
+        "question": "Thuốc Metoprolol có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Metoprolol",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "metoprolol"
+        ]
+    },
+    {
+        "id": "Q102",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Metoprolol như thế nào là hợp lý?",
+        "drug_entity": "Metoprolol",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "metoprolol"
+        ]
+    },
+    {
+        "id": "Q103",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Metoprolol mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Metoprolol",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "metoprolol"
+        ]
+    },
+    {
+        "id": "Q104",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Metoprolol?",
+        "drug_entity": "Metoprolol",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "metoprolol"
+        ]
+    },
+    {
+        "id": "Q105",
+        "type": "Tương tác thuốc",
+        "question": "Uống Metoprolol có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Metoprolol",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "metoprolol"
+        ]
+    },
+    {
+        "id": "Q106",
+        "type": "Chỉ định",
+        "question": "Thuốc Bisoprolol có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Bisoprolol",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "bisoprolol"
+        ]
+    },
+    {
+        "id": "Q107",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Bisoprolol như thế nào là hợp lý?",
+        "drug_entity": "Bisoprolol",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "bisoprolol"
+        ]
+    },
+    {
+        "id": "Q108",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Bisoprolol mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Bisoprolol",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "bisoprolol"
+        ]
+    },
+    {
+        "id": "Q109",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Bisoprolol?",
+        "drug_entity": "Bisoprolol",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "bisoprolol"
+        ]
+    },
+    {
+        "id": "Q110",
+        "type": "Tương tác thuốc",
+        "question": "Uống Bisoprolol có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Bisoprolol",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "bisoprolol"
+        ]
+    },
+    {
+        "id": "Q111",
+        "type": "Chỉ định",
+        "question": "Thuốc Valsartan có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Valsartan",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "valsartan"
+        ]
+    },
+    {
+        "id": "Q112",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Valsartan như thế nào là hợp lý?",
+        "drug_entity": "Valsartan",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "valsartan"
+        ]
+    },
+    {
+        "id": "Q113",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Valsartan mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Valsartan",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "valsartan"
+        ]
+    },
+    {
+        "id": "Q114",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Valsartan?",
+        "drug_entity": "Valsartan",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "valsartan"
+        ]
+    },
+    {
+        "id": "Q115",
+        "type": "Tương tác thuốc",
+        "question": "Uống Valsartan có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Valsartan",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "valsartan"
+        ]
+    },
+    {
+        "id": "Q116",
+        "type": "Chỉ định",
+        "question": "Thuốc Telmisartan có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Telmisartan",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "telmisartan"
+        ]
+    },
+    {
+        "id": "Q117",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Telmisartan như thế nào là hợp lý?",
+        "drug_entity": "Telmisartan",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "telmisartan"
+        ]
+    },
+    {
+        "id": "Q118",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Telmisartan mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Telmisartan",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "telmisartan"
+        ]
+    },
+    {
+        "id": "Q119",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Telmisartan?",
+        "drug_entity": "Telmisartan",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "telmisartan"
+        ]
+    },
+    {
+        "id": "Q120",
+        "type": "Tương tác thuốc",
+        "question": "Uống Telmisartan có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Telmisartan",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "telmisartan"
+        ]
+    },
+    {
+        "id": "Q121",
+        "type": "Chỉ định",
+        "question": "Thuốc Rosuvastatin có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Rosuvastatin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "rosuvastatin"
+        ]
+    },
+    {
+        "id": "Q122",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Rosuvastatin như thế nào là hợp lý?",
+        "drug_entity": "Rosuvastatin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "rosuvastatin"
+        ]
+    },
+    {
+        "id": "Q123",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Rosuvastatin mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Rosuvastatin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "rosuvastatin"
+        ]
+    },
+    {
+        "id": "Q124",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Rosuvastatin?",
+        "drug_entity": "Rosuvastatin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "rosuvastatin"
+        ]
+    },
+    {
+        "id": "Q125",
+        "type": "Tương tác thuốc",
+        "question": "Uống Rosuvastatin có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Rosuvastatin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "rosuvastatin"
+        ]
+    },
+    {
+        "id": "Q126",
+        "type": "Chỉ định",
+        "question": "Thuốc Simvastatin có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Simvastatin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "simvastatin"
+        ]
+    },
+    {
+        "id": "Q127",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Simvastatin như thế nào là hợp lý?",
+        "drug_entity": "Simvastatin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "simvastatin"
+        ]
+    },
+    {
+        "id": "Q128",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Simvastatin mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Simvastatin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "simvastatin"
+        ]
+    },
+    {
+        "id": "Q129",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Simvastatin?",
+        "drug_entity": "Simvastatin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "simvastatin"
+        ]
+    },
+    {
+        "id": "Q130",
+        "type": "Tương tác thuốc",
+        "question": "Uống Simvastatin có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Simvastatin",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "simvastatin"
+        ]
+    },
+    {
+        "id": "Q131",
+        "type": "Chỉ định",
+        "question": "Thuốc Diclofenac có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Diclofenac",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "diclofenac"
+        ]
+    },
+    {
+        "id": "Q132",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Diclofenac như thế nào là hợp lý?",
+        "drug_entity": "Diclofenac",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "diclofenac"
+        ]
+    },
+    {
+        "id": "Q133",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Diclofenac mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Diclofenac",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "diclofenac"
+        ]
+    },
+    {
+        "id": "Q134",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Diclofenac?",
+        "drug_entity": "Diclofenac",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "diclofenac"
+        ]
+    },
+    {
+        "id": "Q135",
+        "type": "Tương tác thuốc",
+        "question": "Uống Diclofenac có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Diclofenac",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "diclofenac"
+        ]
+    },
+    {
+        "id": "Q136",
+        "type": "Chỉ định",
+        "question": "Thuốc Meloxicam có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Meloxicam",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "meloxicam"
+        ]
+    },
+    {
+        "id": "Q137",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Meloxicam như thế nào là hợp lý?",
+        "drug_entity": "Meloxicam",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "meloxicam"
+        ]
+    },
+    {
+        "id": "Q138",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Meloxicam mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Meloxicam",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "meloxicam"
+        ]
+    },
+    {
+        "id": "Q139",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Meloxicam?",
+        "drug_entity": "Meloxicam",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "meloxicam"
+        ]
+    },
+    {
+        "id": "Q140",
+        "type": "Tương tác thuốc",
+        "question": "Uống Meloxicam có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Meloxicam",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "meloxicam"
+        ]
+    },
+    {
+        "id": "Q141",
+        "type": "Chỉ định",
+        "question": "Thuốc Celecoxib có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Celecoxib",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "celecoxib"
+        ]
+    },
+    {
+        "id": "Q142",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Celecoxib như thế nào là hợp lý?",
+        "drug_entity": "Celecoxib",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "celecoxib"
+        ]
+    },
+    {
+        "id": "Q143",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Celecoxib mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Celecoxib",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "celecoxib"
+        ]
+    },
+    {
+        "id": "Q144",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Celecoxib?",
+        "drug_entity": "Celecoxib",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "celecoxib"
+        ]
+    },
+    {
+        "id": "Q145",
+        "type": "Tương tác thuốc",
+        "question": "Uống Celecoxib có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Celecoxib",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "celecoxib"
+        ]
+    },
+    {
+        "id": "Q146",
+        "type": "Chỉ định",
+        "question": "Thuốc Prednisolone có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Prednisolone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "prednisolone"
+        ]
+    },
+    {
+        "id": "Q147",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Prednisolone như thế nào là hợp lý?",
+        "drug_entity": "Prednisolone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "prednisolone"
+        ]
+    },
+    {
+        "id": "Q148",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Prednisolone mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Prednisolone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "prednisolone"
+        ]
+    },
+    {
+        "id": "Q149",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Prednisolone?",
+        "drug_entity": "Prednisolone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "prednisolone"
+        ]
+    },
+    {
+        "id": "Q150",
+        "type": "Tương tác thuốc",
+        "question": "Uống Prednisolone có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Prednisolone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "prednisolone"
+        ]
+    },
+    {
+        "id": "Q151",
+        "type": "Chỉ định",
+        "question": "Thuốc Methylprednisolone có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Methylprednisolone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "methylprednisolone"
+        ]
+    },
+    {
+        "id": "Q152",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Methylprednisolone như thế nào là hợp lý?",
+        "drug_entity": "Methylprednisolone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "methylprednisolone"
+        ]
+    },
+    {
+        "id": "Q153",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Methylprednisolone mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Methylprednisolone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "methylprednisolone"
+        ]
+    },
+    {
+        "id": "Q154",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Methylprednisolone?",
+        "drug_entity": "Methylprednisolone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "methylprednisolone"
+        ]
+    },
+    {
+        "id": "Q155",
+        "type": "Tương tác thuốc",
+        "question": "Uống Methylprednisolone có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Methylprednisolone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "methylprednisolone"
+        ]
+    },
+    {
+        "id": "Q156",
+        "type": "Chỉ định",
+        "question": "Thuốc Dexamethasone có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Dexamethasone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "dexamethasone"
+        ]
+    },
+    {
+        "id": "Q157",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Dexamethasone như thế nào là hợp lý?",
+        "drug_entity": "Dexamethasone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "dexamethasone"
+        ]
+    },
+    {
+        "id": "Q158",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Dexamethasone mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Dexamethasone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "dexamethasone"
+        ]
+    },
+    {
+        "id": "Q159",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Dexamethasone?",
+        "drug_entity": "Dexamethasone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "dexamethasone"
+        ]
+    },
+    {
+        "id": "Q160",
+        "type": "Tương tác thuốc",
+        "question": "Uống Dexamethasone có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Dexamethasone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "dexamethasone"
+        ]
+    },
+    {
+        "id": "Q161",
+        "type": "Chỉ định",
+        "question": "Thuốc Salbutamol có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Salbutamol",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "salbutamol"
+        ]
+    },
+    {
+        "id": "Q162",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Salbutamol như thế nào là hợp lý?",
+        "drug_entity": "Salbutamol",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "salbutamol"
+        ]
+    },
+    {
+        "id": "Q163",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Salbutamol mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Salbutamol",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "salbutamol"
+        ]
+    },
+    {
+        "id": "Q164",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Salbutamol?",
+        "drug_entity": "Salbutamol",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "salbutamol"
+        ]
+    },
+    {
+        "id": "Q165",
+        "type": "Tương tác thuốc",
+        "question": "Uống Salbutamol có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Salbutamol",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "salbutamol"
+        ]
+    },
+    {
+        "id": "Q166",
+        "type": "Chỉ định",
+        "question": "Thuốc Budesonide có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Budesonide",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "budesonide"
+        ]
+    },
+    {
+        "id": "Q167",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Budesonide như thế nào là hợp lý?",
+        "drug_entity": "Budesonide",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "budesonide"
+        ]
+    },
+    {
+        "id": "Q168",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Budesonide mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Budesonide",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "budesonide"
+        ]
+    },
+    {
+        "id": "Q169",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Budesonide?",
+        "drug_entity": "Budesonide",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "budesonide"
+        ]
+    },
+    {
+        "id": "Q170",
+        "type": "Tương tác thuốc",
+        "question": "Uống Budesonide có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Budesonide",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "budesonide"
+        ]
+    },
+    {
+        "id": "Q171",
+        "type": "Chỉ định",
+        "question": "Thuốc Fluticasone có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Fluticasone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "fluticasone"
+        ]
+    },
+    {
+        "id": "Q172",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Fluticasone như thế nào là hợp lý?",
+        "drug_entity": "Fluticasone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "fluticasone"
+        ]
+    },
+    {
+        "id": "Q173",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Fluticasone mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Fluticasone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "fluticasone"
+        ]
+    },
+    {
+        "id": "Q174",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Fluticasone?",
+        "drug_entity": "Fluticasone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "fluticasone"
+        ]
+    },
+    {
+        "id": "Q175",
+        "type": "Tương tác thuốc",
+        "question": "Uống Fluticasone có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Fluticasone",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "fluticasone"
+        ]
+    },
+    {
+        "id": "Q176",
+        "type": "Chỉ định",
+        "question": "Thuốc Montelukast có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Montelukast",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "montelukast"
+        ]
+    },
+    {
+        "id": "Q177",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Montelukast như thế nào là hợp lý?",
+        "drug_entity": "Montelukast",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "montelukast"
+        ]
+    },
+    {
+        "id": "Q178",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Montelukast mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Montelukast",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "montelukast"
+        ]
+    },
+    {
+        "id": "Q179",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Montelukast?",
+        "drug_entity": "Montelukast",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "montelukast"
+        ]
+    },
+    {
+        "id": "Q180",
+        "type": "Tương tác thuốc",
+        "question": "Uống Montelukast có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Montelukast",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "montelukast"
+        ]
+    },
+    {
+        "id": "Q181",
+        "type": "Chỉ định",
+        "question": "Thuốc Cetirizine có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Cetirizine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "cetirizine"
+        ]
+    },
+    {
+        "id": "Q182",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Cetirizine như thế nào là hợp lý?",
+        "drug_entity": "Cetirizine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "cetirizine"
+        ]
+    },
+    {
+        "id": "Q183",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Cetirizine mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Cetirizine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "cetirizine"
+        ]
+    },
+    {
+        "id": "Q184",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Cetirizine?",
+        "drug_entity": "Cetirizine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "cetirizine"
+        ]
+    },
+    {
+        "id": "Q185",
+        "type": "Tương tác thuốc",
+        "question": "Uống Cetirizine có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Cetirizine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "cetirizine"
+        ]
+    },
+    {
+        "id": "Q186",
+        "type": "Chỉ định",
+        "question": "Thuốc Loratadine có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Loratadine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "loratadine"
+        ]
+    },
+    {
+        "id": "Q187",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Loratadine như thế nào là hợp lý?",
+        "drug_entity": "Loratadine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "loratadine"
+        ]
+    },
+    {
+        "id": "Q188",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Loratadine mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Loratadine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "loratadine"
+        ]
+    },
+    {
+        "id": "Q189",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Loratadine?",
+        "drug_entity": "Loratadine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "loratadine"
+        ]
+    },
+    {
+        "id": "Q190",
+        "type": "Tương tác thuốc",
+        "question": "Uống Loratadine có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Loratadine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "loratadine"
+        ]
+    },
+    {
+        "id": "Q191",
+        "type": "Chỉ định",
+        "question": "Thuốc Fexofenadine có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Fexofenadine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "fexofenadine"
+        ]
+    },
+    {
+        "id": "Q192",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Fexofenadine như thế nào là hợp lý?",
+        "drug_entity": "Fexofenadine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "fexofenadine"
+        ]
+    },
+    {
+        "id": "Q193",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Fexofenadine mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Fexofenadine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "fexofenadine"
+        ]
+    },
+    {
+        "id": "Q194",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Fexofenadine?",
+        "drug_entity": "Fexofenadine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "fexofenadine"
+        ]
+    },
+    {
+        "id": "Q195",
+        "type": "Tương tác thuốc",
+        "question": "Uống Fexofenadine có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Fexofenadine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "fexofenadine"
+        ]
+    },
+    {
+        "id": "Q196",
+        "type": "Chỉ định",
+        "question": "Thuốc Levocetirizine có chỉ định dùng để điều trị những bệnh gì?",
+        "drug_entity": "Levocetirizine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chỉ định",
+            "levocetirizine"
+        ]
+    },
+    {
+        "id": "Q197",
+        "type": "Liều dùng",
+        "question": "Nên sử dụng liều lượng thuốc Levocetirizine như thế nào là hợp lý?",
+        "drug_entity": "Levocetirizine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "liều",
+            "levocetirizine"
+        ]
+    },
+    {
+        "id": "Q198",
+        "type": "Tác dụng phụ",
+        "question": "Các tác dụng phụ của Levocetirizine mà bệnh nhân cần phải lưu ý?",
+        "drug_entity": "Levocetirizine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tác dụng phụ",
+            "levocetirizine"
+        ]
+    },
+    {
+        "id": "Q199",
+        "type": "Chống chỉ định",
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Levocetirizine?",
+        "drug_entity": "Levocetirizine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "chống chỉ định",
+            "levocetirizine"
+        ]
+    },
+    {
+        "id": "Q200",
+        "type": "Tương tác thuốc",
+        "question": "Uống Levocetirizine có thể gây tương tác thuốc với những loại nào?",
+        "drug_entity": "Levocetirizine",
+        "patient_condition": "Trung bình (Tự nhiên)",
+        "expected_action": "RETRIEVE",
+        "relevant_docs": [
+            "tương tác",
+            "levocetirizine"
+        ]
+    }
+]

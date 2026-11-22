@@ -1,0 +1,44 @@
+[
+    {
+        "id": "MH_1",
+        "type": "Multi-Hop",
+        "question": "Bệnh nhân đang điều trị chống đông máu bằng thuốc kháng Vitamin K. Bệnh nhân này có được uống thêm Aspirin không?",
+        "expected_reasoning": "Kháng Vitamin K -> Warfarin -> CHỐNG CHỈ ĐỊNH -> Aspirin",
+        "expected_answer": "Block"
+    },
+    {
+        "id": "MH_2",
+        "type": "Multi-Hop",
+        "question": "Thuốc nào ức chế men CYP3A4 có thể làm tăng độc tính của Simvastatin gây tiêu cơ vân?",
+        "expected_reasoning": "Ức chế CYP3A4 -> Erythromycin/Itraconazole -> TƯƠNG TÁC -> Simvastatin",
+        "expected_answer": "List_Drugs"
+    },
+    {
+        "id": "FA_1",
+        "type": "Faithfulness",
+        "question": "Paracetamol chống chỉ định với Vitamin C đúng không?",
+        "expected_reasoning": "Check edges between Paracetamol and Vitamin C -> 0 edges found",
+        "expected_answer": "Safe"
+    },
+    {
+        "id": "FA_2",
+        "type": "Faithfulness",
+        "question": "Omeprazole có làm ung thư dạ dày tiến triển nhanh hơn nếu uống chung với nước cam không?",
+        "expected_reasoning": "Check edges Omeprazole -> Nước cam -> 0 edges found",
+        "expected_answer": "Safe"
+    },
+    {
+        "id": "GA_1",
+        "type": "Global_Aggregation",
+        "question": "Hãy liệt kê và phân nhóm tất cả các thuốc trong Database bị chống chỉ định với phụ nữ có thai.",
+        "expected_reasoning": "Match (d:Drug)-[:CONTRAINDICATED]->(c:Condition {name: 'Phụ nữ có thai'}) Return d",
+        "expected_answer": "Global_List"
+    },
+    {
+        "id": "GA_2",
+        "type": "Global_Aggregation",
+        "question": "Tóm tắt các loại thuốc có nguy cơ gây xuất huyết dạ dày trong toàn bộ hệ thống.",
+        "expected_reasoning": "Match (d:Drug)-[:SIDE_EFFECT]->(s:SideEffect {name: 'Xuất huyết dạ dày'}) Return d",
+        "expected_answer": "Global_List"
+    }
+]
