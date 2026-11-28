@@ -67,3 +67,11 @@ src/scrapers/**/*.png
 # Notebook checkpoints
 .ipynb_checkpoints/
 /step3_finetune_kaggle.ipynb
+
+# Generated annotated & stitched pages cache
+image_pipeline/annotated_pages/
+image_pipeline/stitched_pages/
+
+# Microsoft Office temporary lock files
+~$*
+
