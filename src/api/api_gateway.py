@@ -137,13 +137,13 @@ def resolve_brand_mapping(query: str) -> Dict[str, Any]:
 
 # Import PageStitcher & PageAnnotator
 try:
-    from src.multimodal_graph.page_stitcher import page_stitcher
+    from src.image.page_stitcher import page_stitcher
 except Exception as e:
     logger.warning(f"⚠️ Không thể import page_stitcher: {e}")
     page_stitcher = None
 
 try:
-    from src.multimodal_graph.page_annotator import page_annotator
+    from src.image.page_annotator import page_annotator
 except Exception as e:
     logger.warning(f"⚠️ Không thể import page_annotator: {e}")
     page_annotator = None

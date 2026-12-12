@@ -35,20 +35,24 @@ Hệ thống tổ chức dữ liệu dược phẩm đa nguồn (Dược thư Qu
 │   │   ├── silver_pipeline.py              # Làm sạch HTML & Semantic Chunking -> Silver Parquet
 │   │   ├── upgrade_silver_llamaparse_55.py # Khôi phục 55 bảng Dược thư khó bằng LlamaParse v2
 │   │   └── gold_text_pipeline.py           # Mã hóa BGE-M3 (1.024D) & nạp Qdrant tầng Gold
-│   ├── multimodal_graph/                   # 2. Đồ thị 2 tầng Neo4j & Chỉ mục ngược Ảnh (BBox)
-│   │   ├── sync_knowledge_graph_layer2.py  # Đồ thị tri thức y khoa tầng 2 (Neo4j)
+│   ├── graph/                              # 2. Đồ thị tri thức 2 tầng Neo4j (Tầng 1 + Tầng 2)
 │   │   ├── sync_multimodal_to_neo4j.py     # Đồ thị neo ngữ cảnh tài liệu tầng 1 (Neo4j)
-│   │   ├── build_multimodal_image_index.py # Chỉ mục ngược vùng ảnh (Inverted Index)
-│   │   ├── page_annotator.py               # Khoanh đỏ Bounding Box trên trang Dược thư gốc
-│   │   └── page_stitcher.py                # Ghép trang & vùng cắt Dược thư
-│   ├── api/                                # 3. API Gateway & Tích hợp Dify
+│   │   ├── sync_knowledge_graph_layer2.py  # Đồ thị tri thức y khoa tầng 2 (Neo4j)
+│   │   ├── sync_qdrant_to_neo4j.py         # Đồng bộ liên kết Qdrant <-> Neo4j
+│   │   └── audit_all_edges.py              # Kiểm định cạnh đồ thị Neo4j
+│   ├── image/                              # 3. Luồng Hình ảnh (Silver -> Gold Chỉ mục ngược -> BBox)
+│   │   ├── migrate_images.py               # Chuẩn hóa & quản lý ảnh trang tầng Silver
+│   │   ├── build_multimodal_image_index.py # Dựng Chỉ mục ngược BBox, TOC, OOV tầng Gold
+│   │   ├── page_stitcher.py                # Ghép trang & vùng cắt Dược thư liền mạch
+│   │   └── page_annotator.py               # Khoanh đỏ Bounding Box trên trang Dược thư gốc
+│   ├── api/                                # 4. API Gateway & Tích hợp Dify
 │   │   ├── api_gateway.py                  # FastAPI Gateway (Text, Graph, Image, Hybrid-All, DSPy)
 │   │   ├── dify_tool_schema.json           # OpenAPI Tool Schema cho Dify
 │   │   └── app.py                          # Giao diện Web thử nghiệm cục bộ
-│   ├── dspy_module/                        # 4. Module DSPy (Signature, Few-shot & Live Demo)
+│   ├── dspy_module/                        # 5. Module DSPy (Signature, Few-shot & Live Demo)
 │   │   ├── dspy_pharma_rag.py              # Signature, BootstrapFewShot, Metric F = 0.5C + 0.5D
 │   │   └── demo_dspy_live.py               # Kịch bản Live Demo 3 bước (Trước vs. Sau DSPy)
-│   ├── evaluation/                         # 5. Thực nghiệm & Đối chuẩn SOTA / LlamaIndex
+│   ├── evaluation/                         # 6. Thực nghiệm & Đối chuẩn SOTA / LlamaIndex
 │   │   ├── eval_sota_models_adaptive.py    # Routed Adaptive Hybrid (RRF + ACAF, nDCG = 0,8685)
 │   │   ├── eval_sota_models_non_lakehouse.py # Đối chứng Ablation không có Lakehouse
 │   │   ├── eval_graphrag.py                # Đánh giá đồ thị tri thức Neo4j 2 tầng
