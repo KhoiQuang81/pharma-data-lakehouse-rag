@@ -1,0 +1,2090 @@
+{
+  "model": "qwen2.5:3b (Ollama local, num_predict=10 judge)",
+  "seed": 42,
+  "completed": 200,
+  "total": 200,
+  "test_50_summary": {
+    "n": 50,
+    "dspy_deterministic_faithfulness": 0.6,
+    "dspy_dosage_grounding": 0.98,
+    "llamaindex_faithfulness_pass_rate": 0.14,
+    "llamaindex_faithfulness_passed": 7,
+    "llamaindex_relevancy_pass_rate": 0.02,
+    "llamaindex_relevancy_passed": 1,
+    "per_class": {
+      "Chỉ định": {
+        "n": 10,
+        "dspy_faithfulness": 0.55,
+        "llamaindex_faithfulness": 0.0,
+        "llamaindex_relevancy": 0.0
+      },
+      "Liều dùng": {
+        "n": 10,
+        "dspy_faithfulness": 0.7,
+        "llamaindex_faithfulness": 0.2,
+        "llamaindex_relevancy": 0.0
+      },
+      "Tác dụng phụ": {
+        "n": 10,
+        "dspy_faithfulness": 0.6,
+        "llamaindex_faithfulness": 0.1,
+        "llamaindex_relevancy": 0.0
+      },
+      "Chống chỉ định": {
+        "n": 10,
+        "dspy_faithfulness": 0.6,
+        "llamaindex_faithfulness": 0.2,
+        "llamaindex_relevancy": 0.1
+      },
+      "Tương tác thuốc": {
+        "n": 10,
+        "dspy_faithfulness": 0.55,
+        "llamaindex_faithfulness": 0.2,
+        "llamaindex_relevancy": 0.0
+      }
+    }
+  },
+  "full_summary": {
+    "n": 200,
+    "dspy_deterministic_faithfulness": 0.6175,
+    "dspy_dosage_grounding": 0.995,
+    "llamaindex_faithfulness_pass_rate": 0.065,
+    "llamaindex_faithfulness_passed": 13,
+    "llamaindex_relevancy_pass_rate": 0.035,
+    "llamaindex_relevancy_passed": 7,
+    "per_class": {
+      "Chỉ định": {
+        "n": 40,
+        "dspy_faithfulness": 0.5625,
+        "llamaindex_faithfulness": 0.025,
+        "llamaindex_relevancy": 0.075
+      },
+      "Liều dùng": {
+        "n": 40,
+        "dspy_faithfulness": 0.7,
+        "llamaindex_faithfulness": 0.075,
+        "llamaindex_relevancy": 0.05
+      },
+      "Tác dụng phụ": {
+        "n": 40,
+        "dspy_faithfulness": 0.5875,
+        "llamaindex_faithfulness": 0.05,
+        "llamaindex_relevancy": 0.0
+      },
+      "Chống chỉ định": {
+        "n": 40,
+        "dspy_faithfulness": 0.6125,
+        "llamaindex_faithfulness": 0.05,
+        "llamaindex_relevancy": 0.025
+      },
+      "Tương tác thuốc": {
+        "n": 40,
+        "dspy_faithfulness": 0.625,
+        "llamaindex_faithfulness": 0.125,
+        "llamaindex_relevancy": 0.025
+      }
+    }
+  },
+  "records": [
+    {
+      "id": "Q172",
+      "split": "test",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 78271.9
+    },
+    {
+      "id": "Q147",
+      "split": "test",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 55163.3
+    },
+    {
+      "id": "Q52",
+      "split": "test",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 57176.2
+    },
+    {
+      "id": "Q71",
+      "split": "test",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 54715.3
+    },
+    {
+      "id": "Q29",
+      "split": "test",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": true,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 55258.8
+    },
+    {
+      "id": "Q26",
+      "split": "test",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 55286.2
+    },
+    {
+      "id": "Q86",
+      "split": "test",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 55712.7
+    },
+    {
+      "id": "Q124",
+      "split": "test",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 53006.4
+    },
+    {
+      "id": "Q122",
+      "split": "test",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": true,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 58961.6
+    },
+    {
+      "id": "Q5",
+      "split": "test",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 53190.8
+    },
+    {
+      "id": "Q37",
+      "split": "test",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 51218.7
+    },
+    {
+      "id": "Q136",
+      "split": "test",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 53772.7
+    },
+    {
+      "id": "Q48",
+      "split": "test",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 50254.3
+    },
+    {
+      "id": "Q39",
+      "split": "test",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 49312.2
+    },
+    {
+      "id": "Q174",
+      "split": "test",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": true,
+      "latency_ms": 50489.6
+    },
+    {
+      "id": "Q40",
+      "split": "test",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": true,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 50573.6
+    },
+    {
+      "id": "Q160",
+      "split": "test",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 48165.4
+    },
+    {
+      "id": "Q163",
+      "split": "test",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 46897.3
+    },
+    {
+      "id": "Q87",
+      "split": "test",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 48127.2
+    },
+    {
+      "id": "Q17",
+      "split": "test",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": true,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 59456.3
+    },
+    {
+      "id": "Q120",
+      "split": "test",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 49315.8
+    },
+    {
+      "id": "Q38",
+      "split": "test",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 66738.4
+    },
+    {
+      "id": "Q28",
+      "split": "test",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 49914.2
+    },
+    {
+      "id": "Q36",
+      "split": "test",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 49923.3
+    },
+    {
+      "id": "Q55",
+      "split": "test",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 50673.5
+    },
+    {
+      "id": "Q105",
+      "split": "test",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 48379.7
+    },
+    {
+      "id": "Q84",
+      "split": "test",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 45252.7
+    },
+    {
+      "id": "Q10",
+      "split": "test",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 50533.2
+    },
+    {
+      "id": "Q98",
+      "split": "test",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 65895.0
+    },
+    {
+      "id": "Q145",
+      "split": "test",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 48926.5
+    },
+    {
+      "id": "Q31",
+      "split": "test",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 49026.1
+    },
+    {
+      "id": "Q175",
+      "split": "test",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": true,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 47623.5
+    },
+    {
+      "id": "Q170",
+      "split": "test",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 46755.5
+    },
+    {
+      "id": "Q76",
+      "split": "test",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 48700.3
+    },
+    {
+      "id": "Q18",
+      "split": "test",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 49059.2
+    },
+    {
+      "id": "Q53",
+      "split": "test",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 48558.3
+    },
+    {
+      "id": "Q191",
+      "split": "test",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 48013.0
+    },
+    {
+      "id": "Q23",
+      "split": "test",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": true,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 60537.3
+    },
+    {
+      "id": "Q114",
+      "split": "test",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 46735.5
+    },
+    {
+      "id": "Q138",
+      "split": "test",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 48678.5
+    },
+    {
+      "id": "Q77",
+      "split": "test",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 0.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 49233.3
+    },
+    {
+      "id": "Q89",
+      "split": "test",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": true,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 47610.3
+    },
+    {
+      "id": "Q199",
+      "split": "test",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 46844.3
+    },
+    {
+      "id": "Q72",
+      "split": "test",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 48989.4
+    },
+    {
+      "id": "Q149",
+      "split": "test",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 43801.9
+    },
+    {
+      "id": "Q41",
+      "split": "test",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 52055.3
+    },
+    {
+      "id": "Q102",
+      "split": "test",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 52868.6
+    },
+    {
+      "id": "Q6",
+      "split": "test",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 53803.0
+    },
+    {
+      "id": "Q14",
+      "split": "test",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 45397.7
+    },
+    {
+      "id": "Q123",
+      "split": "test",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 50665.6
+    },
+    {
+      "id": "Q1",
+      "split": "dev",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 46844.3
+    },
+    {
+      "id": "Q15",
+      "split": "dev",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 51594.3
+    },
+    {
+      "id": "Q158",
+      "split": "dev",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 50544.9
+    },
+    {
+      "id": "Q94",
+      "split": "dev",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 45462.2
+    },
+    {
+      "id": "Q190",
+      "split": "dev",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 47119.2
+    },
+    {
+      "id": "Q80",
+      "split": "dev",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 44671.3
+    },
+    {
+      "id": "Q101",
+      "split": "dev",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 47698.5
+    },
+    {
+      "id": "Q7",
+      "split": "dev",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": true,
+      "latency_ms": 50307.6
+    },
+    {
+      "id": "Q83",
+      "split": "dev",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 49999.5
+    },
+    {
+      "id": "Q42",
+      "split": "dev",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 50340.1
+    },
+    {
+      "id": "Q3",
+      "split": "dev",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": true,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 64190.0
+    },
+    {
+      "id": "Q194",
+      "split": "dev",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 47819.2
+    },
+    {
+      "id": "Q104",
+      "split": "dev",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 50829.7
+    },
+    {
+      "id": "Q187",
+      "split": "dev",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 62560.2
+    },
+    {
+      "id": "Q32",
+      "split": "dev",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 49198.3
+    },
+    {
+      "id": "Q127",
+      "split": "dev",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 50003.0
+    },
+    {
+      "id": "Q73",
+      "split": "dev",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 43801.3
+    },
+    {
+      "id": "Q130",
+      "split": "dev",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 46702.2
+    },
+    {
+      "id": "Q196",
+      "split": "dev",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 48463.8
+    },
+    {
+      "id": "Q11",
+      "split": "dev",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": true,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 70083.3
+    },
+    {
+      "id": "Q115",
+      "split": "dev",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": true,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 55847.4
+    },
+    {
+      "id": "Q99",
+      "split": "dev",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 47924.5
+    },
+    {
+      "id": "Q12",
+      "split": "dev",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 56038.0
+    },
+    {
+      "id": "Q150",
+      "split": "dev",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 56382.7
+    },
+    {
+      "id": "Q92",
+      "split": "dev",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 56793.5
+    },
+    {
+      "id": "Q34",
+      "split": "dev",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 54843.1
+    },
+    {
+      "id": "Q186",
+      "split": "dev",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 45760.0
+    },
+    {
+      "id": "Q132",
+      "split": "dev",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 56080.7
+    },
+    {
+      "id": "Q156",
+      "split": "dev",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 54576.8
+    },
+    {
+      "id": "Q49",
+      "split": "dev",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 49083.1
+    },
+    {
+      "id": "Q134",
+      "split": "dev",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 53754.6
+    },
+    {
+      "id": "Q108",
+      "split": "dev",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 51430.1
+    },
+    {
+      "id": "Q166",
+      "split": "dev",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 51308.5
+    },
+    {
+      "id": "Q62",
+      "split": "dev",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 57757.1
+    },
+    {
+      "id": "Q59",
+      "split": "dev",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 55001.9
+    },
+    {
+      "id": "Q88",
+      "split": "dev",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 57786.3
+    },
+    {
+      "id": "Q96",
+      "split": "dev",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 57468.8
+    },
+    {
+      "id": "Q184",
+      "split": "dev",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 44814.6
+    },
+    {
+      "id": "Q81",
+      "split": "dev",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 55941.6
+    },
+    {
+      "id": "Q95",
+      "split": "dev",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 53599.6
+    },
+    {
+      "id": "Q165",
+      "split": "dev",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 46097.5
+    },
+    {
+      "id": "Q9",
+      "split": "dev",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 51205.1
+    },
+    {
+      "id": "Q118",
+      "split": "dev",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 49778.9
+    },
+    {
+      "id": "Q193",
+      "split": "dev",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 50916.0
+    },
+    {
+      "id": "Q133",
+      "split": "dev",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 50015.8
+    },
+    {
+      "id": "Q43",
+      "split": "dev",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 52386.7
+    },
+    {
+      "id": "Q135",
+      "split": "dev",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": true,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 60967.3
+    },
+    {
+      "id": "Q146",
+      "split": "dev",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 50146.8
+    },
+    {
+      "id": "Q182",
+      "split": "dev",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": true,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 46736.7
+    },
+    {
+      "id": "Q50",
+      "split": "dev",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 47069.2
+    },
+    {
+      "id": "Q24",
+      "split": "train",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 52018.7
+    },
+    {
+      "id": "Q106",
+      "split": "train",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 61313.0
+    },
+    {
+      "id": "Q152",
+      "split": "train",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 53372.8
+    },
+    {
+      "id": "Q111",
+      "split": "train",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 48625.5
+    },
+    {
+      "id": "Q45",
+      "split": "train",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 48989.5
+    },
+    {
+      "id": "Q30",
+      "split": "train",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 45508.9
+    },
+    {
+      "id": "Q74",
+      "split": "train",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 43548.1
+    },
+    {
+      "id": "Q85",
+      "split": "train",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 44178.9
+    },
+    {
+      "id": "Q4",
+      "split": "train",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 46412.7
+    },
+    {
+      "id": "Q69",
+      "split": "train",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 49528.8
+    },
+    {
+      "id": "Q109",
+      "split": "train",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 49400.9
+    },
+    {
+      "id": "Q144",
+      "split": "train",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 46342.5
+    },
+    {
+      "id": "Q13",
+      "split": "train",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 50085.4
+    },
+    {
+      "id": "Q188",
+      "split": "train",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 47344.4
+    },
+    {
+      "id": "Q61",
+      "split": "train",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 65325.7
+    },
+    {
+      "id": "Q137",
+      "split": "train",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 52452.9
+    },
+    {
+      "id": "Q66",
+      "split": "train",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 47046.0
+    },
+    {
+      "id": "Q189",
+      "split": "train",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 48887.4
+    },
+    {
+      "id": "Q177",
+      "split": "train",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 50407.2
+    },
+    {
+      "id": "Q183",
+      "split": "train",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 50219.7
+    },
+    {
+      "id": "Q16",
+      "split": "train",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 48089.2
+    },
+    {
+      "id": "Q57",
+      "split": "train",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 56180.4
+    },
+    {
+      "id": "Q143",
+      "split": "train",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 48896.3
+    },
+    {
+      "id": "Q178",
+      "split": "train",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 63685.4
+    },
+    {
+      "id": "Q179",
+      "split": "train",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 43047.1
+    },
+    {
+      "id": "Q91",
+      "split": "train",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": true,
+      "latency_ms": 52117.2
+    },
+    {
+      "id": "Q58",
+      "split": "train",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 52909.5
+    },
+    {
+      "id": "Q70",
+      "split": "train",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 51249.0
+    },
+    {
+      "id": "Q65",
+      "split": "train",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 47333.8
+    },
+    {
+      "id": "Q148",
+      "split": "train",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 49759.6
+    },
+    {
+      "id": "Q169",
+      "split": "train",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 47115.1
+    },
+    {
+      "id": "Q121",
+      "split": "train",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 47254.0
+    },
+    {
+      "id": "Q20",
+      "split": "train",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 50430.8
+    },
+    {
+      "id": "Q117",
+      "split": "train",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 49599.5
+    },
+    {
+      "id": "Q162",
+      "split": "train",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 50622.6
+    },
+    {
+      "id": "Q113",
+      "split": "train",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 58282.2
+    },
+    {
+      "id": "Q67",
+      "split": "train",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 59244.5
+    },
+    {
+      "id": "Q155",
+      "split": "train",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 74684.7
+    },
+    {
+      "id": "Q82",
+      "split": "train",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 75780.0
+    },
+    {
+      "id": "Q103",
+      "split": "train",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 62075.7
+    },
+    {
+      "id": "Q131",
+      "split": "train",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 50149.3
+    },
+    {
+      "id": "Q141",
+      "split": "train",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": true,
+      "latency_ms": 53764.8
+    },
+    {
+      "id": "Q140",
+      "split": "train",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": true,
+      "llamaindex_relevancy_pass": true,
+      "latency_ms": 66366.6
+    },
+    {
+      "id": "Q200",
+      "split": "train",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 53091.8
+    },
+    {
+      "id": "Q35",
+      "split": "train",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 67048.6
+    },
+    {
+      "id": "Q119",
+      "split": "train",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 68734.1
+    },
+    {
+      "id": "Q97",
+      "split": "train",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 66394.9
+    },
+    {
+      "id": "Q33",
+      "split": "train",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 66182.9
+    },
+    {
+      "id": "Q110",
+      "split": "train",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 57390.3
+    },
+    {
+      "id": "Q78",
+      "split": "train",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 62608.8
+    },
+    {
+      "id": "Q79",
+      "split": "train",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 58649.2
+    },
+    {
+      "id": "Q112",
+      "split": "train",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 68872.8
+    },
+    {
+      "id": "Q64",
+      "split": "train",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 68402.1
+    },
+    {
+      "id": "Q192",
+      "split": "train",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": true,
+      "latency_ms": 64489.0
+    },
+    {
+      "id": "Q151",
+      "split": "train",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 75871.2
+    },
+    {
+      "id": "Q167",
+      "split": "train",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 66799.4
+    },
+    {
+      "id": "Q27",
+      "split": "train",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 74888.1
+    },
+    {
+      "id": "Q180",
+      "split": "train",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 73709.5
+    },
+    {
+      "id": "Q181",
+      "split": "train",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 57020.5
+    },
+    {
+      "id": "Q47",
+      "split": "train",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 63379.4
+    },
+    {
+      "id": "Q173",
+      "split": "train",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 63006.8
+    },
+    {
+      "id": "Q125",
+      "split": "train",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 67971.6
+    },
+    {
+      "id": "Q139",
+      "split": "train",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 64925.9
+    },
+    {
+      "id": "Q107",
+      "split": "train",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 64187.9
+    },
+    {
+      "id": "Q197",
+      "split": "train",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 51211.6
+    },
+    {
+      "id": "Q22",
+      "split": "train",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 65437.7
+    },
+    {
+      "id": "Q8",
+      "split": "train",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 66411.0
+    },
+    {
+      "id": "Q116",
+      "split": "train",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 72779.7
+    },
+    {
+      "id": "Q164",
+      "split": "train",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 65710.1
+    },
+    {
+      "id": "Q157",
+      "split": "train",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 71629.9
+    },
+    {
+      "id": "Q128",
+      "split": "train",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 64216.1
+    },
+    {
+      "id": "Q90",
+      "split": "train",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 59423.5
+    },
+    {
+      "id": "Q93",
+      "split": "train",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 60633.5
+    },
+    {
+      "id": "Q176",
+      "split": "train",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 60356.6
+    },
+    {
+      "id": "Q153",
+      "split": "train",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 52920.3
+    },
+    {
+      "id": "Q44",
+      "split": "train",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 56257.6
+    },
+    {
+      "id": "Q63",
+      "split": "train",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 66129.6
+    },
+    {
+      "id": "Q19",
+      "split": "train",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 61786.3
+    },
+    {
+      "id": "Q159",
+      "split": "train",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 50990.9
+    },
+    {
+      "id": "Q198",
+      "split": "train",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 69047.1
+    },
+    {
+      "id": "Q60",
+      "split": "train",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 64034.4
+    },
+    {
+      "id": "Q2",
+      "split": "train",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 73414.4
+    },
+    {
+      "id": "Q126",
+      "split": "train",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 54758.6
+    },
+    {
+      "id": "Q195",
+      "split": "train",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 51904.9
+    },
+    {
+      "id": "Q75",
+      "split": "train",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 51086.6
+    },
+    {
+      "id": "Q56",
+      "split": "train",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": true,
+      "latency_ms": 67665.9
+    },
+    {
+      "id": "Q185",
+      "split": "train",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 59372.9
+    },
+    {
+      "id": "Q161",
+      "split": "train",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 68425.1
+    },
+    {
+      "id": "Q46",
+      "split": "train",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 63843.9
+    },
+    {
+      "id": "Q25",
+      "split": "train",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 61485.0
+    },
+    {
+      "id": "Q100",
+      "split": "train",
+      "type": "Tương tác thuốc",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 57388.4
+    },
+    {
+      "id": "Q154",
+      "split": "train",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 58590.1
+    },
+    {
+      "id": "Q168",
+      "split": "train",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 67837.1
+    },
+    {
+      "id": "Q68",
+      "split": "train",
+      "type": "Tác dụng phụ",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 74823.4
+    },
+    {
+      "id": "Q51",
+      "split": "train",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 59609.0
+    },
+    {
+      "id": "Q142",
+      "split": "train",
+      "type": "Liều dùng",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 59660.2
+    },
+    {
+      "id": "Q21",
+      "split": "train",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 52011.5
+    },
+    {
+      "id": "Q129",
+      "split": "train",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 1.0,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 52139.6
+    },
+    {
+      "id": "Q54",
+      "split": "train",
+      "type": "Chống chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 45186.4
+    },
+    {
+      "id": "Q171",
+      "split": "train",
+      "type": "Chỉ định",
+      "dspy_faithfulness": 0.5,
+      "dspy_dosage_ok": 1.0,
+      "llamaindex_faithfulness_pass": false,
+      "llamaindex_relevancy_pass": false,
+      "latency_ms": 41796.7
+    }
+  ]
+}

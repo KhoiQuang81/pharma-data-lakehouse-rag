@@ -1,0 +1,1393 @@
+{
+  "summary": {
+    "total_tables": 55,
+    "parsed_success": 55,
+    "failed": 0,
+    "old_ocr_structured_table_count": 0,
+    "old_ocr_structured_table_rate": 0.0,
+    "llamaparse_structured_table_count": 53,
+    "llamaparse_structured_table_rate": 0.9636,
+    "old_ocr_total_table_rows": 0,
+    "llamaparse_total_table_rows": 578,
+    "llamaparse_total_dosage_tokens": 221,
+    "avg_latency_sec": 5.4,
+    "total_wall_sec": 74.5
+  },
+  "samples": [
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0032_004",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0032.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0032_crop_004_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0032_crop_004_Table.png",
+      "crop_dimensions": [
+        1149,
+        1540
+      ],
+      "latency_sec": 7.9,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 1903,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 0
+      },
+      "llamaparse_metrics": {
+        "char_count": 2909,
+        "has_structured_table": true,
+        "table_rows": 32,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "<table><thead><tr><th>Chữ viết tắt</th><th>Tiếng Anh</th><th>Nghĩa/phiên âm tiếng Việt</th></tr></thead><tbody><tr><td>ACTH</td><td>Adrenocorticotropic hormone</td><td>Adrenocorticotropic hormon</td></tr><tr><td>ACE</td><td>Angiotensin-converting enzyme</td><td>Enzym chuyển đổi angiotensin</td></tr><tr><td>Acetyl CoA</td><td>Acetylcoenzyme A</td><td>Acetylcoenzyme A</td></tr><tr><td>ADH</td><td>Antidiuretic hormone</td><td>Hormon chống bài niệu</td></tr><tr><td>ADN (hoặc DNA)</td><td>Deoxyribonucleic acid</td><td>Acid deoxyribonucleic</td></tr><tr><td>ADP</td><td>Adenosin diphosphate</td><td>Adenosin diphosphat</td></tr><tr><td>ADR</td><td>Adverse drug reaction</td><td>Tác dụng không mong muốn</td></tr><tr><td>ALL</td><td>Acute lymphoblastic leukemia</td><td>Bệnh bạch cầu cấp dòng lympho</td></tr><tr><td>ALT (GPT)</td><td>Alanine transaminase or alanine aminotransferase (glutamate-pyruvate transaminase)</td><td>Alanin aminotransferase</td></tr><tr><td>AML</td><td>Acute myeloblastic leukemia</td><td>Bệnh bạch cầu cấp dòng tủy</td></tr><tr><td>AMP</td><td>Adenosin monophosphate</td><td>Adenosin monophosphat</td></tr><tr><td>ARN (hoặc RNA)</td><td>Ribonucleic acid</td><td>Acid ribonucleic</td></tr><tr><td>ARN<sub>m</sub> (hoặc RNA<sub>m</sub>)</td><td>messenger RNA</td><td>ARN thông tin</td></tr><tr><td>ARN<sub>t</sub> (hoặc RNA<sub>t</sub>)</td><td>transfer RNA</td><td>ARN vận chuyển</td></tr><tr><td>ARV</td><td>Antiretrovirus</td><td>Thuốc kháng retrovirus</td></tr><tr><td>AST (SGOT)</td><td>Aspartate aminotransferase</td><td>Aspartat aminotransferase</td></tr><tr><td>ASTS</td><td>Antibiotics Sensitivity Testing Studies</td><td>Chương trình giám sát quốc gia “Nghiên cứu thử tính nhạy cảm của kháng sinh”</td></tr><tr><td>APTT</td><td>Activated partial thromboplastin time</td><td>Thời gian thromboplastin một phần được hoạt hóa</td></tr><tr><td>ATP</td><td>Adenosin triphosphate</td><td>Adenosin triphosphat</td></tr><tr><td>AUC</td><td>Area under curve</td><td>Diện tích dưới đường cong (biểu diễn nồng độ thuốc trong huyết thanh theo thời gian)</td></tr><tr><td>AV(blóc)</td><td>Atrial-ventricular block</td><td>(Blóc) nhĩ thất</td></tr><tr><td>BMI</td><td>Body mass index</td><td>Chỉ số khối lượng thân thể</td></tr><tr><td>BSA</td><td>Body surface area</td><td>Diện tích bề mặt cơ thể</td></tr><tr><td>BUN</td><td>Blood urea nitrogen</td><td>Nitrogen của urê - huyết</td></tr><tr><td>°C</td><td>Degree celsius</td><td>Độ bách phân (độ Celsius)</td></tr><tr><td>CoA</td><td>Coenzym A</td><td>Coenzym A</td></tr><tr><td>Cal</td><td>Calorie</td><td>Calo</td></tr><tr><td>cAMP</td><td>Cyclic adenosine monophosphate</td><td>AMP vòng</td></tr><tr><td>CFU</td><td>Colony forming unit</td><td>Đơn vị tạo khuẩn lạc</td></tr><tr><td>cGMP</td><td>Cyclic guanosine monophosphate</td><td>GMP vòng</td></tr><tr><td>ChE</td><td>Cholinesterase</td><td>Cholinesterase</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0033_003",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0033.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0033_crop_003_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0033_crop_003_Table.png",
+      "crop_dimensions": [
+        1112,
+        1572
+      ],
+      "latency_sec": 7.84,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 1784,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 0
+      },
+      "llamaparse_metrics": {
+        "char_count": 2912,
+        "has_structured_table": true,
+        "table_rows": 35,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "<table><tr><td>CK</td><td>Creatine kinase</td><td>Creatinkinase</td></tr><tr><td>CLL</td><td>Chronic lymphocytic leukemia</td><td>Bệnh bạch cầu mạn dòng lympho</td></tr><tr><td>Cmax</td><td>Maximum plasma concentration</td><td>Nồng độ tối đa trong huyết tương</td></tr><tr><td>Cmin</td><td>Minimum plasma concentration</td><td>Nồng độ tối thiểu trong huyết tương</td></tr><tr><td>CML</td><td>Chronic myelogenous leukemia</td><td>Bệnh bạch cầu mạn dòng tủy</td></tr><tr><td>Clcr</td><td>Creatinine clearance</td><td>Độ thanh thải creatinin</td></tr><tr><td>CPK</td><td>Creatine phosphokinase</td><td>Creatinphosphokinase</td></tr><tr><td>CRF</td><td>Chronic renal failure</td><td>Suy thận mạn</td></tr><tr><td>CSF</td><td>Cerebrospinal fluid</td><td>Dịch não tủy</td></tr><tr><td>CYP</td><td>Cytochrome</td><td>Cytochrom</td></tr><tr><td>Cyt. P450</td><td>Cytochrome P450</td><td>Cytochrom P450</td></tr><tr><td>dd</td><td>Solution</td><td>Dung dịch</td></tr><tr><td>2,3-DPG</td><td>2,3-diphosphoglyceric acid</td><td>Acid 2,3-diphosphoglyceric</td></tr><tr><td>DTQGVN 3</td><td>Vietnamese National Drug Formulary third edition</td><td>Được thư quốc gia Việt Nam lần xuất bản thứ ba</td></tr><tr><td>Đv</td><td>Unit</td><td>Đơn vị</td></tr><tr><td>Đvqt, IU</td><td>International unit</td><td>Đơn vị quốc tế</td></tr><tr><td>ĐTĐ</td><td>Electrocardiogram</td><td>Điện tim đồ</td></tr><tr><td>ĐNĐ</td><td>Electroencephalogram</td><td>Điện não đồ</td></tr><tr><td>ELISA</td><td>Enzyme-linked immunosorbent assay</td><td>Xét nghiệm hấp thụ miễn dịch gắn men</td></tr><tr><td>FEV1</td><td>Forrced expiratory volume in one second</td><td>Thể tích thở ra gắng sức trong 1 giây</td></tr><tr><td>FSH</td><td>Follicle-stimulating hormone</td><td>Hormon kích nang noãn</td></tr><tr><td>GABA</td><td>Gamma aminobutyric acid</td><td>Acid gamma aminobutyric</td></tr><tr><td>GDP</td><td>Guanosine diphosphate</td><td>Guanosin diphosphat</td></tr><tr><td>GMP</td><td>Guanosine monophosphate</td><td>Guanosin monophosphat</td></tr><tr><td>GGT</td><td>Gamma-glutamyltransferase</td><td>Gamma-glutamyltransferase</td></tr><tr><td>GI</td><td>Gastrointestinal</td><td>Đường tiêu hóa</td></tr><tr><td>Gn</td><td>Gonadotrophin</td><td>Gonadotrophin</td></tr><tr><td>GnRH</td><td>Gonadotrophin releasing hormone</td><td>Hormon giải phóng gonadotrophin</td></tr><tr><td>G6PD</td><td>Glucose-6-phosphate dehydrogenase</td><td>Glucose-6-phosphat dehydrogenase</td></tr><tr><td>Gram (+)</td><td>Gram (+)</td><td>Gram dương (vi khuẩn)</td></tr><tr><td>Gram (-)</td><td>Gram (-)</td><td>Gram âm (vi khuẩn)</td></tr><tr><td>GTP</td><td>Guanosine triphosphate</td><td>Guanosin triphosphat</td></tr><tr><td>Hb</td><td>Hemoglobin</td><td>Hemoglobin</td></tr><tr><td>HBsAg</td><td>Hepatitis B surface antigen</td><td>Kháng nguyên bề mặt của virus viêm gan B</td></tr><tr><td>HBV</td><td>Hepatitis B virus</td><td>Virus viêm gan B</td></tr></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0034_003",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0034.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0034_crop_003_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0034_crop_003_Table.png",
+      "crop_dimensions": [
+        1128,
+        1555
+      ],
+      "latency_sec": 7.8,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 1935,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 1
+      },
+      "llamaparse_metrics": {
+        "char_count": 3016,
+        "has_structured_table": true,
+        "table_rows": 33,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "<table><tr><td>HIV</td><td>Human immunodeficiency virus</td><td>Virus gây suy giảm miễn dịch ở người</td></tr><tr><td>HCG</td><td>Human chorionic gonadotropin</td><td>Gonadotropin màng đệm người</td></tr><tr><td>Hct (Ht)</td><td>Hematocrit</td><td>Hematocrit</td></tr><tr><td>HDL</td><td>High density lipoprotein</td><td>Lipoprotein tỷ trọng cao</td></tr><tr><td>HLA</td><td>Human leucocyte antigen</td><td>Kháng nguyên bạch cầu người</td></tr><tr><td>HMG-CoA</td><td>3-hydroxy-3-methylglutaryl- coenzyme A</td><td>3-hydroxy-3-methylglutaryl- coenzym A</td></tr><tr><td>5-HT</td><td>5-hydroxytryptamine</td><td>5-hydroxytryptamin</td></tr><tr><td>HSV</td><td>Herpes simplex virus</td><td>Virus Herpes simplex</td></tr><tr><td>IBW</td><td>Ideal body weight</td><td>Trọng lượng lý tưởng của cơ thể</td></tr><tr><td>IFN-α, IFN-β</td><td>Interferon-alpha, interferon-beta</td><td>Interferon-alpha, interferon-beta</td></tr><tr><td>Ig</td><td>Immunoglobulin</td><td>Immunoglobulin</td></tr><tr><td>Ig A, E, G, M</td><td>Immunoglobulin A, E, G, M</td><td>Immunoglobulin A, E, G, M</td></tr><tr><td>IL</td><td>Interleukin</td><td>Interleukin</td></tr><tr><td>IL-1, IL-2</td><td>Interleukin-1, Interleukin-2</td><td>Interleukin-1, Interleukin-2</td></tr><tr><td>IMAO</td><td>Monoamine oxidase inhibitor</td><td>Chất ức chế monoaminoxidase</td></tr><tr><td>I.M., i.m., IM, im</td><td>Intramuscular</td><td>Tiêm bắp</td></tr><tr><td>INR</td><td>International normalized ratio</td><td>Tỷ số chuẩn hóa quốc tế</td></tr><tr><td>ISI</td><td>International sentivity index</td><td>Chỉ số độ nhạy quốc tế</td></tr><tr><td>I.T</td><td>Intrathecal</td><td>Tiêm vào ống tủy sống</td></tr><tr><td>I.V., i.v., IV, iv</td><td>Intravenous</td><td>Tiêm tĩnh mạch</td></tr><tr><td>HDL-C</td><td>Hight density lipoprotein cholesterol</td><td>Cholesterol lipoprotein tỷ trọng cao</td></tr><tr><td>LDL-C</td><td>Low density lipoprotein cholesterol</td><td>Cholesterol lipoprotein tỷ trọng thấp</td></tr><tr><td>HACEK</td><td>Acronym for Haemophilus, Actinobacillus, Cardiobacterium, Eikenella, and Kingella, microorganisms associated with infective endocarditis</td><td>Nhóm vi khuẩn Gram âm gây bệnh viêm màng trong tim</td></tr><tr><td>LH</td><td>Luteinizing hormone</td><td>Hormon tạo hoàng thể</td></tr><tr><td>MU</td><td>Million units</td><td>Triệu đơn vị</td></tr><tr><td>MAO</td><td>Monoamine oxidase</td><td>Monoamin oxidase</td></tr><tr><td>MIC</td><td>Minimal inhibitory concentration</td><td>Nồng độ ức chế tối thiểu</td></tr><tr><td>mM</td><td>Millimole</td><td>Milimol</td></tr><tr><td>MRSA</td><td>Methicilin-resistant Staphylococcus aureus</td><td>Tụ cầu khuẩn kháng methicilin</td></tr><tr><td>ng</td><td>Nanogram</td><td>Nanogam (10<sup>-9</sup> g)</td></tr><tr><td>nm</td><td>Nanometer</td><td>Nanomet (10<sup>-9</sup> m)</td></tr><tr><td>NSAID</td><td>Nonsteroidal anti-inflammatory drug</td><td>Thuốc chống viêm không steroid</td></tr><tr><td>NYHA</td><td>New York Heart Association</td><td>Hội tim New York</td></tr></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0035_003",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0035.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0035_crop_003_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0035_crop_003_Table.png",
+      "crop_dimensions": [
+        1073,
+        1486
+      ],
+      "latency_sec": 7.78,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 1716,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 1
+      },
+      "llamaparse_metrics": {
+        "char_count": 2941,
+        "has_structured_table": true,
+        "table_rows": 38,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "<table><tr><td>OTC</td><td>Over-the-counter</td><td>Thuốc không kê đơn</td></tr><tr><td>PABA</td><td>Para-aminobenzoic acid</td><td>Acid para-aminobenzoic</td></tr><tr><td>PAE</td><td>Post antibiotic effect</td><td>Tác dụng hậu kháng sinh</td></tr><tr><td>PAF</td><td>Platelet activating factor</td><td>Yếu tố hoạt hóa tiểu cầu</td></tr><tr><td>PAS</td><td>Para aminosalicylic acid</td><td>Acid para aminosalicylic</td></tr><tr><td>PBP</td><td>Penicillin-binding protein</td><td>Protein gắn penicilin</td></tr><tr><td>PCO₂</td><td>Partial pressure of carbon dioxide</td><td>Phân áp khí carbonic</td></tr><tr><td>pg</td><td>Picogram</td><td>Picogam (10⁻¹² g)</td></tr><tr><td>PG</td><td>Prostaglandin</td><td>Prostaglandin</td></tr><tr><td>PG A, B, C,</td><td>Prostaglandin A, B, C</td><td>Prostaglandin A, B, C</td></tr><tr><td>PGI₂</td><td>Prostacyclin</td><td>Prostacyclin</td></tr><tr><td>PHA</td><td>Phytohemagglutinin</td><td>Phytohemagglutinin</td></tr><tr><td>PO₂</td><td>Partial pressure of oxygen</td><td>Phân áp oxygen</td></tr><tr><td>PT</td><td>Prothrombin time</td><td>Thời gian prothrombin</td></tr><tr><td>PTH</td><td>Parathyroid hormone</td><td>Hormon cận giáp</td></tr><tr><td>PTT</td><td>Partial prothrombin time</td><td>Thời gian prothrombin một phần, thời gian cephalin</td></tr><tr><td>QT</td><td>Measure between Q wave and T wave in the heart’s electrical cycle</td><td>Khoảng QT</td></tr><tr><td>SD</td><td>Standard deviation</td><td>Độ lệch chuẩn</td></tr><tr><td>SE</td><td>Standard error</td><td>Sai số chuẩn</td></tr><tr><td>SJS</td><td>Stevens-Johnson syndrome</td><td>Hội chứng Stevens-Johnson</td></tr><tr><td>SLE</td><td>Systemic lupus erythematosus</td><td>Lupus ban đỏ hệ thống</td></tr><tr><td>spp.</td><td>Species</td><td>Các chủng</td></tr><tr><td>STH</td><td>Somatropin hormone</td><td>Hormon tăng trưởng</td></tr><tr><td>T₃</td><td>Triiodothyronine</td><td>Triiodothyronin</td></tr><tr><td>T₄</td><td>Thyroxine</td><td>Thyroxin</td></tr><tr><td>t₁/₂</td><td>Half-life</td><td>Nửa đời</td></tr><tr><td>TEN</td><td>Toxic epidermal necrolysis</td><td>Hoại từ nhiễm độc biểu bì</td></tr><tr><td>TG</td><td>Triglyceride</td><td>Triglycerid</td></tr><tr><td>TKTW</td><td>Central nervous system</td><td>Hệ thần kinh trung ương</td></tr><tr><td>TSH</td><td>Thyroid stimulating hormone</td><td>Hormon kích giáp</td></tr><tr><td>TT</td><td>Thrombin time</td><td>Thời gian thrombin</td></tr><tr><td>TX</td><td>Thromboxane</td><td>Thromboxan</td></tr><tr><td>TXA₂, TXB₂</td><td>Thromboxane A₂, thromboxane B₂</td><td>Thromboxan A₂, thromboxan B₂</td></tr><tr><td>vd</td><td>Example</td><td>Ví dụ</td></tr><tr><td>Vd</td><td>Volume of distribution</td><td>Thể tích phân bố</td></tr><tr><td>VLDL</td><td>Very low density lipoprotein</td><td>Lipoprotein tỷ trọng rất thấp</td></tr><tr><td>vd</td><td>Vừa đủ</td><td></td></tr><tr><td>WHO</td><td>World Health Organization</td><td>Tổ chức Y tế thế giới</td></tr></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0046_026",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0046.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0046_crop_026_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0046_crop_026_Table.png",
+      "crop_dimensions": [
+        561,
+        320
+      ],
+      "latency_sec": 5.26,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 5092,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 0
+      },
+      "llamaparse_metrics": {
+        "char_count": 675,
+        "has_structured_table": true,
+        "table_rows": 7,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "## *Bảng 1. Phân loại Child-Pugh*\n\n<table><thead><tr><th rowspan=\"2\">Chỉ tiêu đánh giá</th><th colspan=\"3\">Điểm</th></tr><tr><th>1</th><th>2</th><th>3</th></tr></thead><tbody><tr><td>Mức độ bệnh não - gan*</td><td>Độ 0</td><td>Độ I - II</td><td>Độ III - IV</td></tr><tr><td>Mức độ cổ trướng</td><td>Không</td><td>Nhẹ</td><td>Vừa - Nặng</td></tr><tr><td>Bilirubin (mg/dl)</td><td>1 - 2</td><td>2 - 3</td><td>> 3</td></tr><tr><td>Albumin (g/dl)</td><td>> 3,5</td><td>2,8 - 3,5</td><td>&#x3C; 2,8</td></tr><tr><td>Thời gian prothrombin<br />Giây > chứng<br />Hoặc INR</td><td>&#x3C; 4<br />&#x3C; 1,7</td><td>4 - 6<br />1,7 - 2,3</td><td>> 6<br />> 2,3</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0046_031",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0046.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0046_crop_031_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0046_crop_031_Table.png",
+      "crop_dimensions": [
+        561,
+        165
+      ],
+      "latency_sec": 5.12,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 5092,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 0
+      },
+      "llamaparse_metrics": {
+        "char_count": 275,
+        "has_structured_table": true,
+        "table_rows": 4,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "## *gần theo Chuẩn-lign*\n\n<table><thead><tr><th>Phân loại</th><th>Điểm</th><th>Đánh giá lâm sàng</th></tr></thead><tbody><tr><td>A</td><td>5 - 6</td><td>Nhẹ</td></tr><tr><td>B</td><td>7 - 9</td><td>Vừa</td></tr><tr><td>C</td><td>10 - 15</td><td>Nặng</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0047_031",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0047.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0047_crop_031_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0047_crop_031_Table.png",
+      "crop_dimensions": [
+        573,
+        173
+      ],
+      "latency_sec": 5.17,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 6192,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 11
+      },
+      "llamaparse_metrics": {
+        "char_count": 347,
+        "has_structured_table": true,
+        "table_rows": 4,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "## *và độ thanh thải creatinin*\n\n<table><thead><tr><th>Mức độ suy thận</th><th>C<sub>cr</sub> (micromol/lít)</th><th>Cl<sub>cr</sub> (ml/phút)</th></tr></thead><tbody><tr><td>Nhẹ</td><td>150 - 300</td><td>20 - 50</td></tr><tr><td>Vừa</td><td>300 - 700</td><td>20 - 10</td></tr><tr><td>Nặng</td><td>> 700</td><td>&#x3C; 10</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0048_016",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0048.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0048_crop_016_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0048_crop_016_Table.png",
+      "crop_dimensions": [
+        561,
+        244
+      ],
+      "latency_sec": 3.13,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 5689,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 1
+      },
+      "llamaparse_metrics": {
+        "char_count": 625,
+        "has_structured_table": true,
+        "table_rows": 7,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "Dạng 1: Phân loại mức độ suy thận theo tốc độ lọc cầu thận (GFR)\n\n<table><thead><tr><th colspan=\"2\">Mức độ suy thận</th><th>GFR (ml/phút/1,73 m<sup>2</sup>)</th></tr></thead><tbody><tr><td>I</td><td>Bình thường: giai đoạn 1</td><td>> 90</td></tr><tr><td>II</td><td>Suy thận nhẹ: giai đoạn 2</td><td>60 - 89</td></tr><tr><td>IIIA</td><td>Suy thận vừa: giai đoạn 3A</td><td>45 - 59</td></tr><tr><td>IIIB</td><td>Suy thận vừa: giai đoạn 3B</td><td>30 - 44</td></tr><tr><td>IV</td><td>Suy thận nặng: giai đoạn 4</td><td>15 - 29</td></tr><tr><td>V</td><td>Suy thận rất nặng: giai đoạn 5</td><td>&#x3C; 15</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0052_038",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0052.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0052_crop_038_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0052_crop_038_Table.png",
+      "crop_dimensions": [
+        1134,
+        568
+      ],
+      "latency_sec": 5.71,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4706,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 9
+      },
+      "llamaparse_metrics": {
+        "char_count": 2355,
+        "has_structured_table": true,
+        "table_rows": 8,
+        "dosage_tokens": 19
+      },
+      "llamaparse_markdown": "## Bảng 1: Các nhóm thuốc cắt cơn hen\n\n<table><thead><tr><th>Tên thuốc</th><th>Dạng bào chế</th><th>Liều lượng</th><th>Tác dụng phụ</th><th>Tác dụng</th></tr></thead><tbody><tr><td colspan=\"5\"><b><em>Nhóm kích thích beta, tác dụng ngắn (SABA - Short Acting beta, Agonist)</em></b></td></tr><tr><td>Salbutamol</td><td>Bình xịt định liều MDI 100 microgam/liều.<br />Nang khí dung (KD) 2,5 mg;<br />5 mg<br />Ống tiêm 0,5 mg.<br /><br />Ống tiêm 5 mg.</td><td>Xịt 2 - 4 liều/lần × 3 lần cách nhau 20 phút, duy trì 2 - 4 liều/lần mỗi 4 - 6 giờ<br />Khi dung 1 nang/lần × 3 lần cách nhau 20 phút, duy trì 1 nang/lần mỗi 4 - 6 giờ.<br />Tiêm dưới da (TDD) 1 ống 0,5 mg/lần mỗi 4 - 6 giờ.<br />Truyền tĩnh mạch (TM) liều khởi đầu 0,5 mg/giờ, liều tối đa 3 mg/giờ.</td><td rowspan=\"2\">Nhịp tim nhanh.<br />Run cơ.<br />Đau đầu.<br />Liều cao có thể gây tăng đường huyết, hạ kali huyết.</td><td rowspan=\"2\">Hoạt hóa enzyme adenylcyclase làm tăng chuyển hóa ATP thành AMPe gây giãn cơ trơn phế quản.<br />Ức chế phóng thích các hoạt chất trung gian, tăng hoạt động hệ lòng chuyển giúp tăng thải chất nhầy, ngăn ngừa thoát mạch, giảm phù nề.<br />Khởi phát tác dụng nhanh (3 - 5 phút) khi dùng theo đường khí dung, tiêm. Thời gian tác dụng kéo dài 3 - 6 giờ tùy loại thuốc. Đây là thuốc cắt cơn hen tốt nhất.</td></tr><tr><td>Terbutalin</td><td>Ống 0,5 mg</td><td>Liều như Salbutamol</td></tr><tr><td colspan=\"5\"><b><em>Kháng cholinergic tác dụng ngắn (SAMA - Short Acting Muscarinic Antagonist)</em></b></td></tr><tr><td>Ipratropium bromid</td><td>Bình xịt định liều MDI 20 microgam/liều.<br /><br />Nang khí dung 0,5 mg (2 ml).</td><td>4 - 6 liều/lần mỗi 4 – 6 giờ hoặc 3 lần cách nhau 20 phút.<br /><br />Khi dung 1 nang, duy trì 6 - 8 giờ một lần.</td><td>Ít gặp,<br />Gây khô miệng,<br />Vị khô chịu trong miệng.</td><td>Kích thích các thụ thể muscarinic M<sub>1</sub> và M<sub>3</sub> của acetylcholin giải phóng từ dây thần kinh thực vật trong đường thở.<br />Tác dụng giãn phế quản kém hơn SABA và khởi phát tác dụng chậm (60 - 90 phút).</td></tr><tr><td colspan=\"5\"><b><em>Phối hợp budesonid và formoterol</em></b></td></tr><tr><td>Budesonid - formoterol</td><td>Bình hít bột khô (DPI) turbuhaler 160/4,5 microgam</td><td>Hít 1 - 2 nhất khi có cơn khó thở, tối đa 12 nhất/ngày.</td><td>Tác dụng phụ của 2 thuốc thành phần.</td><td></td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0053_014",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0053.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0053_crop_014_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0053_crop_014_Table.png",
+      "crop_dimensions": [
+        565,
+        478
+      ],
+      "latency_sec": 5.75,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 5367,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 9
+      },
+      "llamaparse_metrics": {
+        "char_count": 1148,
+        "has_structured_table": true,
+        "table_rows": 10,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "*em ≥ 12 tuổi (GINA 2021)*\n\n<table><thead><tr><th rowspan=\"2\">Corticosteroid dạng hít (ICS)</th><th colspan=\"3\">Liều hàng ngày (<em>microgam</em>)</th></tr><tr><th>Thấp</th><th>Trung bình</th><th>Cao</th></tr></thead><tbody><tr><td>Beclometason dipropionat<br />(pMDI, hạt tiêu chuẩn, HFA)</td><td>200 - 500</td><td>> 500 - 1 000</td><td>> 1 000</td></tr><tr><td>Beclometason dipropionat (DPI<br />hoặc pMDI, hạt cực mịn, HFA)</td><td>100 - 200</td><td>> 200 - 400</td><td>> 400</td></tr><tr><td>Budesonid (DPI, hoặc pMDI,<br />hạt tiêu chuẩn, HFA)</td><td>200 - 400</td><td>> 400 - 800</td><td>> 800</td></tr><tr><td>Ciclesonid (pMDI, hạt cực mịn,<br />HFA)</td><td>80 - 160</td><td>> 160 - 320</td><td>> 320</td></tr><tr><td>Fluticason furoat (DPI)</td><td>100</td><td>100</td><td>200</td></tr><tr><td>Fluticason propionat (DPI, hoặc<br />pMDI, hạt tiêu chuẩn, HFA)</td><td>100 - 250</td><td>> 250 - 500</td><td>> 500</td></tr><tr><td>Mometason furoat (DPI)</td><td colspan=\"3\">Phụ thuộc vào dạng cụ DPI</td></tr><tr><td>Mometason furoat (pMDI, hạt<br />tiêu chuẩn, HFA)</td><td>200 - 400</td><td>200 - 400</td><td>> 400</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0054_038",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0054.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0054_crop_038_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0054_crop_038_Table.png",
+      "crop_dimensions": [
+        559,
+        225
+      ],
+      "latency_sec": 3.12,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 5750,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 12
+      },
+      "llamaparse_metrics": {
+        "char_count": 479,
+        "has_structured_table": true,
+        "table_rows": 3,
+        "dosage_tokens": 1
+      },
+      "llamaparse_markdown": "người lớn và trẻ em ≥ 12 tuổi.\n\n<table><thead><tr><th>Biểu hiện triệu chứng</th><th>Lựa chọn điều trị khởi đầu được ưu tiên</th></tr></thead><tbody><tr><td>Tất cả người bệnh</td><td>Không khuyến cáo điều trị chỉ với SABA (không có ICS).</td></tr><tr><td>Triệu chứng hen không thường xuyên (&#x3C; 2 lần/tháng).</td><td>Liều thấp ICS-formoterol khi có triệu chứng<br />Lựa chọn khác bao gồm dùng ICS mỗi lần dùng SABA với bình hít riêng lẻ hoặc phối hợp.</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0055_003",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0055.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0055_crop_003_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0055_crop_003_Table.png",
+      "crop_dimensions": [
+        555,
+        484
+      ],
+      "latency_sec": 5.55,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 3439,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 0
+      },
+      "llamaparse_metrics": {
+        "char_count": 950,
+        "has_structured_table": true,
+        "table_rows": 3,
+        "dosage_tokens": 2
+      },
+      "llamaparse_markdown": "<table><tr><td>Triệu chứng hen hoặc nhu cầu dùng thuốc cắt cơn ≥ 2 lần tháng.</td><td>Liều thấp ICS (hàng ngày) với SABA khi cần hoặc<br />Liều thấp ICS-formoterol khi cần.<br />Lựa chọn khác bao gồm LTRA (hàng ngày, kém hiệu quả hơn ICS) hoặc dùng ICS mỗi khi dùng SABA với bình hít riêng hoặc phối hợp.<br />Lưu ý sự tuân thủ dùng thuốc kiểm soát nếu cắt cơn bằng SABA.</td></tr><tr><td>Triệu chứng hen trong hầu hết các ngày hoặc thức giấc do hen ≥ 1 lần tuần, đặc biệt khi có một yếu tố nguy cơ bất kỳ.</td><td>Liều thấp ICS-LABA trong liệu pháp điều trị duy trì và cắt cơn với ICS-formoterol hoặc liệu pháp điều trị duy trì thông thường với SABA khi cần<br />hoặc<br />Liều trung bình ICS với SABA khi cần.</td></tr><tr><td>Biểu hiện khởi đầu với hen nặng không được kiểm soát hoặc đợt kịch phát.</td><td>Đợt ngắn ngày corticoid uống VÀ khởi đầu điều trị kiểm soát với liều cao ICS hoặc liều trung bình ICS-LABA + SABA khi cần.</td></tr></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0057_014",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0057.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0057_crop_014_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0057_crop_014_Table.png",
+      "crop_dimensions": [
+        563,
+        471
+      ],
+      "latency_sec": 5.56,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 3909,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 4
+      },
+      "llamaparse_metrics": {
+        "char_count": 1236,
+        "has_structured_table": true,
+        "table_rows": 11,
+        "dosage_tokens": 1
+      },
+      "llamaparse_markdown": "**Bảng 4.** *Liều corticosteroid dạng hít ở các thể tích 0 - 11 ml/nhân (GINA 2021)*\n\n<table><thead><tr><th rowspan=\"2\">Corticosteroid dạng hít (ICS)</th><th colspan=\"3\">Liều hàng ngày (<em>microgram</em>)</th></tr><tr><th><em>Thấp</em></th><th><em>Trung bình</em></th><th><em>Cao</em></th></tr></thead><tbody><tr><td>Beclometason dipropionat (pMDI, hạt tiêu chuẩn, HFA)</td><td>100 - 200</td><td>> 200 - 400</td><td>> 400</td></tr><tr><td>Beclometason dipropionat (pMDI, hạt cực mịn, HFA)</td><td>50 - 100</td><td>> 100 - 200</td><td>> 200</td></tr><tr><td>Budesonid (DPI)</td><td>100 - 200</td><td>> 200 - 400</td><td>> 400</td></tr><tr><td>Budesonid (nebules)</td><td>250 - 500</td><td>> 500 - 1 000</td><td>> 1 000</td></tr><tr><td>Ciclesonid (pMDI, hạt cực mịn, HFA)</td><td>80</td><td>> 80 - 160</td><td>> 160</td></tr><tr><td>Fluticason furoat (DPI)</td><td>50</td><td>50</td><td>n.a.</td></tr><tr><td>Fluticason propionat (DPI)</td><td>50 - 100</td><td>> 100 - 200</td><td>> 200</td></tr><tr><td>Fluticason propionat (DPI hoặc pMDI, hạt tiêu chuẩn, HFA)</td><td>50 - 100</td><td>> 100 - 200</td><td>> 200</td></tr><tr><td>Mometason furoat (pMDI, hạt tiêu chuẩn, HFA)</td><td>100</td><td>100</td><td>200</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0057_036",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0057.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0057_crop_036_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0057_crop_036_Table.png",
+      "crop_dimensions": [
+        1142,
+        276
+      ],
+      "latency_sec": 5.61,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 3909,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 4
+      },
+      "llamaparse_metrics": {
+        "char_count": 1237,
+        "has_structured_table": true,
+        "table_rows": 4,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "*Phác đồ điều trị hen 5 bậc ở trẻ em 6 - 11 tuổi theo GINA 2021.*\n\n<table><tr><td></td><th>Bậc 1</th><th>Bậc 2</th><th>Bậc 3</th><th>Bậc 4</th><th>Bậc 5</th></tr><tr><td>Thuốc kiểm soát<br />tư tiên</td><td>ICS liều thấp mỗi khi<br />dùng SABA</td><td>Hít ICS liều thấp hàng<br />ngày (xem bảng liều ICS<br />cho trẻ em)</td><td>ICS liều thấp-LABA hoặc ICS<br />liều trung bình, hoặc liều rất<br />thấp ICS-formoterol duy trì và<br />cắt cơn (liệu pháp SMART)</td><td>ICS liều trung bình-LABA,<br />hoặc liều thấp ICSformoterol duy trì và cắt cơn<br />(liệu pháp SMART). Tham<br />khảo chuyên gia</td><td>Tham khảo chuyên gia đánh<br />giá kiểu hình ± liều cao ICSLABA hoặc trị liệu bổ sung,<br />ví dụ kháng - IgE</td></tr><tr><td>Thuốc kiểm soát<br />khác</td><td>Cần nhắc ICS liều thấp<br />hàng ngày</td><td>Dùng LTRA hàng ngày<br />hoặc ICS liều thấp mỗi khi<br />dùng SABA</td><td>Liều thấp<br />ICS + LTRA</td><td>Thêm tiotropium, hoặc thêm<br />LTRA</td><td>Bổ sung kháng IL-5, hoặc<br />OCS uống liều thấp, nhưng<br />chủ y tác dụng phụ</td></tr><tr><td>Cắt cơn</td><td colspan=\"5\"><em>Khi cần cắt cơn khó thở, sử dụng thuốc kích thích beta, tác dụng ngắn (hoặc ICS-formoterol cắt cơn theo SMART như trên)</em></td></tr></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0058_007",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0058.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0058_crop_007_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0058_crop_007_Table.png",
+      "crop_dimensions": [
+        565,
+        441
+      ],
+      "latency_sec": 5.59,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4712,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 3
+      },
+      "llamaparse_metrics": {
+        "char_count": 797,
+        "has_structured_table": true,
+        "table_rows": 9,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "<table><thead><tr><th rowspan=\"2\">Corticosteroid dạng hít (ICS)</th><th>Liều thấp hàng ngày (microgam)</th></tr><tr><th>(Nhóm tuổi với dữ liệu an toàn và hiệu quả đầy đủ)</th></tr></thead><tbody><tr><td>BDP (pMDI, phần từ tiêu chuẩn, HFA)</td><td>100 (≥ 5 tuổi)</td></tr><tr><td>BDP (pMDI, phần từ siêu mịn, HFA)</td><td>50 (≥ 5 tuổi)</td></tr><tr><td>Budesonid phun sương</td><td>500 (≥ 1 tuổi)</td></tr><tr><td>Fluticasone propionat (pMDI, phần từ tiêu chuẩn, HFA)</td><td>50 (≥ 4 tuổi)</td></tr><tr><td>Fluticasone furoat (DPI)</td><td>Không nghiên cứu đầy đủ ở trẻ ≤ 5 tuổi</td></tr><tr><td>Mometason furoat (pMDI, phần từ tiêu chuẩn, HFA)</td><td>100 (≥ 5 tuổi)</td></tr><tr><td>Ciclesonid (pMDI, phần từ siêu mịn, HFA)</td><td>Không nghiên cứu đầy đủ ở trẻ ≤ 5 tuổi</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0058_010",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0058.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0058_crop_010_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0058_crop_010_Table.png",
+      "crop_dimensions": [
+        563,
+        853
+      ],
+      "latency_sec": 5.5,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4712,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 3
+      },
+      "llamaparse_metrics": {
+        "char_count": 1424,
+        "has_structured_table": true,
+        "table_rows": 6,
+        "dosage_tokens": 1
+      },
+      "llamaparse_markdown": "## 0.2. Lựa chọn thuốc kiểm soát hen ở trẻ em ≤ 5 tuổi (GINA 2021)\n\n<table><tr><td></td><th>Bậc 1</th><th>Bậc 2</th><th>Bậc 3</th><th>Bậc 4</th></tr><tr><td>Thuốc kiểm soát tru tiên</td><td></td><td>ICS liều thấp hàng ngày (xem liều dành cho trẻ em trước tuổi đi học).</td><td>Gấp đôi liều thấp ICS.</td><td>Tiếp tục thuốc kiểm soát và chuyển chuyên gia đánh giá.</td></tr><tr><td>Thuốc kiểm soát khác</td><td></td><td>LTRA mỗi ngày hoặc liều ICS ngắn quãng ngắn hạn ngay khi bị bệnh hô hấp.</td><td>Liều thấp ICS + LTRA. Xem xét chuyên gia đánh giá.</td><td>Thêm LTRA hoặc tăng số lần dùng ICS hoặc thêm ICS ngắn quãng.</td></tr><tr><td>Thuốc cắt cơn</td><td colspan=\"4\">SABA khi cần</td></tr><tr><td rowspan=\"2\">Xem xét các bậc này cho trẻ khi có:</td><td rowspan=\"2\">Nhiễm siêu vi gây khó khè không thường xuyên và có ít hoặc không triệu chứng giữa các đợt.</td><td rowspan=\"2\">* Kiêu triệu chứng không điển hình với hen, nhưng thường khó khè, cần SABA, ví dụ ≥ 3 lần/năm. Điều trị thử trong 3 tháng. Xem xét chuyển chuyên gia. * Kiêu triệu chứng phù hợp với hen và hen không kiểm soát tốt hoặc có ≥ 3 đợt kịch phát/ năm.</td><td>Đã được chẩn đoán hen và hen không được kiểm soát tốt với liều ICS thấp.</td><td>Hen không được kiểm soát tốt dù đã tăng gấp đôi liều ICS.</td></tr><tr><td colspan=\"2\">Trước khi nâng bậc, kiểm tra việc sử dụng dụng cụ hít, sự tuân thủ, phơi nhiễm và xem xét chẩn đoán khác.</td></tr></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0059_026",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0059.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0059_crop_026_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0059_crop_026_Table.png",
+      "crop_dimensions": [
+        557,
+        639
+      ],
+      "latency_sec": 5.51,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 3822,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 0
+      },
+      "llamaparse_metrics": {
+        "char_count": 943,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "## *Dạng 1: Tán liệt quở le các cơn liệt kinh (1901)*\n\n1. Cơn toàn bộ\nCơn vắng ý thức:\na. Diễn hình (động kinh cơn nhỏ).\nb. Không diễn hình.\nCơn rung giật cơ.\nCơn giật (clonic).\nCơn co cứng/trương lực (tonic).\nCơn co cứng/co giật (tonico - clonic).\nCơn mất trương lực (atonic, astatic).\n\n2. Cơn cục bộ\n2.1. Cơn cục bộ đơn thuần (không biến đổi ý thức):\na. Với dấu hiệu vận động.\nb. Với dấu hiệu cảm giác cơ thể hoặc giác quan.\nc. Với dấu hiệu thực vật.\nd. Với dấu hiệu tâm thần.\n2.2. Cơn cục bộ phức hợp (kèm biến đổi ý thức):\na. Khởi phát cục bộ đơn thuần tiếp nối có rối loạn ý thức và/ hoặc động tác tự động.\nb. Với rối loạn ý thức ngay lúc khởi phát cơn, có hoặc không kèm theo động tác tự động.\n2.3. Cơn cục bộ toàn bộ hóa thứ phát:\na. Cơn cục bộ đơn thuần toàn bộ hóa thứ phát.\nb. Cơn cục bộ phức hợp toàn bộ hóa thứ phát.\nc. Cơn cục bộ đơn thuần tiến triển sang cơn cục bộ phức hợp rồi toàn bộ hóa thứ phát.\n\n3. Cơn không phân loại được"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0059_029",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0059.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0059_crop_029_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0059_crop_029_Table.png",
+      "crop_dimensions": [
+        557,
+        364
+      ],
+      "latency_sec": 3.08,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 3822,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 0
+      },
+      "llamaparse_metrics": {
+        "char_count": 477,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "## *Đảng 2: Tán hoạt quốc tế các cộng động kinh (1989).*\n\n### I. Động kinh cục bộ\n\n#### 1.1. Nguyên phát:\n\na. Động kinh lành tính tuổi thơ có kịch phát vùng đỉnh.\n\nb. Động kinh lành tính tuổi thơ có kịch phát vùng chẩm.\n\nc. Động kinh tiên phát khi đọc.\n\n#### 1.2. Triệu chứng:\n\na. Hội chứng Kojenikov hoặc động kinh cục bộ tiếp diễn.\n\nb. Động kinh thủy não.\n\nĐộng kinh thủy thái dương.\n\nĐộng kinh thủy trán.\n\nĐộng kinh thủy đỉnh.\n\nĐộng kinh thủy chẩm.\n\n#### 1.3. Căn nguyên ẩn."
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0061_014",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0061.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0061_crop_014_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0061_crop_014_Table.png",
+      "crop_dimensions": [
+        1104,
+        920
+      ],
+      "latency_sec": 5.77,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 2863,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 0
+      },
+      "llamaparse_metrics": {
+        "char_count": 2533,
+        "has_structured_table": true,
+        "table_rows": 18,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "## Bảng 5: Một số thông số định lượng học và nồng độ huyết tương của thuốc kháng động kinh.\n\n<table><thead><tr><th>Tên thuốc</th><th>Thời gian đạt nồng độ tối đa (giờ)</th><th>Tỷ lệ gắn protein (%)</th><th>Nửa đời thải trừ (giờ)</th><th>Nồng độ trong huyết tương mg/lít (mmol/lít)</th><th>Sinh khả dụng (%)</th><th>Liều lượng mg/kg/ngày</th></tr></thead><tbody><tr><td>Phenobarbital</td><td>4 - 18</td><td>45 - 60</td><td>20 - 40 (NL)<br />40 - 70 (TE)</td><td>15 - 30<br />(65 - 130)</td><td>90</td><td>2 - 3 (NL)<br />3 - 4 (TE)</td></tr><tr><td>Primidon</td><td>6 - 8</td><td>0 - 20</td><td>6 - 22</td><td>5 - 10</td><td>100</td><td>10 - 15</td></tr><tr><td>Phenytoin</td><td>4 - 8</td><td>90</td><td>13 - 95</td><td>10 - 20<br />(40 - 80)</td><td>90</td><td>3 - 5 (NL)<br />5 - 8 (TE)</td></tr><tr><td>Ethosuximid</td><td>3 - 7</td><td>10</td><td>60 (NL)<br />30 (TE)</td><td>40 - 80<br />(300 - 600)</td><td>100</td><td>15 - 20 (NL)<br />20 - 25 (TE)</td></tr><tr><td>Carbamazepin</td><td>4 - 8</td><td>80</td><td>5 - 16</td><td>5 - 12<br />(20 - 50)</td><td>80</td><td>10 - 20 (NL)<br />20 - 25 (TE)</td></tr><tr><td>Valproat</td><td>3 - 8</td><td>90</td><td>8 - 16</td><td>50 - 100<br />(350 - 700)</td><td>100</td><td>15 - 20 (NL)<br />20 - 30 (TE)</td></tr><tr><td>Vigabatrin</td><td>1 - 2</td><td>0</td><td>5 - 7</td><td>-</td><td>100</td><td>20 - 55 (NL)<br />40 - 80 (TE)</td></tr><tr><td>Felbamat</td><td>2 - 6</td><td>25</td><td>13 - 20</td><td>-</td><td>90</td><td>15 - 45 (NL)<br />15 - 45 (TE)</td></tr><tr><td>Gabapentin</td><td>2 - 3</td><td>0</td><td>5 - 7</td><td>-</td><td>35 - 65</td><td>15 - 35</td></tr><tr><td>Lamotrigin</td><td>3</td><td>55</td><td>30</td><td>-</td><td>100</td><td>3 - 7 (NL)<br />5 - 15 (TE)</td></tr><tr><td>Tiagabin</td><td>2</td><td>95</td><td>7 - 9</td><td>-</td><td>100</td><td>0,5 - 1</td></tr><tr><td>Topiramat</td><td>3 - 4</td><td>13 - 17</td><td>20</td><td>-</td><td>90</td><td>3 - 15</td></tr><tr><td>Oxcarbazepin</td><td>4 - 5</td><td>40</td><td>8 - 10</td><td>-</td><td>100</td><td>10 - 30 (NL)<br />10 - 45 (TE)</td></tr><tr><td>Levetiracetam</td><td>1 - 3</td><td>10</td><td>6 - 8</td><td>-</td><td>100</td><td>15 - 45 (NL)</td></tr><tr><td>Diazepam</td><td>2 - 5</td><td>95</td><td>20 - 40</td><td>300 - 450</td><td>75 - 100</td><td>0,5</td></tr><tr><td>Clobazam</td><td>1 - 4</td><td>90</td><td>20</td><td>10 - 30</td><td>90</td><td>0,1</td></tr><tr><td>Clonazepam</td><td>1 - 4</td><td>85</td><td>20 - 40</td><td>10 - 30</td><td>90</td><td>0,05</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0067_011",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0067.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0067_crop_011_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0067_crop_011_Table.png",
+      "crop_dimensions": [
+        560,
+        776
+      ],
+      "latency_sec": 5.57,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4145,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 0
+      },
+      "llamaparse_metrics": {
+        "char_count": 1543,
+        "has_structured_table": true,
+        "table_rows": 26,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "## *dương dương*\n\n<table><thead><tr><th>Các nhóm cephalosprin/<br />Dạng dùng</th><th>Dạng dùng<br />đường tiêm</th><th>Dạng dùng<br />đường uống</th></tr></thead><tbody><tr><td rowspan=\"4\">Thế hệ 1</td><td>Cefazolin</td><td>Cefadroxil</td></tr><tr><td>Cefalotin</td><td>Cefalexil</td></tr><tr><td>Cefapirin</td><td>Cefradin</td></tr><tr><td>Cefradin</td><td></td></tr><tr><td rowspan=\"7\">Thế hệ 2</td><td>Cefamandol</td><td rowspan=\"2\">Cefaclor</td></tr><tr><td>Cefonicid</td></tr><tr><td>Cefuroxim</td><td>Cefprozil</td></tr><tr><td>Cephamycin</td><td>Cefuroxim axetil</td></tr><tr><td>Cefmetazol</td><td rowspan=\"3\">Loracarbef</td></tr><tr><td>Cefotetan</td></tr><tr><td>Cefoxitin</td></tr><tr><td rowspan=\"6\">Thế hệ 3</td><td>Cefoperazon</td><td>Cefdinir</td></tr><tr><td>Cefotaxim</td><td>Cefditoren</td></tr><tr><td>Ceftazidim</td><td>Cefixim</td></tr><tr><td>Ceftizoxim</td><td>Cefpodoxim</td></tr><tr><td>Ceftriaxon</td><td>Ceftibuten</td></tr><tr><td>Moxalactam</td><td></td></tr><tr><td rowspan=\"2\">Thế hệ 4</td><td>Cefepim</td><td></td></tr><tr><td>Cefpirom</td><td></td></tr><tr><td rowspan=\"2\">Thế hệ 5<br />(tác dụng trên<br />MRSA)</td><td>Ceftarolin</td><td></td></tr><tr><td>Ceftobiprol</td><td></td></tr><tr><td rowspan=\"3\">Cephalosporin<br />phức hợp chứa<br />ức chế betalactamase</td><td>Ceftolozan - tazobactam</td><td></td></tr><tr><td>Ceftazidim - avibactam</td><td></td></tr><tr><td>Cefoperazon - sulbactam</td><td></td></tr><tr><td>Sideruphore<br />cephalosporin</td><td>Cefiderocol</td><td></td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0072_014",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0072.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0072_crop_014_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0072_crop_014_Table.png",
+      "crop_dimensions": [
+        570,
+        628
+      ],
+      "latency_sec": 5.58,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 6043,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 0
+      },
+      "llamaparse_metrics": {
+        "char_count": 1617,
+        "has_structured_table": true,
+        "table_rows": 25,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "**Bảng 2. Các phản ứng có thể xảy ra khi sử dụng cephalosporin**\n\n<table><thead><tr><th>Loại phản ứng</th><th>Biểu hiện</th><th>Tần suất (%)</th></tr></thead><tbody><tr><td rowspan=\"4\">Mẫn cảm</td><td>Phát ban</td><td>1 - 3</td></tr><tr><td>Mày da</td><td>&#x3C; 1</td></tr><tr><td>Bệnh huyết thanh</td><td>&#x3C; 1</td></tr><tr><td>Phản ứng phân vệ</td><td>0,01</td></tr><tr><td rowspan=\"4\">Tiêu hóa</td><td>Tiêu chảy</td><td>1 - 19</td></tr><tr><td>Buồn nôn và nôn</td><td>1 - 6</td></tr><tr><td>Tăng men gan thoáng qua</td><td>1 - 7</td></tr><tr><td>Bùn túi mật</td><td>20 - 46<sup>a</sup></td></tr><tr><td rowspan=\"6\">Huyết học</td><td>Tăng bạch cầu ái toan</td><td>1 - 10</td></tr><tr><td>Giảm bạch cầu trung tính</td><td>&#x3C; 1</td></tr><tr><td>Giảm tiểu cầu</td><td>&#x3C; 1 - 3</td></tr><tr><td>Giảm prothrombin huyết</td><td>&#x3C; 1</td></tr><tr><td>Giảm kết tập tiểu cầu</td><td>&#x3C; 1</td></tr><tr><td>Thiếu máu tan máu</td><td>&#x3C; 1</td></tr><tr><td>Thận</td><td>Viem thận kẽ</td><td>&#x3C; 1 - 5</td></tr><tr><td rowspan=\"2\">TKTW</td><td>Co giật</td><td>&#x3C; 1</td></tr><tr><td>Bệnh não gan</td><td>&#x3C; 1</td></tr><tr><td rowspan=\"3\">Kết quả xét nghiệm dương tính giả</td><td>Xét nghiệm Coombs dương tính</td><td>3</td></tr><tr><td>Glucose niệu</td><td>Hiếm gặp</td></tr><tr><td>Creatinin huyết thanh</td><td>Hiếm gặp</td></tr><tr><td rowspan=\"4\">Khác</td><td>Sốt do thuốc</td><td>Hiếm gặp</td></tr><tr><td>Phản ứng cai rượu tương tự disulfiram<sup>b</sup></td><td>Hiếm gặp</td></tr><tr><td>Bị nhiễm</td><td>Hiếm gặp</td></tr><tr><td>Viem tĩnh mạch</td><td>Hiếm gặp</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0079_007",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0079.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0079_crop_007_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0079_crop_007_Table.png",
+      "crop_dimensions": [
+        558,
+        863
+      ],
+      "latency_sec": 5.57,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 3499,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 3
+      },
+      "llamaparse_metrics": {
+        "char_count": 1117,
+        "has_structured_table": true,
+        "table_rows": 8,
+        "dosage_tokens": 1
+      },
+      "llamaparse_markdown": "*vắc xin, sinh phẩm y tế bắt buộc)*\n\n<table><thead><tr><th>TT</th><th>Tuổi tiêm</th><th>Tên vắc xin</th><th>Phòng bệnh</th></tr></thead><tbody><tr><td colspan=\"4\">Trẻ em dưới 5 tuổi</td></tr><tr><td rowspan=\"2\">1</td><td>Trong vòng 24 giờ sau sinh</td><td>VGB</td><td>Viêm gan B</td></tr><tr><td>Trong vòng 1 tháng sau sinh</td><td>Lao (BCG)</td><td>Lao</td></tr><tr><td>2</td><td>02 tháng</td><td>Bạch hầu - ho gà - uốn ván - viêm gan B - Hib (DPT - VGB - Hib) mũi 1<br />Bại liệt (OPV) lần 1</td><td>Bạch hầu - ho gà - uốn ván, viêm gan B, viêm màng não do vi khuẩn <em>Hemophilus influenza</em> typ B. Bại liệt.</td></tr><tr><td>3</td><td>03 tháng</td><td>DPT-VGB-Hib mũi 2<br />OPV lần 2</td><td>Bạch hầu - ho gà - uốn ván, viêm gan B, viêm màng não do vi khuẩn <em>Hemophilus influenza</em> typ B. Bại liệt.</td></tr><tr><td>4</td><td>04 tháng</td><td>DPT-VGB-Hib mũi 3<br />OPV lần 3</td><td>Bạch hầu - ho gà - uốn ván, viêm gan B, viêm màng não do vi khuẩn <em>Hemophilus influenza</em> typ B. Bại liệt.</td></tr><tr><td>5</td><td>05 tháng</td><td>Bại liệt tiêm (IPV)</td><td>Bại liệt</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0079_008",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0079.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0079_crop_008_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0079_crop_008_Table.png",
+      "crop_dimensions": [
+        558,
+        278
+      ],
+      "latency_sec": 5.28,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 3499,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 3
+      },
+      "llamaparse_metrics": {
+        "char_count": 455,
+        "has_structured_table": true,
+        "table_rows": 4,
+        "dosage_tokens": 1
+      },
+      "llamaparse_markdown": "<table><tr><td>6</td><td>09 tháng</td><td>Sởi mũi 1</td><td>Sởi</td></tr><tr><td>7</td><td>12 tháng</td><td>Viêm não Nhật Bản<br />(VNNB) 2 mũi<br />(cách nhau 1 - 2 tuần).</td><td>Viêm não Nhật Bản.</td></tr><tr><td>8</td><td>18 tháng</td><td>DPT<br />Sởi - rubella.</td><td>Bạch hầu - ho gà<br />- uốn ván - sởi -<br />rubella.</td></tr><tr><td>9</td><td>24 tháng</td><td>Viêm não Nhật Bản<br />(VNNB) mũi 3.</td><td>Viêm não Nhật Bản.</td></tr></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0079_010",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0079.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0079_crop_010_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0079_crop_010_Table.png",
+      "crop_dimensions": [
+        558,
+        325
+      ],
+      "latency_sec": 5.25,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 3499,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 3
+      },
+      "llamaparse_metrics": {
+        "char_count": 509,
+        "has_structured_table": true,
+        "table_rows": 5,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "## **Thụ nữ mang thai**\n\n<table><tr><td rowspan=\"5\">10</td><td rowspan=\"5\">Phụ nữ mang thai</td><td>Vắc xin uốn ván:</td><td rowspan=\"5\">Uốn ván sơ sinh cho con, uốn ván cho mẹ.</td></tr><tr><td>Lần 1: Tiêm sớm khi có thai lần đầu.</td></tr><tr><td>Lần 2: Ít nhất 1 tháng sau lần 1.<br />Lần 3: Ít nhất 6 tháng sau lần 2 hoặc kỳ có thai lần sau.</td></tr><tr><td>Lần 4: Ít nhất 1 năm sau lần 3 hoặc kỳ có thai lần sau.</td></tr><tr><td>Lần 5: Ít nhất 1 năm sau lần 4 hoặc kỳ có thai lần sau.</td></tr></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0079_012",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0079.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0079_crop_012_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0079_crop_012_Table.png",
+      "crop_dimensions": [
+        558,
+        961
+      ],
+      "latency_sec": 5.68,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 3499,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 3
+      },
+      "llamaparse_metrics": {
+        "char_count": 1790,
+        "has_structured_table": true,
+        "table_rows": 11,
+        "dosage_tokens": 2
+      },
+      "llamaparse_markdown": "## *Bảng 2. Lịch tiêm chủng ngoại chương trình Y tế*\n\n<table><thead><tr><th>TT</th><th>Tuổi tiêm</th><th>Tên vắc xin</th><th>Phòng bệnh</th></tr></thead><tbody><tr><td>1</td><td>Trong vòng 24 giờ sau sinh</td><td>Viêm gan B (VGB)</td><td>Viêm gan B</td></tr><tr><td>2</td><td>Trong vòng 1 tháng sau sinh</td><td>Lao (BCG)</td><td>Lao</td></tr><tr><td rowspan=\"2\">3</td><td rowspan=\"2\">02 tháng</td><td>Bạch hầu - ho gà - uốn ván, VGB, Hib, bại liệt (IPV), rota (lần 1)</td><td>Bạch hầu - ho gà - uốn ván, viêm gan B, viêm màng não do vi khuẩn <em>Hemophilus influenza</em> typ B, bại liệt, tiêu chảy do virus Rota.</td></tr><tr><td>Phế cầu (PCV) (lần 1)</td><td>Viêm phổi, viêm màng não, viêm tai giữa, viêm mũi họng do phế cầu.</td></tr><tr><td rowspan=\"2\">4</td><td rowspan=\"2\">03 tháng</td><td>Bạch hầu - ho gà - uốn ván, VGB, Hib, bại liệt (IPV), rota (lần 2)</td><td>Bạch hầu - ho gà - uốn ván, viêm gan B, viêm màng não do vi khuẩn <em>Hemophilus influenza</em> typ B, bại liệt, tiêu chảy do virus Rota.</td></tr><tr><td>Phế cầu (PCV) (lần 2)</td><td>Viêm phổi, viêm màng não, viêm tai giữa, viêm mũi họng do phế cầu.</td></tr><tr><td rowspan=\"2\">5</td><td rowspan=\"2\">04 tháng</td><td>Bạch hầu - ho gà - uốn ván, VGB, Hib, bại liệt (IPV), rota (tùy loại vắc xin) (lần 3)</td><td>Bạch hầu - ho gà - uốn ván, viêm gan B, viêm màng não do vi khuẩn <em>Hemophilus influenza</em> typ B, bại liệt, tiêu chảy do virus Rota.</td></tr><tr><td>Phế cầu (PCV) (lần 3)</td><td>Viêm phổi, viêm màng não, viêm tai giữa, viêm mũi họng do phế cầu.</td></tr><tr><td rowspan=\"2\">6</td><td rowspan=\"2\">Từ 6 tháng trở lên</td><td>Cúm mùa (nhắc lại hàng năm)</td><td>Cúm mùa</td></tr><tr><td>Não mô cầu B + C (2 mũi cách nhau 6 - 8 tuần)</td><td>Viêm màng não do não mô cầu B + C</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0080_003",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0080.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0080_crop_003_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0080_crop_003_Table.png",
+      "crop_dimensions": [
+        560,
+        1564
+      ],
+      "latency_sec": 5.89,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4573,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 1
+      },
+      "llamaparse_metrics": {
+        "char_count": 2286,
+        "has_structured_table": true,
+        "table_rows": 19,
+        "dosage_tokens": 2
+      },
+      "llamaparse_markdown": "<table><tr><td>7</td><td>9 tháng</td><td>Sởi (đơn)<br />Thủy đậu<br />Vắc xin cúm (2 mũi cơ bản) cho trẻ chưa tiêm lúc 6 tháng</td><td>Bệnh sởi<br />Thủy đậu<br />Bệnh cúm do virus</td></tr><tr><td>8</td><td>Từ 9 tháng trở lên</td><td>Não mô cầu ACYW-135 (liều 1)<br />Viêm não Nhật Bản JE-CV (liều 1)</td><td>Viêm màng não và nhiễm khuẩn huyết do não mô cầu<br />Viêm não Nhật Bản</td></tr><tr><td rowspan=\"4\">9</td><td rowspan=\"4\">Từ 12 tháng trở lên</td><td>Viêm gan A (hoặc kết hợp A, B)<br />Não mô cầu ACYW-135 (liều 2)</td><td>Viêm gan A hoặc viêm gan A + B<br />Viêm màng não và nhiễm khuẩn huyết do não mô cầu</td></tr><tr><td>Viêm não Nhật Bản JEVAX (2 mũi cách nhau 1 - 2 tuần)</td><td>Viêm não Nhật Bản</td></tr><tr><td>Sởi - quai bị - rubella</td><td>Sởi - quai bị - rubella</td></tr><tr><td>Thủy đậu</td><td>Thủy đậu</td></tr><tr><td rowspan=\"2\">10</td><td rowspan=\"2\">16 - 24 tháng</td><td>Bạch hầu - ho gà - uốn ván, VGB, Hib, bại liệt (IPV) (lần 4)</td><td>Bạch hầu - ho gà - uốn ván, viêm gan B, viêm màng não do vi khuẩn <em>Hemophilus influenza</em> typ B, bại liệt</td></tr><tr><td>Phế cầu (PCV) nhắc lại (lần 4)</td><td>Viêm phổi, viêm màng não, viêm tai giữa, viêm mũi họng do phế cầu</td></tr><tr><td>11</td><td>18 tháng</td><td>Viêm gan A (nhắc lại) hoặc Viêm gan A + B</td><td>Viêm gan A hoặc A + B</td></tr><tr><td rowspan=\"5\">12</td><td rowspan=\"5\">Từ 24 tháng tuổi trở lên</td><td>Thương hàn</td><td>Thương hàn</td></tr><tr><td>Viêm não Nhật Bản JEVAX mũi 3</td><td>Viêm não Nhật Bản</td></tr><tr><td>Phế cầu (PCV-10/PCV-13)</td><td>Viêm phổi, viêm phế quản phổi và viêm màng não mù do phế cầu</td></tr><tr><td>Vắc xin tả uống - mORCVAX (2 liều uống cách nhau 14 ngày)</td><td>Tả</td></tr><tr><td>Tiêm nhắc lại một số vắc xin theo quy định</td><td>Các bệnh tương ứng</td></tr><tr><td>13</td><td>Từ 4 tuổi trở lên</td><td>DTaP-IPV hoặc Tdap</td><td>Bạch hầu - ho gà - uốn ván và bại liệt</td></tr><tr><td>14</td><td>Từ 9 - 26 tuổi</td><td>Vắc xin HPV</td><td>Ung thư cổ tử cung và các bệnh do HPV</td></tr><tr><td>15</td><td>Mọi lứa tuổi</td><td>Uốn ván</td><td>Uốn ván</td></tr><tr><td>16</td><td>Mọi lứa tuổi</td><td>Đại</td><td>Đại</td></tr><tr><td>17</td><td>Từ 6 tháng tuổi trở lên, ở vùng nguy cơ cao</td><td>Sốt vàng</td><td>Sốt vàng</td></tr></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0086_009",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0086.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0086_crop_009_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0086_crop_009_Table.png",
+      "crop_dimensions": [
+        562,
+        239
+      ],
+      "latency_sec": 5.38,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4739,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 1
+      },
+      "llamaparse_metrics": {
+        "char_count": 350,
+        "has_structured_table": true,
+        "table_rows": 5,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "<table><thead><tr><th>Loại thuốc</th><th>Liều lượng<br />(mg/kg)</th></tr></thead><tbody><tr><td>Isoniazid (H)</td><td>5 (4 - 6)</td></tr><tr><td>Rifampicin (R)</td><td>10 (8 - 12)</td></tr><tr><td>Pyrazinamid (Z)</td><td>25 (20 - 30)</td></tr><tr><td>Ethambutol (E)</td><td>Trẻ em: 20 (15 - 25)<br />Người lớn: 15 (15 - 20)</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0086_011",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0086.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0086_crop_011_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0086_crop_011_Table.png",
+      "crop_dimensions": [
+        562,
+        560
+      ],
+      "latency_sec": 5.3,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4739,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 1
+      },
+      "llamaparse_metrics": {
+        "char_count": 828,
+        "has_structured_table": true,
+        "table_rows": 13,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "<table><thead><tr><th>Nhóm thuốc</th><th colspan=\"2\">Thuốc</th></tr></thead><tbody><tr><td rowspan=\"3\">Nhóm A</td><td>Levofloxacin HOẶC<br />Moxifloxacin</td><td>Lfx<br />Mfx</td></tr><tr><td>Bedaquilin</td><td>Bdq</td></tr><tr><td>Linezolid</td><td>Lzd</td></tr><tr><td rowspan=\"2\">Nhóm B</td><td>Clofazimin</td><td>Cfz</td></tr><tr><td>Cycloserin HOẶC<br />Terizidon</td><td>Cs<br />Trd</td></tr><tr><td rowspan=\"7\">Nhóm C</td><td>Ethambutol</td><td>E</td></tr><tr><td>Delamanid</td><td>Dlm</td></tr><tr><td>Pyrazinamid</td><td>Z</td></tr><tr><td>Imipenem-cilastatin HOẶC<br />Meropenem</td><td>Ipm-Cln<br />Mpn</td></tr><tr><td>Amikacin<br />(HOẶC Streptomycin)</td><td>Am (S)</td></tr><tr><td>Ethionamid HOẶC<br />Prothionamid</td><td>Eto<br />Pto</td></tr><tr><td>Acid p-aminosalicylic</td><td>PAS</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0089_038",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0089.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0089_crop_038_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0089_crop_038_Table.png",
+      "crop_dimensions": [
+        550,
+        349
+      ],
+      "latency_sec": 5.42,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 5142,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 6
+      },
+      "llamaparse_metrics": {
+        "char_count": 794,
+        "has_structured_table": true,
+        "table_rows": 5,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "## **Dosis lượng một số vaccine viêm gan B**\n\n<table><thead><tr><th>Đối tượng dùng</th><th>Engeric B</th><th>Recombivax B</th><th>Vắc xin thế hệ 1 của Việt Nam</th></tr></thead><tbody><tr><td>Trẻ sơ sinh (mẹ có HBsAg âm tính)</td><td>10 microgam<br />/1 liều</td><td>2,5 microgam<br />/1 liều</td><td>2,5<br />microgam<br />/1 liều</td></tr><tr><td>Trẻ sơ sinh<br />(mẹ có HBsAg dương tính)</td><td>10 microgam<br />/1 liều</td><td>5 microgam<br />/1 liều</td><td>2,5<br />microgam<br />/1 liều</td></tr><tr><td>Trẻ em &#x3C; 11 tuổi</td><td>10 microgam<br />/1 liều</td><td>2,5 microgam<br />/1 liều</td><td>10 microgam<br />/1 liều</td></tr><tr><td>Trẻ em 11 - 19 tuổi</td><td>20 microgam<br />/1 liều</td><td>5 microgam<br />/1 liều</td><td>20 microgam<br />/1 liều</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0090_004",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0090.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0090_crop_004_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0090_crop_004_Table.png",
+      "crop_dimensions": [
+        565,
+        146
+      ],
+      "latency_sec": 5.02,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 5303,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 6
+      },
+      "llamaparse_metrics": {
+        "char_count": 261,
+        "has_structured_table": true,
+        "table_rows": 2,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "<table><tr><td>Người lớn</td><td>20 microgam<br />/1 liều</td><td>10 microgam<br />/1 liều</td><td>20 microgam<br />/1 liều</td></tr><tr><td>Người bị suy giảm miễn dịch</td><td>40 microgam<br />/1 liều</td><td>40 microgam<br />/1 liều</td><td></td></tr></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0098_022",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0098.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0098_crop_022_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0098_crop_022_Table.png",
+      "crop_dimensions": [
+        569,
+        416
+      ],
+      "latency_sec": 5.4,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 5469,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 0
+      },
+      "llamaparse_metrics": {
+        "char_count": 693,
+        "has_structured_table": true,
+        "table_rows": 8,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "<table><thead><tr><th>Vị trí xuất hiện</th><th>Biểu hiện lâm sàng</th></tr></thead><tbody><tr><td>Toàn thân</td><td>Phán vệ, sốt, viêm mạch, sung hạch, bệnh huyết thanh...</td></tr><tr><td>Da</td><td>Mày đay, phù mạch, sẩn ngứa, viêm da tiếp xúc, mẫn cảm ánh sáng, ngoại ban dạng sần, hồng ban nhiễm sắc cố định, hội chứng Stevens-Johnson, Lyell.</td></tr><tr><td>Phổi</td><td>Khó thở, viêm phế nang.</td></tr><tr><td>Gan</td><td>Viêm gan, tổn thương tế bào gan.</td></tr><tr><td>Tim</td><td>Viêm cơ tim.</td></tr><tr><td>Thận</td><td>Viêm cầu thận, hội chứng thận hư.</td></tr><tr><td>Máu</td><td>Ban xuất huyết giảm tiểu cầu, thiếu máu tán huyết, giảm bạch cầu hạt.</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0102_005",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0102.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0102_crop_005_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0102_crop_005_Table.png",
+      "crop_dimensions": [
+        557,
+        333
+      ],
+      "latency_sec": 5.58,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4422,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 0
+      },
+      "llamaparse_metrics": {
+        "char_count": 778,
+        "has_structured_table": true,
+        "table_rows": 9,
+        "dosage_tokens": 2
+      },
+      "llamaparse_markdown": "## *TIÊU CHÍ SỐ SCORTEN*\n\n<table><thead><tr><th>STT</th><th>Yếu tố nguy cơ</th><th>Điểm 0</th><th>Điểm 1</th></tr></thead><tbody><tr><td>1</td><td>Tuổi</td><td>&#x3C; 40</td><td>≥ 40</td></tr><tr><td>2</td><td>Mắc bệnh ác tính</td><td>Không</td><td>Có</td></tr><tr><td>3</td><td>Tần số tim</td><td>&#x3C; 120 lần/phút</td><td>≥ 120 lần/phút</td></tr><tr><td>4</td><td>Diện tích da bị loét trợt</td><td>&#x3C; 10%</td><td>≥ 10%</td></tr><tr><td>5</td><td>Urê huyết</td><td>≤ 10 mmol/lít</td><td>> 10 mmol/lít</td></tr><tr><td>6</td><td>Đường huyết</td><td>≤ 14 mmol/lít</td><td>> 14 mmol/lít</td></tr><tr><td>7</td><td>Bicarbonate huyết</td><td>≥ 20 mmol/lít</td><td>&#x3C; 20 mmol/lít</td></tr><tr><td></td><td>Tổng điểm SCORTEN</td><td></td><td>7 điểm</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0102_007",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0102.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0102_crop_007_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0102_crop_007_Table.png",
+      "crop_dimensions": [
+        557,
+        203
+      ],
+      "latency_sec": 5.0,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4422,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 0
+      },
+      "llamaparse_metrics": {
+        "char_count": 396,
+        "has_structured_table": true,
+        "table_rows": 6,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "Dạng 1: Tính tỷ lệ tử vong của người bệnh SĐS và TEN theo SCORTEN\n\n<table><thead><tr><th>STT</th><th>Điểm SCORTEN</th><th>Tỷ lệ tử vong</th></tr></thead><tbody><tr><td>1</td><td>0 - 1</td><td>3,2%</td></tr><tr><td>2</td><td>2</td><td>12,1%</td></tr><tr><td>3</td><td>3</td><td>35,3%</td></tr><tr><td>4</td><td>4</td><td>58,3%</td></tr><tr><td>5</td><td>≥ 5</td><td>> 90%</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0105_004",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0105.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0105_crop_004_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0105_crop_004_Table.png",
+      "crop_dimensions": [
+        1111,
+        644
+      ],
+      "latency_sec": 5.82,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 2059,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 0
+      },
+      "llamaparse_metrics": {
+        "char_count": 2135,
+        "has_structured_table": true,
+        "table_rows": 11,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "<table><thead><tr><th>Hội chứng</th><th>HA</th><th>M</th><th>Hô hấp</th><th>T°</th><th>Thần kinh</th><th>Đồng tử</th><th>Nhu động dạ dày ruột</th><th>Mở hơi</th><th>Khác</th></tr></thead><tbody><tr><td>Kích thích giao cảm</td><td>↑</td><td>↑</td><td>↑</td><td>↑</td><td>Kích thích</td><td>Giãn</td><td>↑</td><td>↑</td><td></td></tr><tr><td>Hôn mê yên tĩnh</td><td>↓</td><td>↓</td><td>↓</td><td>↓</td><td>↓</td><td>Co</td><td>↓</td><td></td><td>Giảm, mất các phản xạ</td></tr><tr><td>Kháng cholinergic</td><td>±</td><td>↑</td><td>↑</td><td>↑</td><td>Kích thích<br />sáng</td><td>Giãn</td><td>↓</td><td>↓</td><td>Da khô, đỏ, cầu bằng quang</td></tr><tr><td>Muscarinic</td><td>↓</td><td>↓</td><td>Co thắt<br />phế<br />quản,<br />tăng tiết</td><td>↓</td><td>Thay đổi</td><td>Co</td><td>↑<br />Nôn, đau<br />bụng, tiêu<br />chảy</td><td>↑</td><td>Tăng tiết (nước bọt, tụy, ruột, phế<br />quản, nước mắt)</td></tr><tr><td>Nicotinic</td><td>↑</td><td>↑</td><td>↓</td><td></td><td></td><td></td><td></td><td></td><td>Máy cơ, liệt cơ</td></tr><tr><td>Ngộ độc opi</td><td>↓</td><td>↓</td><td>↓</td><td>↓</td><td>Hôn mê</td><td>Co nhỏ</td><td>↓</td><td>↓</td><td>Có thể phù phổi cấp</td></tr><tr><td>Hội chứng ngoại<br />thấp</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Tăng tương lực cơ, bất thường về<br />vận động, dáng đi, tư thế</td></tr><tr><td>Các chất gây hội<br />chứng serotonin</td><td>↑</td><td>↑</td><td>Thay đổi</td><td>↑</td><td>Run, giật<br />cơ, tăng<br />tương lực<br />cơ</td><td>Giãn</td><td>↑</td><td>↑</td><td>Bản chất ngộ độc các chất gây hội<br />chứng serotonin, xu hướng run giật<br />cơ</td></tr><tr><td>Hội chứng an thần<br />kinh ác tinh</td><td>↑</td><td>↑</td><td></td><td>↑↑↑</td><td>Rối loạn ý<br />thức, cứng<br />cơ</td><td></td><td></td><td>↑</td><td>Bản chất đặc ứng, các thuốc chống<br />loạn thần</td></tr><tr><td>Hội chứng disulfiram</td><td>↓</td><td>↑</td><td>Thay đổi</td><td></td><td>Kích thích,<br />rối loạn ý<br />thức</td><td></td><td></td><td>↑</td><td>Do uống rượu và uống disulfiram,<br />ăn nấm mực hoặc dùng một số<br />kháng sinh</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0106_007",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0106.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0106_crop_007_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0106_crop_007_Table.png",
+      "crop_dimensions": [
+        555,
+        1272
+      ],
+      "latency_sec": 5.78,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 3167,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 0
+      },
+      "llamaparse_metrics": {
+        "char_count": 2385,
+        "has_structured_table": true,
+        "table_rows": 27,
+        "dosage_tokens": 1
+      },
+      "llamaparse_markdown": "## Bảng 2: Các thuốc giải độc\n\n<table><thead><tr><th>Chất độc</th><th>Thuốc giải độc</th></tr></thead><tbody><tr><td><b>Ngăn cản hấp thu chất độc qua đường tiêu hóa</b></td><td>Than hoạt: cho nhiều chất độc (trừ kim loại, các hydrocarbon, các rượu, glycol, acid, kiềm vô cơ).<br />Polyethylen glycol: rửa ruột toàn bộ</td></tr><tr><td colspan=\"2\"><b>Thuốc tân dược</b></td></tr><tr><td>Acetaminophen</td><td>N-acetylcystein</td></tr><tr><td>Các thuốc kháng cholinergic</td><td>Physostigmin, neostigmin</td></tr><tr><td>Thuốc chống đông loại kháng vitamin K</td><td>Vitamin K<sub>1</sub></td></tr><tr><td>Các benzodiazepin</td><td>Flumazenil</td></tr><tr><td>Thuốc chẹn beta giao cảm<br />Thuốc chẹn kênh calci</td><td>Calci<br />Glucagon<br />Liệu pháp insulin liều cao - đường máu bình thường (Insulin nhanh kết hợp glucose và kali)<br />Các chất ức chế phosphodiesterase (ví dụ milrinon, amrinon)</td></tr><tr><td>Các glycosid tim</td><td>Kháng thể kháng digoxin (Fab)</td></tr><tr><td>Heparin</td><td>Protamin</td></tr><tr><td>Dabigatran</td><td>Idarucizumab</td></tr><tr><td>Rivaroxaban, apixaban, edoxaban</td><td>Andexanet alpha</td></tr><tr><td>Isoniazid</td><td>Pyridoxim (lọ 5 g, chế phẩm tiêm tĩnh mạch)</td></tr><tr><td>Methotrexat</td><td>Acid folinic (leucovorin), acid folic</td></tr><tr><td>Thuốc ức chế kênh natri ở tim (ví dụ chống trầm cảm vòng)<br />Phenobarbital, salicylat</td><td>Natri bicarbonate</td></tr><tr><td>Sulfamid điều trị đái tháo đường</td><td>Glucose<br />Octreotid</td></tr><tr><td>Acid valproic</td><td>Carnitin</td></tr><tr><td colspan=\"2\"><b>Rượu, glycol</b></td></tr><tr><td>Methanol</td><td rowspan=\"2\">Ethanol (dùng chung cho ngộ độc methanol và các glycol)</td></tr><tr><td>Ethylene glycol</td></tr><tr><td>Diethylene glycol</td><td rowspan=\"2\">Fomepizol (dùng chung cho ngộ độc methanol và các glycol)</td></tr><tr><td>Butoxyethanol</td></tr><tr><td>Ethylene glycol monomethyl</td><td>Pyridoxim (ngộ độc ethylene glycol)<br />Acid folic (ngộ độc methanol)</td></tr><tr><td colspan=\"2\"><b>Hóa chất bảo vệ thực vật</b></td></tr><tr><td>Phospho hữu cơ</td><td>Atropin<br />Oxim: pralidoxim, obidoxim, HI-6</td></tr><tr><td>Carbamat</td><td>Atropin</td></tr><tr><td>Paraquat</td><td>Fuller’s earth, Bentonite clay (có thể thay thế bằng than hoạt)<br />Cyclophosphamid kết hợp methylprednisolon, sau đó dùng dexamethason</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0106_008",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0106.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0106_crop_008_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0106_crop_008_Table.png",
+      "crop_dimensions": [
+        560,
+        1576
+      ],
+      "latency_sec": 5.76,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 3167,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 0
+      },
+      "llamaparse_metrics": {
+        "char_count": 2677,
+        "has_structured_table": true,
+        "table_rows": 26,
+        "dosage_tokens": 1
+      },
+      "llamaparse_markdown": "<table><tr><td>Hóa chất diệt chuột<br />(kháng vitamin K)</td><td>Vitamin K<sub>1</sub></td></tr><tr><td>Thalli</td><td>Prussian blue</td></tr><tr><td colspan=\"2\"><b>Khí độc và các hóa chất khác</b></td></tr><tr><td>Carbon monoyd</td><td>Oxygen 100%, oxy cao áp</td></tr><tr><td>Cyanid</td><td>Bộ ba thuốc giải độc cyanid (amyl nitrit, natri nitrit, natri thiosulfat) hoặc: Hydroxocobalamin (lọ 5 g, chế phẩm tiêm tĩnh mạch).</td></tr><tr><td>Hydrogen sulfid</td><td>Natri nitrit</td></tr><tr><td>Các chất gây methemoglobin</td><td>Xanh methylen</td></tr><tr><td>Acid hydrofluoric và các hợp chất fluorid</td><td>Calci</td></tr><tr><td colspan=\"2\"><b>Kim loại</b></td></tr><tr><td>Antimony</td><td>Dimercaprol, succimer, acid dimercaptopropan-sulfonic (DMPS)</td></tr><tr><td>Arsen</td><td>Dimercaprol (BAL), acid 2,3-dimercaptosuccinic (succimer), DMPS, D-penicilamin (khi không có các thuốc gấp arsen khác)</td></tr><tr><td>Bismuth</td><td>BAL, succimer, DMPS, D-penicilamin (khi không có các thuốc gấp arsen khác)</td></tr><tr><td>Cobalt</td><td>Dinatri calci edetat, N-acetylcystein</td></tr><tr><td>Đồng</td><td>D-penicilamin, trientin, BAL</td></tr><tr><td>Chi</td><td>BAL, dinatri calci edetat, succimer, D-penicilamin</td></tr><tr><td>Mangan</td><td>Dinatri calci edetat</td></tr><tr><td>Nhôm</td><td>Deferoxamin</td></tr><tr><td>Thủy ngân</td><td>BAL (cho thủy ngân vô cơ), succimer, DMPS, D-Penicillamin</td></tr><tr><td>Niken</td><td>Diethyldithiocarbamat, disulfiram</td></tr><tr><td>Sắt</td><td>Deferoxamin</td></tr><tr><td colspan=\"2\"><b>Nọc độc</b></td></tr><tr><td>Rắn độc cán (ở Việt Nam có rất nhiều loài rắn độc khác nhau)</td><td>Tùy theo loài rắn độc cụ thể.<br />Huyết thanh kháng nọc rắn đơn giá: trung hòa đặc hiệu nọc một loài rắn độc, ví dụ huyết thanh kháng nọc rắn hồ đất (<em>Naja kaouthia</em>) dùng cho người bệnh bị nhiễm độc nọc rắn hồ đất và rắn mang miền Bắc (<em>N.atra</em>), huyết thanh kháng nọc rắn lục tre (<em>Trimesurus albolabris</em>) dùng cho người bệnh bị nhiễm độc nọc rắn lục đuôi đò, rắn lục tre.<br />Huyết thanh kháng nọc rắn đa giá: trung hòa nọc độc của nhiều loài rắn độc khác nhau.</td></tr><tr><td>Bọ cạp đốt, sưa châm, ong đốt</td><td>Trên thế giới có một số sản phẩm huyết thanh kháng nọc bọ cạp, huyết thanh kháng nọc sưa (ví dụ sưa hộp).</td></tr><tr><td colspan=\"2\"><b>Nấm độc</b></td></tr><tr><td>Nấm chứa amatoxin:<br />Nấm độc tán trắng (<em>Amanita verna</em>), nấm độc trắng hình nón (<em>A. virosa</em>).</td><td>Silibinin<br />Penicilin G<br />N-acetylcystein</td></tr><tr><td>Nấm chứa muscarin:<br />Nấm mũ khía nâu xám (<em>Inocybe fastigiata</em> hoặc <em>I. rimosa</em>)</td><td>Atropin</td></tr></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0107_003",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0107.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0107_crop_003_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0107_crop_003_Table.png",
+      "crop_dimensions": [
+        556,
+        1300
+      ],
+      "latency_sec": 5.8,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4347,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 0
+      },
+      "llamaparse_metrics": {
+        "char_count": 1904,
+        "has_structured_table": true,
+        "table_rows": 15,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "<table><tr><td colspan=\"2\"><b>Cây độc</b></td></tr><tr><td>Các alkaloid nhóm beladonna: atropin, scopolamin, hoặc hyosecyamin (ví dụ cây cà độc dược, <em>Datura Metel Lour. Datura Stramonii</em>)</td><td>Physostigmin, neostigmin</td></tr><tr><td>Các steroid tim (cốc, tríc đào, đường địa hoàng)</td><td>Kháng thể kháng digoxin (Fab)</td></tr><tr><td>Các glycosid sinh cyanid: Sản (chứa linamarin), mằng (taxiphyllin)</td><td>Bộ ba thuốc giải độc cyanid (amyl nitrit, natri nitrit, natri thiosulfat) hoặc hydroxocobalamin</td></tr><tr><td>Cau (<em>Areca catechu</em>) chứa arecolin), cây độc biển đậu (<em>Physostigma venenosum</em>) chứa physostigmin, cây chanh tim (<em>Pilocarpus jaborandi</em>) chứa pilocarpin</td><td>Atropin</td></tr><tr><td colspan=\"2\"><b>Độc tố vi khuẩn</b></td></tr><tr><td>Độc tố botulinum</td><td>Kháng độc tố botulinum</td></tr><tr><td>Độc tố uốn ván</td><td>Kháng độc tố uốn ván</td></tr><tr><td>Độc tố vi khuẩn bạch hầu</td><td>Kháng độc tố bạch hầu</td></tr><tr><td colspan=\"2\"><b>Phóng xạ</b></td></tr><tr><td>Nhiễm plutoni (plutonium), americi (americium), curi (curium) qua da, hô hấp, vết thương.<br />Nhiễm berkeli (berkeli), californi (californium), coban (cobalt), einsteini (einsteini), europi (europium), indi (indium), iridi (iridium), mangan (manganese), niobi (niobium), promethi (promethium), rutheni (ruthenium), scandi (scandium), thori (thorium), ytri (yttrium).</td><td>Diethylenetriaminpentaacetat (DTPA)</td></tr><tr><td>Caesi 137 (Caesium 137)</td><td>Prussian blue (loại thuốc giải độc)</td></tr><tr><td>Iod 131 (Iodine 131)</td><td>Kali iodid</td></tr><tr><td>Stronti 90 (Strontium 90)</td><td>Alginat<br />Các thuốc kháng acid chứa nhóm hydroxyd<br />Bari sulfat<br />Calcii gluconat<br />Amoni clorid</td></tr><tr><td>Urani 233, 235, 238 (Uranium 233, 235, 238)</td><td>Natri bicarbonat<br />Các thuốc kháng acid chứa nhóm hydroxyd</td></tr></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0111_005",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0111.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0111_crop_005_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0111_crop_005_Table.png",
+      "crop_dimensions": [
+        553,
+        400
+      ],
+      "latency_sec": 5.85,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 5405,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 1
+      },
+      "llamaparse_metrics": {
+        "char_count": 859,
+        "has_structured_table": true,
+        "table_rows": 6,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "<table><thead><tr><th>Loại ổn định</th><th>Điều kiện duy trì trong suốt tuổi thọ của sản phẩm thuốc</th></tr></thead><tbody><tr><td>Hóa học<br />(Chemical)</td><td>Mỗi được chất còn duy trì nguyên vẹn về tính chất hóa học và hàm lượng ghi trên nhãn trong giới hạn yêu cầu.</td></tr><tr><td>Vật lý (Physical)</td><td>Duy trì về đặc điểm vật lý ban đầu, bao gồm: hình thức, mùi vị, độ đồng đều phân liều, độ hòa tan, khả năng phân tán…</td></tr><tr><td>Vĩ sinh vật<br />(Microbiological)</td><td>Duy trì độ vô khuẩn hoặc ức chế phát triển vi sinh vật theo yêu cầu của chỉ tiêu chất lượng. Chất bảo quản còn duy trì hiệu quả trong phạm vi giới hạn quy định.</td></tr><tr><td>Điều trị<br />(Therapeutic)</td><td>Không thay đổi hiệu quả điều trị.</td></tr><tr><td>Độc tính<br />(Toxicological)</td><td>Không có dấu hiệu gia tăng độc tính.</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0113_008",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0113.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0113_crop_008_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0113_crop_008_Table.png",
+      "crop_dimensions": [
+        562,
+        257
+      ],
+      "latency_sec": 5.44,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4442,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 1
+      },
+      "llamaparse_metrics": {
+        "char_count": 466,
+        "has_structured_table": true,
+        "table_rows": 6,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "<table><thead><tr><th>Vùng khí hậu</th><th>Loại khí hậu</th></tr></thead><tbody><tr><td>Vùng I</td><td>Vùng ôn đới (Temperate zone)</td></tr><tr><td>Vùng II</td><td>Vùng cận nhiệt đới (Mediterranean/subtropical zone)</td></tr><tr><td>Vùng III</td><td>Vùng khô nóng (Hot dry zone)</td></tr><tr><td>Vùng IVa</td><td>Vùng nhiệt đới nóng ẩm (Hot humid/tropical zone)</td></tr><tr><td>Vùng IVb</td><td>Nhiệt đới nóng ẩm cao (Hot/higher humidity)</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0113_011",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0113.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0113_crop_011_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0113_crop_011_Table.png",
+      "crop_dimensions": [
+        562,
+        398
+      ],
+      "latency_sec": 5.6,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4442,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 1
+      },
+      "llamaparse_metrics": {
+        "char_count": 855,
+        "has_structured_table": true,
+        "table_rows": 8,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "<table><thead><tr><th>Vùng khí hậu</th><th>Nhiệt độ</th><th>Độ ẩm tương đối</th><th>Khoảng thời gian nghiên cứu tối thiểu</th></tr></thead><tbody><tr><td>Vùng I</td><td>21 °C ± 2 °C</td><td>45% RH ± 5% RH</td><td>12 tháng</td></tr><tr><td>Vùng II</td><td>25 °C ± 2 °C</td><td>60% RH ± 5% RH</td><td>12 tháng</td></tr><tr><td>Vùng III</td><td>30 °C ± 2 °C</td><td>35% RH ± 5% RH</td><td>12 tháng</td></tr><tr><td>Vùng IVa</td><td>30 °C ± 2 °C</td><td>65% RH ± 5% RH</td><td>12 tháng</td></tr><tr><td>Vùng IVb</td><td>30 °C ± 2 °C</td><td>75% RH ± 5% RH</td><td>12 tháng</td></tr><tr><td>Điều kiện lạnh<br />(Refrigerated)</td><td>5 °C ± 3 °C</td><td>Không có độ ẩm<br />(No humidity)</td><td>12 tháng</td></tr><tr><td>Điều kiện đông đá<br />(Frozen)</td><td>-15 °C ± 5 °C</td><td>Không có độ ẩm<br />(No humidity)</td><td>12 tháng</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0113_013",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0113.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0113_crop_013_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0113_crop_013_Table.png",
+      "crop_dimensions": [
+        562,
+        500
+      ],
+      "latency_sec": 5.52,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4442,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 1
+      },
+      "llamaparse_metrics": {
+        "char_count": 798,
+        "has_structured_table": true,
+        "table_rows": 5,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "gian (accelerated and intermediate stability testing conditions)\n\n<table><thead><tr><th>Vùng khí hậu</th><th>Nhiệt độ</th><th>Độ ẩm tương đối</th><th>Khoảng thời gian nghiên cứu tối thiểu</th></tr></thead><tbody><tr><td>Lão hóa cấp tốc của điều kiện bảo quản dài hạn thông thường (Accelerated ambient)</td><td>40 °C ± 2 °C</td><td>75% RH ± 5% RH</td><td>6 tháng</td></tr><tr><td>Lão hóa cấp tốc của điều kiện bảo quản lạnh (Accelerated refrigerated)</td><td>25 °C ± 2 °C</td><td>60% RH ± 5% RH</td><td>6 tháng</td></tr><tr><td>Lão hóa cấp tốc của điều kiện bảo quản đông đá (Accelerated frozen)</td><td>5 °C ± 3 °C</td><td>No humidity</td><td>6 tháng</td></tr><tr><td>Điều kiện bảo quản trung gian (Intermediate)</td><td>30 °C ± 2 °C</td><td>65% RH ± 5% RH</td><td>6 tháng</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0114_011",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0114.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0114_crop_011_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0114_crop_011_Table.png",
+      "crop_dimensions": [
+        558,
+        476
+      ],
+      "latency_sec": 5.84,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 5395,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 0
+      },
+      "llamaparse_metrics": {
+        "char_count": 1027,
+        "has_structured_table": true,
+        "table_rows": 11,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "## *Hướng dẫn về điều kiện bảo quản cụ thể:*\n\n<table><thead><tr><th>Thông tin trên nhãn</th><th>Ý nghĩa</th></tr></thead><tbody><tr><td>“Không bảo quản quá 30 °C”</td><td>Từ +2 °C đến +30 °C</td></tr><tr><td>“Không bảo quản quá 25 °C”</td><td>Từ +2 °C đến +25 °C</td></tr><tr><td>“Không bảo quản quá 15 °C”</td><td>Từ +2 °C đến +15 °C</td></tr><tr><td>“Không bảo quản quá 8 °C”</td><td>Từ +2 °C đến +8 °C</td></tr><tr><td>“Không bảo quản dưới 8 °C”</td><td>Từ +8 °C đến +25 °C</td></tr><tr><td>“Khô”, “Tránh ẩm”</td><td>Không quá 75% độ ẩm tương đối trong điều kiện bảo quản thường; hoặc với điều kiện được chứa trong bao bì chống thấm đến tận tay người bệnh.</td></tr><tr><td>“Tránh ánh sáng”</td><td>Với điều kiện được chứa trong bao bì tránh ánh sáng đến tận tay người bệnh</td></tr><tr><td>“Bảo quản lạnh”</td><td>Từ +2 °C đến +8 °C</td></tr><tr><td>“Bảo quản mát”</td><td>Từ +8 °C đến +25 °C</td></tr><tr><td>“Bảo quản đông đá”<br />(Freezer)</td><td>Từ -25 °C đến -10 °C<br /><em>(theo USP)</em></td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0126_021",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0126.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0126_crop_021_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0126_crop_021_Table.png",
+      "crop_dimensions": [
+        555,
+        267
+      ],
+      "latency_sec": 5.27,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4260,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 4
+      },
+      "llamaparse_metrics": {
+        "char_count": 523,
+        "has_structured_table": true,
+        "table_rows": 5,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "dụng liều đơn acetazolamid như sau:\n\n<table><thead><tr><th>Dạng thuốc</th><th>Thời gian bắt đầu có tác dụng (giờ)</th><th>Thời gian đạt đỉnh (giờ)</th><th>Thời gian tác dụng (giờ)</th></tr></thead><tbody><tr><td>Viên nén</td><td>1</td><td>1 - 4</td><td>8 - 12</td></tr><tr><td>Viên nang tác dụng kéo dài</td><td>2</td><td>3 - 6</td><td>18 - 24</td></tr><tr><td>Tiêm bắp</td><td>Chưa biết</td><td>Chưa biết</td><td>Chưa biết</td></tr><tr><td>Tiêm tĩnh mạch</td><td>2 phút</td><td>0,25</td><td>4 - 5</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0129_043",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0129.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0129_crop_043_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0129_crop_043_Table.png",
+      "crop_dimensions": [
+        576,
+        323
+      ],
+      "latency_sec": 4.64,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4905,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 32
+      },
+      "llamaparse_metrics": {
+        "char_count": 822,
+        "has_structured_table": true,
+        "table_rows": 6,
+        "dosage_tokens": 21
+      },
+      "llamaparse_markdown": "khiên cáo theo dõi triệu chứng và cân nặng của bệnh nhân như sau.\n\n<table><thead><tr><th rowspan=\"2\">Đối tượng bệnh nhân và cân nặng</th><th colspan=\"3\">Thể tích dung dịch truyền tĩnh mạch glucose 5% hoặc natri clorid 0,9% dùng pha loãng dung dịch tiêm acetylcystein đậm đặc</th></tr><tr><th>Liều thứ nhất<br />150 mg/kg truyền trong 1 giờ</th><th>Liều thứ 2<br />50 mg/kg truyền trong 4 giờ</th><th>Liều thứ 3<br />100 mg/kg truyền trong 16 giờ</th></tr></thead><tbody><tr><td>Người lớn và trẻ em > 40 kg</td><td>200 ml</td><td>500 ml</td><td>1 000 ml</td></tr><tr><td>Trẻ em 20 - 40 kg</td><td>100 ml</td><td>250 ml</td><td>500 ml</td></tr><tr><td>Trẻ em &#x3C; 20 kg</td><td>3 ml/kg</td><td>7 ml/kg</td><td>14 ml/kg</td></tr><tr><td>Trẻ sơ sinh</td><td>3 ml/kg</td><td>7 ml/kg</td><td>14 ml/kg</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0132_034",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0132.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0132_crop_034_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0132_crop_034_Table.png",
+      "crop_dimensions": [
+        550,
+        267
+      ],
+      "latency_sec": 6.17,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4031,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 34
+      },
+      "llamaparse_metrics": {
+        "char_count": 615,
+        "has_structured_table": true,
+        "table_rows": 4,
+        "dosage_tokens": 16
+      },
+      "llamaparse_markdown": "**mẫu sau.**\n\n<table><thead><tr><th>Chế độ liều<br />với chức năng thận<br />bình thường</th><th>Độ thanh thải<br />creatinin<br />(ml/phút)</th><th>Liều hiệu chỉnh</th></tr></thead><tbody><tr><td>200 mg, mỗi 4 giờ,<br />5 lần/ngày</td><td>> 10<br />0 - 10</td><td>Không cần hiệu chỉnh<br />200 mg, mỗi 12 giờ</td></tr><tr><td>400 mg, mỗi 12 giờ</td><td>> 10<br />0 - 10</td><td>Không cần hiệu chỉnh<br />200 mg, mỗi 12 giờ</td></tr><tr><td>800 mg, mỗi 4 giờ,<br />5 lần/ngày</td><td>> 25<br />10 - 25<br />0 - 10</td><td>Không cần hiệu chỉnh<br />800 mg, mỗi 8 giờ<br />800 mg, mỗi 12 giờ</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0132_036",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0132.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0132_crop_036_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0132_crop_036_Table.png",
+      "crop_dimensions": [
+        555,
+        246
+      ],
+      "latency_sec": 5.01,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4031,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 34
+      },
+      "llamaparse_metrics": {
+        "char_count": 423,
+        "has_structured_table": true,
+        "table_rows": 6,
+        "dosage_tokens": 8
+      },
+      "llamaparse_markdown": "hơn sau.\n\n<table><thead><tr><th>Độ thanh thải creatinin (ml/phút)</th><th>Liều hiệu chỉnh</th></tr></thead><tbody><tr><td>> 80</td><td>Không hiệu chỉnh</td></tr><tr><td>50 - 80</td><td>200 - 800 mg, mỗi 6 - 8 giờ</td></tr><tr><td>25 - 50</td><td>200 - 800 mg, mỗi 8 - 12 giờ</td></tr><tr><td>10 - 25</td><td>200 - 800 mg, mỗi 12 - 24 giờ</td></tr><tr><td>&#x3C; 10</td><td>200 - 400 mg, mỗi 24 giờ</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0132_040",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0132.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0132_crop_040_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0132_crop_040_Table.png",
+      "crop_dimensions": [
+        555,
+        248
+      ],
+      "latency_sec": 5.32,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4031,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 34
+      },
+      "llamaparse_metrics": {
+        "char_count": 435,
+        "has_structured_table": true,
+        "table_rows": 5,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "Lựa chọn truyền tĩnh mạch trên bệnh nhân suy thận như sau:\n\n<table><thead><tr><th>Độ thanh thải creatinin (ml/phút)</th><th>Tỷ lệ % so với liều khuyến cáo</th><th>Khoảng cách giữa các lần dùng thuốc (giờ)</th></tr></thead><tbody><tr><td>> 50</td><td>100%</td><td>8</td></tr><tr><td>25 - 50</td><td>100%</td><td>12</td></tr><tr><td>10 - 25</td><td>100%</td><td>24</td></tr><tr><td>0 - 10</td><td>50%</td><td>24</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0132_042",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0132.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0132_crop_042_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0132_crop_042_Table.png",
+      "crop_dimensions": [
+        555,
+        179
+      ],
+      "latency_sec": 5.26,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4031,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 34
+      },
+      "llamaparse_metrics": {
+        "char_count": 298,
+        "has_structured_table": true,
+        "table_rows": 4,
+        "dosage_tokens": 4
+      },
+      "llamaparse_markdown": "<table><thead><tr><th>Độ thanh thải creatinin (ml/phút)</th><th>Liều hiệu chỉnh</th></tr></thead><tbody><tr><td>> 50</td><td>Không cần hiệu chỉnh</td></tr><tr><td>10 - 50</td><td>5 mg/kg, cách nhau 12 - 24 giờ</td></tr><tr><td>&#x3C; 10</td><td>2,5 mg/kg, cách nhau 24 giờ</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0136_029",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0136.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0136_crop_029_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0136_crop_029_Table.png",
+      "crop_dimensions": [
+        549,
+        295
+      ],
+      "latency_sec": 5.33,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4375,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 15
+      },
+      "llamaparse_metrics": {
+        "char_count": 637,
+        "has_structured_table": true,
+        "table_rows": 10,
+        "dosage_tokens": 16
+      },
+      "llamaparse_markdown": "<table><thead><tr><th>Cân nặng (kg)</th><th>Liều dùng PAS</th></tr></thead><tbody><tr><td>5</td><td>500 mg, 2 lần/ngày</td></tr><tr><td>6 - 7</td><td>750 mg, 2 lần/ngày</td></tr><tr><td>8 - 10</td><td>1 000 mg, 2 lần/ngày</td></tr><tr><td>11 - 14</td><td>1 500 mg, 2 lần/ngày</td></tr></tbody></table>\n\n<table><thead><tr><th>Cân nặng (kg)</th><th>Liều dùng PAS</th></tr></thead><tbody><tr><td>15 - 18</td><td>2 000 mg,<br />2 lần/ngày</td></tr><tr><td>19 - 22</td><td>2 500 mg,<br />2 lần/ngày</td></tr><tr><td>23 - 26</td><td>3 000 mg,<br />2 lần/ngày</td></tr><tr><td>27 - 30</td><td>3 500 mg,<br />2 lần/ngày</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0145_033",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0145.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0145_crop_033_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0145_crop_033_Table.png",
+      "crop_dimensions": [
+        553,
+        190
+      ],
+      "latency_sec": 5.11,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4086,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 27
+      },
+      "llamaparse_metrics": {
+        "char_count": 314,
+        "has_structured_table": true,
+        "table_rows": 3,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "<table><thead><tr><th>Chỉ định</th><th>Liều trung bình<br />(ml/kg)</th><th>Tổng thể tích<br />(tối thiểu - tối đa) (ml)</th></tr></thead><tbody><tr><td>Chụp tĩnh mạch</td><td>2,6</td><td>100 - 200</td></tr><tr><td>Chụp mạch kỹ thuật số<br />(đường động mạch)</td><td>3,1</td><td>75 - 360</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0145_036",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0145.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0145_crop_036_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0145_crop_036_Table.png",
+      "crop_dimensions": [
+        565,
+        1562
+      ],
+      "latency_sec": 3.83,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4086,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 27
+      },
+      "llamaparse_metrics": {
+        "char_count": 3373,
+        "has_structured_table": true,
+        "table_rows": 8,
+        "dosage_tokens": 40
+      },
+      "llamaparse_markdown": "<table><thead><tr><th>Chỉ định</th><th>Liều lượng và cách dùng</th></tr></thead><tbody><tr><td>Chụp tim mạch ở trẻ em</td><td>Có thể đưa thuốc vào buồng tim hoặc mạch máu lớn bằng cathete.<br />Trẻ lớn: Để chụp tim mạch qua cathete thường dùng liều đơn 30 - 45 ml.<br />Trẻ sơ sinh và trẻ nhỏ: Liều đơn khoảng 1,5 ml/kg (tứ 1 - 2 ml/kg). Tổng liều thường không vượt quá 5 ml/kg.</td></tr><tr><td>Chụp động mạch vành chọn lọc có hoặc không có chụp thất trái</td><td>Liều thường dùng ở người lớn để chụp mạch vành trái là 8 ml (tứ 2 - 14 ml) và chụp mạch vành phải là 5 ml (tứ 1 - 10 ml). Có thể nhắc lại liều nếu cần đến tổng liều 150 ml. Để chụp thất trái, liều thường dùng ở người lớn là liều đơn 45 ml (tứ 35 - 45 ml) và nhắc lại nếu cần. Tổng liều chụp mạch vành chọn lọc và chụp thất trái không quá 250 ml.</td></tr><tr><td>Chụp động mạch ngoại biên</td><td>Liều đơn ở người lớn để đánh giá dòng chảy chủ - chiều là 45 ml (tứ 20 - 80 ml). Liều đơn người lớn chụp động mạch chiều chung, động mạch chiều ngoài và động mạch đùi là 30 ml (tứ 10 - 50 ml). Có thể lặp lại nếu cần. Với động mạch ở chi trên, liều đơn thường dùng ở người lớn là 20 ml (tứ 15 - 30 ml), nhắc lại nếu cần. Tổng liều không vượt quá 250 ml.</td></tr><tr><td>Chụp động mạch chủ và chụp chọn lọc động mạch tạng</td><td>Liều thường dùng tiêm vào động mạch chủ là 25 - 50 ml, động mạch thân tạng là 40 ml, động mạch mạc treo tràng trên là 20 - 40 ml, động mạch mạc treo tràng dưới là 8 - 15 ml. Có thể lặp lại nếu cần. Tổng liều không vượt quá 250 ml.</td></tr><tr><td>Chụp mạch não</td><td rowspan=\"2\">Liều thường dùng thay đổi theo vị trí và kỹ thuật tiêm, tuổi và tình trạng bệnh nhân.<br />Ở người lớn, liều thường dùng là 9 ml (6 - 12 ml) với động mạch cảnh chung và 8 ml (5 - 12 ml) với động mạch đốt sống. Có thể tiêm thêm nếu có chỉ định. Khi tiêm vào cung động mạch kết hợp chụp mạch não, liều thường dùng là 40 ml (30 - 50 ml). Tổng liều không vượt quá 150 ml.<br />Thể tích và nồng độ thuốc dùng trong chụp số hóa xóa nền (đường động mạch) là 50% trở xuống so với các quy trình chụp thông thường. Nồng độ thường được dùng nhất là pha loãng tỷ lệ 1:1 với nước cất pha tiêm tạo thành dung dịch chứa 160 mg iod/ml và đẳng trương.<br />Thể tích thuốc gợi ý dùng để tiêm vào các vị trí như sau:<br />Động mạch cảnh: 6 - 10 ml.<br />Động mạch đốt sống: 4 - 8 ml.<br />Động mạch chủ: 25 - 50 ml.<br />Động mạch dưới đòn và động mạch cánh tay: 2 - 20 ml.<br />Các nhánh chính của động mạch chủ bụng: 2 - 20 ml.<br />Có thể lặp lại nếu cần. Nên tiêm với tốc độ tương tự tốc độ dòng chảy ở mạch máu đó.</td></tr><tr><td>Chụp mạch số hóa xóa nền (tiêm thuốc vào động mạch)</td></tr><tr><td>Chụp mạch số hóa xóa nền (tiêm thuốc vào tĩnh mạch)</td><td>Có thể tiêm thuốc vào trung tâm (tĩnh mạch chủ trên, tĩnh mạch chủ dưới hoặc tâm nhĩ phải) hoặc ngoại biên (tĩnh mạch cánh tay). Để tiêm vào trung tâm, có thể đưa cathete từ hố trụ vào tĩnh mạch nền cánh tay hoặc tĩnh mạch cánh tay đầu giữa hoặc từ cẳng chân vào tĩnh mạch đùi và đưa vào đoạn tĩnh mạch chủ liên quan. Để tiêm ở ngoại biên, đưa cathete từ hố trụ vào tĩnh mạch cánh tay có kích thước phù hợp. Để giảm nguy cơ thoát mạch khi tiêm ngoại biên, nên dùng cathete có chiều dài khoảng 20 cm.<br />Tùy vào vùng chụp, liều thường dùng cho 1 lần tiêm là 30 - 50 ml. Có thể lặp lại nếu cần. Tổng liều không vượt quá 250 ml.</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0148_033",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0148.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0148_crop_033_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0148_crop_033_Table.png",
+      "crop_dimensions": [
+        557,
+        186
+      ],
+      "latency_sec": 5.08,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 3905,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 26
+      },
+      "llamaparse_metrics": {
+        "char_count": 314,
+        "has_structured_table": true,
+        "table_rows": 3,
+        "dosage_tokens": 0
+      },
+      "llamaparse_markdown": "<table><thead><tr><th>Chỉ định</th><th>Liều trung bình<br />(ml/kg)</th><th>Tổng thể tích<br />(tối thiểu - tối đa) (ml)</th></tr></thead><tbody><tr><td>Chụp tĩnh mạch</td><td>2,6</td><td>100 - 200</td></tr><tr><td>Chụp mạch kỹ thuật số<br />(đương động mạch)</td><td>3,1</td><td>75 - 360</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0148_036",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0148.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0148_crop_036_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0148_crop_036_Table.png",
+      "crop_dimensions": [
+        568,
+        1556
+      ],
+      "latency_sec": 3.54,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 3905,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 26
+      },
+      "llamaparse_metrics": {
+        "char_count": 3373,
+        "has_structured_table": true,
+        "table_rows": 8,
+        "dosage_tokens": 40
+      },
+      "llamaparse_markdown": "<table><thead><tr><th>Chỉ định</th><th>Liều lượng và cách dùng</th></tr></thead><tbody><tr><td colspan=\"2\">Có thể đưa thuốc vào buồng tim hoặc mạch máu lớn bằng cathete.<br />Trẻ lớn: Để chụp tim mạch qua cathete thường dùng liều đơn 30 - 45 ml.<br />Trẻ sơ sinh và trẻ nhỏ: Liều đơn khoảng 1,5 ml/kg (tứ 1 - 2 ml/kg). Tổng liều thường không vượt quá 5 ml/kg.<br />Liều thường dùng ở người lớn để chụp mạch vành trái là 8 ml (tứ 2 - 14 ml) và chụp mạch vành phải là 5 ml (tứ 1 - 10 ml). Có thể nhắc lại liều nếu cần đến tổng liều 150 ml. Để chụp thất trái, liều thường dùng ở người lớn là liều đơn 45 ml (tứ 35 - 45 ml) và nhắc lại nếu cần. Tổng liều chụp mạch vành chọn lọc và chụp thất trái không quá 250 ml.</td></tr><tr><td>Chụp tim mạch ở trẻ em<br />Chụp động mạch vành chọn lọc có hoặc không có chụp thất trái</td><td></td></tr><tr><td>Chụp động mạch ngoại biên</td><td>Liều đơn ở người lớn để đánh giá dòng chảy chủ - phụ là 45 ml (tứ 20 - 80 ml). Liều đơn người lớn chụp động mạch chủ chung, động mạch chủ ngoài và động mạch đùi là 30 ml (tứ 10 - 50 ml). Có thể lặp lại nếu cần. Với động mạch ở chi trên, liều đơn thường dùng ở người lớn là 20 ml (tứ 15 - 30 ml), nhắc lại nếu cần. Tổng liều không vượt quá 250 ml.</td></tr><tr><td>Chụp động mạch chủ và chụp chọn lọc động mạch tạng</td><td>Liều thường dùng tiêm vào động mạch chủ là 25 - 50 ml, động mạch thân tạng là 40 ml, động mạch mạc treo tràng trên là 20 - 40 ml, động mạch mạc treo tràng dưới là 8 - 15 ml. Có thể lặp lại nếu cần. Tổng liều không vượt quá 250 ml.</td></tr><tr><td>Chụp mạch não</td><td>Liều thường dùng thay đổi theo vị trí và kỹ thuật tiêm, tuổi và tình trạng bệnh nhân.<br />Ở người lớn, liều thường dùng là 9 ml (6 - 12 ml) với động mạch cảnh chung và 8 ml (5 - 12 ml) với động mạch đốt sống. Có thể tiêm thêm nếu có chỉ định. Khi tiêm vào cung động mạch kết hợp chụp mạch não, liều thường dùng là 40 ml (30 - 50 ml). Tổng liều không vượt quá 150 ml.</td></tr><tr><td>Chụp mạch số hóa xóa nền (tiêm thuốc vào động mạch)</td><td>Thể tích và nồng độ thuốc dùng trong chụp số hóa xóa nền (đường động mạch) là 50% trở xuống so với các quy trình chụp thông thường. Nồng độ thường được dùng nhất là pha loãng tỷ lệ 1:1 với nước cất pha tiêm tạo thành dung dịch chứa 160 mg iod/ml và đẳng trương.<br />Thể tích thuốc gợi ý dùng để tiêm vào các vị trí như sau:<br />Động mạch cảnh: 6 - 10 ml.<br />Động mạch đốt sống: 4 - 8 ml.<br />Động mạch chủ: 25 - 50 ml.<br />Động mạch dưới đòn và động mạch cánh tay: 2 - 20 ml.<br />Các nhánh chính của động mạch chủ bụng: 2 - 20 ml.<br />Có thể lặp lại nếu cần. Nên tiêm với tốc độ tương tự tốc độ dòng chảy ở mạch máu đó.</td></tr><tr><td>Chụp mạch số hóa xóa nền (tiêm thuốc vào tĩnh mạch)</td><td>Có thể tiêm thuốc vào trung tâm (tĩnh mạch chủ trên, tĩnh mạch chủ dưới hoặc tâm nhĩ phải) hoặc ngoại biên (tĩnh mạch cánh tay). Để tiêm vào trung tâm, có thể đưa cathete từ hố trụ vào tĩnh mạch nền cánh tay hoặc tĩnh mạch cánh tay đầu giữa hoặc từ cẳng chân vào tĩnh mạch đùi và đưa vào đoạn tĩnh mạch chủ liên quan. Để tiêm ở ngoại biên, đưa cathete từ hố trụ vào tĩnh mạch cánh tay có kích thước phù hợp. Để giảm nguy cơ thoát mạch khi tiêm ngoại biên, nên dùng cathete có chiều dài khoảng 20 cm.<br />Tùy vào vùng chụp, liều thường dùng cho 1 lần tiêm là 30 - 50 ml. Có thể lặp lại nếu cần. Tổng liều không vượt quá 250 ml.</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0149_003",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0149.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0149_crop_003_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0149_crop_003_Table.png",
+      "crop_dimensions": [
+        565,
+        1560
+      ],
+      "latency_sec": 3.55,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 3678,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 20
+      },
+      "llamaparse_metrics": {
+        "char_count": 3107,
+        "has_structured_table": true,
+        "table_rows": 10,
+        "dosage_tokens": 41
+      },
+      "llamaparse_markdown": "<table><thead><tr><th>Chi định</th><th>Liều lượng và cách dùng</th></tr></thead><tbody><tr><td>Chụp mạch sô hóa xoa nên (tiêm thuốc vào tĩnh mạch)</td><td>Tốc độ tiêm phụ thuộc vào vị trí đặt cathete và kích thước mạch máu. Tốc độ tiêm vào cathete ở tĩnh mạch trung tâm từ 10 - 30 ml/giây, ở tĩnh mạch ngoại biên từ 12 - 20 ml/giây. Khi tiêm thuốc cân quang có thể còn lại ở tĩnh mạch cánh tay thêm một thời gian nữa nên có thể tiêm thêm 20 - 25 ml dextrose 5% hoặc nước muối sinh lý ngay sau khi tiêm thuốc cân quang.</td></tr><tr><td>Chụp tĩnh mạch ngoại biên</td><td>Liều đơn thường dùng cho người lớn từ 50 - 100 ml. Liều có thể thay đổi tùy vào trọng lượng và tình trạng bệnh nhân, kỹ thuật thực hiện. Có thể dùng nồng độ thấp hơn (200 mg iod/ml) bằng cách pha mỗi ml thuốc (320 mg iod/ml) với 0,6 ml nước muối sinh lý hoặc glucose 5% và dùng với liều thông thường là 75 - 150 ml. Sau đó, tiêm tĩnh mạch bằng các dung môi nói trên để làm sạch thuốc cân quang.</td></tr><tr><td>Chụp hệ tiết niệu đưa thuốc qua đường tĩnh mạch</td><td>Sau khi tiêm tĩnh mạch thuốc cân quang sẽ nhanh chóng được thải trừ bởi thận. Liều thường dùng ở người lớn là 50 - 75 ml (0,7 - 1,0 ml/kg). Tổng liều thường tiêm trong vòng 30 - 90 giây. Có thể dùng liều cao hơn nếu cần. Liều dùng ở trẻ sơ sinh và trẻ em: Dưới 6 tháng tuổi: 3 ml/kg, trên 6 tháng tuổi: 2 ml/kg. Tổng liều không quá 5 ml/kg.</td></tr><tr><td>Chụp cắt lớp vi tính vùng đầu có dùng thuốc cân quang</td><td>Người lớn cân nặng đến 68 kg, liều thường dùng khoảng 2 ml/kg. Nếu cân nặng hơn 68 kg thường dùng đến liều 135 ml nhưng không quá 150 ml.</td></tr><tr><td>Chụp cắt lớp vi tính cơ thể có dùng thuốc cân quang</td><td>Có thể tiêm liều nạp hoặc truyền nhanh hoặc kết hợp cả hai. Tùy vào vùng chụp, có thể dùng liều 30 - 150 ml. Nếu cần kéo dài có thể dùng đến liều 150 ml, thường dùng liều nạp 25 - 50 ml sau đó truyền nhanh phần còn lại.</td></tr><tr><td>Chụp khớp</td><td>Chụp khớp thường được thực hiện sau khi gây tê tại chỗ. Lượng thuốc cân quang phụ thuộc vào kích thước khớp và kỹ thuật chụp. Liều thường dùng gợi ý cho các khớp ở người lớn như sau: Khớp gối, khớp hông: 5 - 15 ml. Khớp vai, khớp mắt cổ chân: 5 - 20 ml. Khớp thái dương hàm: 0,5 - 0,7 ml. Liều này có thể thay đổi tùy vào khớp.</td></tr><tr><td>Chụp tử cung - vòi trứng</td><td>Tổng liều thay đổi tùy vào thay đổi về giải phẫu và tiến trình bệnh. Liều thường dùng từ 5 - 15 ml, tiêm chậm dưới hướng dẫn của màn huỳnh quang.</td></tr><tr><td>Chụp hệ tiêu hóa</td><td><em>Chụp thường quy hệ tiêu hóa:</em><br />Đường uống: Người lớn 200 ml thuốc được thêm vào 250 ml nước, tổng liều &#x3C; 500 ml. Trẻ em: 40 ml thuốc được thêm vào 10 ml nước, tổng liều &#x3C; 100 ml.<br />Đường trực tràng: Người lớn 400 ml thuốc được thêm vào 400 ml nước, tổng liều &#x3C; 1 500 ml. Trẻ em: 30 - 150 ml thuốc, tổng liều &#x3C; 200 ml.<br /><em>Chụp cắt lớp vi tính ở người lớn:</em><br />Uống 50 ml thuốc được thêm vào 950 ml nước. Tổng liều &#x3C; 1 300 ml.</td></tr><tr><td>Chụp tuyến nước bọt</td><td>Tiêm vào ống tiết. Liều thường dùng 3 ml (trong khoảng 1 - 6 ml).</td></tr></tbody></table>"
+    },
+    {
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0166_044",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0166.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0166_crop_044_Table.png",
+      "crop_path": "crops\\duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0166_crop_044_Table.png",
+      "crop_dimensions": [
+        561,
+        421
+      ],
+      "latency_sec": 4.56,
+      "error": null,
+      "old_ocr_metrics": {
+        "char_count": 4236,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 22
+      },
+      "llamaparse_metrics": {
+        "char_count": 630,
+        "has_structured_table": true,
+        "table_rows": 13,
+        "dosage_tokens": 1
+      },
+      "llamaparse_markdown": "Ví dụ:\n\n<table><thead><tr><th>Trọng lượng cơ thể<br />(kg)</th><th>Tốc độ dịch truyền<br />(ml/phút trong 6 phút với<br />tổng liều 0,84 mg/kg)</th></tr></thead><tbody><tr><td>45 - 49</td><td>2,1</td></tr><tr><td>50 - 54</td><td>2,3</td></tr><tr><td>55 - 59</td><td>2,6</td></tr><tr><td>60 - 64</td><td>2,8</td></tr><tr><td>65 - 69</td><td>3,0</td></tr><tr><td>70 - 74</td><td>3,3</td></tr><tr><td>75 - 79</td><td>3,5</td></tr><tr><td>80 - 84</td><td>3,8</td></tr><tr><td>85 - 89</td><td>4,0</td></tr><tr><td>90 - 94</td><td>4,2</td></tr><tr><td>95 - 99</td><td>4,4</td></tr><tr><td>100 - 104</td><td>4,7</td></tr></tbody></table>"
+    }
+  ]
+}

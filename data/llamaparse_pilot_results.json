@@ -1,0 +1,277 @@
+{
+  "summary": {
+    "total_tables_tested": 6,
+    "old_ocr_structured_table_rate": 0.0,
+    "llamaparse_structured_table_rate": 1.0,
+    "old_ocr_total_table_rows": 0,
+    "llamaparse_total_table_rows": 49,
+    "old_ocr_total_dosage_tokens": 161,
+    "llamaparse_total_dosage_tokens": 159,
+    "avg_latency_sec": 5.52
+  },
+  "samples": [
+    {
+      "index": 1,
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0132_034",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0132.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0132_crop_034_Table.png",
+      "crop_dimensions": [
+        550,
+        267
+      ],
+      "latency_sec": 6.17,
+      "old_ocr_metrics": {
+        "char_count": 4031,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 34,
+        "dosage_examples": [
+          "800 mg",
+          "800 mg",
+          "800 mg",
+          "400 mg",
+          "24 giờ",
+          "7 ngày",
+          "24 giờ",
+          "8 giờ"
+        ]
+      },
+      "llamaparse_metrics": {
+        "char_count": 615,
+        "has_structured_table": true,
+        "table_rows": 4,
+        "dosage_tokens": 16,
+        "dosage_examples": [
+          "200 mg",
+          "4 giờ",
+          "5 lần",
+          "200 mg",
+          "12 giờ",
+          "400 mg",
+          "12 giờ",
+          "200 mg"
+        ]
+      },
+      "old_ocr_snippet": "Aciclovir\n133\nlẩn ngày; vỉcc\nlieu\ncân\nduvc\nhỉệu chinh\nsinh duc trong giai\ncuói\n200\n800 mg; mỗi 6 - 8\n25\n200\n800 mg; mỗỉ 8\n12\nphát; cân nhẳc tảỉ sử\n10\n25\n200\n800 mg. mỗỉ 12\n24 gỉở\ntrên các bệnh nhân suy giảm miễn dich:\n10\n200\n400 mg; mỗỉ 24 giờ\nĐung\nTrên các bệnh nhân thẩm tách máu, cần bổ sung thêm một lỉều\n200\nngay sau khi thẩm tách.\ncẩn bổ sung thêm liều\ntrường\nTr em từr\ndến < 2 tuổi:\n100\n200 mgllần; 4\nlẩnngảy\nhợp thẩm phân phúc mạc\nTruyen tinh mạch:\nTruyền tĩnh mạch:\nLiều tỉêm truyền tĩnh\ntrên bệnh nhân suy thận như sau:\nzoster (bệnh Zona):\nĐưởng\nĐộ thanh thai\nTỷ lệ % s0 với liều\nKhoảng cách giữa\nNguời lón và trẻ em 2 12 tuổi:\n800\nmglần; 5 lầnngày, trong\ncreatinin\nkhuyến cáo\ncác lần\nthuốc",
+      "llamaparse_markdown": "**mẫu sau.**\n\n<table><thead><tr><th>Chế độ liều<br />với chức năng thận<br />bình thường</th><th>Độ thanh thải<br />creatinin<br />(ml/phút)</th><th>Liều hiệu chỉnh</th></tr></thead><tbody><tr><td>200 mg, mỗi 4 giờ,<br />5 lần/ngày</td><td>> 10<br />0 - 10</td><td>Không cần hiệu chỉnh<br />200 mg, mỗi 12 giờ</td></tr><tr><td>400 mg, mỗi 12 giờ</td><td>> 10<br />0 - 10</td><td>Không cần hiệu chỉnh<br />200 mg, mỗi 12 giờ</td></tr><tr><td>800 mg, mỗi 4 giờ,<br />5 lần/ngày</td><td>> 25<br />10 - 25<br />0 - 10</td><td>Không cần hiệu chỉnh<br />800 mg, mỗi 8 giờ<br />800 mg, mỗi 12 giờ</td></tr></tbody></table>"
+    },
+    {
+      "index": 2,
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0129_043",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0129.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0129_crop_043_Table.png",
+      "crop_dimensions": [
+        576,
+        323
+      ],
+      "latency_sec": 4.64,
+      "old_ocr_metrics": {
+        "char_count": 4905,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 32,
+        "dosage_examples": [
+          "300 ml",
+          "59 kg",
+          "19 kg",
+          "2,5 g",
+          "2 giờ",
+          "30 giờ",
+          "21 giờ",
+          "50 mg"
+        ]
+      },
+      "llamaparse_metrics": {
+        "char_count": 822,
+        "has_structured_table": true,
+        "table_rows": 6,
+        "dosage_tokens": 21,
+        "dosage_examples": [
+          "150 mg",
+          "1 giờ",
+          "50 mg",
+          "4 giờ",
+          "100 mg",
+          "16 giờ",
+          "40 kg",
+          "200 ml"
+        ]
+      },
+      "old_ocr_snippet": "130\nAcctylcystein\nDTQGVN 3\ndang thuóc\nđể làm\nglucosc 5%, hoặc natri clorid 0,9% (trong truờng hợp\ndugc dung djch tỉêm\nglucose 5%).\nThòi kỳ mang thai\nChudn bỉ dung dich\ndể giải độc\nliều paracetamol: Hòa\ndạng viên sủi vào lượng nước tùy theo\ndu dê kêt\nbệnh nhân:\ntrì vào\nvà tho su\nacetyleystein\n300 ml nuớc.\nhỉện ảnh\nCân nang 20\n59 kg: Hòa tan lẩn lượt liều nạp và mỗi liều\ntrì\nthời kỷ mang thai\nvilo 1S0 ml nưúc.\nCân\n19 kg: Hòa 2 viên sủi 2,5 g vào 100 mlđể tạo\nacctyleystein ở ngườỉ mang thai có thể gây\ndjch có\ndộ 50 mgml, sau đó lấy tưong ứng liêu nạp và liều\nduy trì thco thể tích dung djch đã pha.\nacetyleystein\nphun mù và nho mẵt trong thai kỳ.\nNên\ndung dịch\ntrong\n2 giờ sau khi pha. Nếu bệnh\nnh",
+      "llamaparse_markdown": "khiên cáo theo dõi triệu chứng và cân nặng của bệnh nhân như sau.\n\n<table><thead><tr><th rowspan=\"2\">Đối tượng bệnh nhân và cân nặng</th><th colspan=\"3\">Thể tích dung dịch truyền tĩnh mạch glucose 5% hoặc natri clorid 0,9% dùng pha loãng dung dịch tiêm acetylcystein đậm đặc</th></tr><tr><th>Liều thứ nhất<br />150 mg/kg truyền trong 1 giờ</th><th>Liều thứ 2<br />50 mg/kg truyền trong 4 giờ</th><th>Liều thứ 3<br />100 mg/kg truyền trong 16 giờ</th></tr></thead><tbody><tr><td>Người lớn và trẻ em > 40 kg</td><td>200 ml</td><td>500 ml</td><td>1 000 ml</td></tr><tr><td>Trẻ em 20 - 40 kg</td><td>100 ml</td><td>250 ml</td><td>500 ml</td></tr><tr><td>Trẻ em &#x3C; 20 kg</td><td>3 ml/kg</td><td>7 ml/kg</td><td>14 ml/kg</td></tr><tr><td>Trẻ sơ sinh</td><td>3 ml/kg</td><td>7 ml/kg</td><td>14 ml/kg</td></tr></tbody></table>"
+    },
+    {
+      "index": 3,
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0145_036",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0145.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0145_crop_036_Table.png",
+      "crop_dimensions": [
+        565,
+        1562
+      ],
+      "latency_sec": 5.92,
+      "old_ocr_metrics": {
+        "char_count": 4086,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 27,
+        "dosage_examples": [
+          "45 ml",
+          "14 ml",
+          "45 ml",
+          "45 ml",
+          "250 ml",
+          "45 ml",
+          "80 ml",
+          "30\nml"
+        ]
+      },
+      "llamaparse_metrics": {
+        "char_count": 3373,
+        "has_structured_table": true,
+        "table_rows": 8,
+        "dosage_tokens": 40,
+        "dosage_examples": [
+          "45 ml",
+          "1,5 ml",
+          "2 ml",
+          "5 ml",
+          "8 ml",
+          "14 ml",
+          "5 ml",
+          "10 ml"
+        ]
+      },
+      "old_ocr_snippet": "DTOGVN ;\nAcld loxaglic\n149\n0\nChỉ dinh\nTac dpng\nmong muón (ADR)\ncathcte\nADR\na\nhicu don J0\n45 ml\nmach otre cm\nTre\nsinh\ntre\nnho:\nLỉêu\ndon\nkhoang\ngiy phan\ndi\n2 mlkg)\nKhac nhau từ nhe dén\ndự doán\n5 mlkg\nLieu\ndủng\nnguờỉ lởn đé chup\nvanh\ntiêm hoic trng\nChup\n14 ml) và chup\nvanh\ngiờ đến vài ngày sau khi tiêm) .\nmach vành\nlà $ ml (từ\nchon loc có\ndên\nhoặc không có\ndùng ở\nlon là licu don 45 ml (tử 35\n45 ml)\nlẫn lộn, ảo\nchup thât trái\nliều chup\nvành chon\ngiác.\nloc và\nchụp thẩt trái khòng\n250 ml.\nvận ngôn, run, dị cảm; liệt,\nLiều don ở\nlớn để đánh giá dòng chảy chủ\nco\ngiật. buon ngủ hôn mê\nchau là 45 ml (từ 20\n80 ml)  Liều dơn\nMẳt: giảm thị lực. sợ\nmẩt thị luc thoáng qua\nlớn   chup\nmat.\nđộng\nchậu\nVa\ndộng ",
+      "llamaparse_markdown": "<table><thead><tr><th>Chỉ định</th><th>Liều lượng và cách dùng</th></tr></thead><tbody><tr><td>Chụp tim mạch ở trẻ em</td><td>Có thể đưa thuốc vào buồng tim hoặc mạch máu lớn bằng cathete.<br />Trẻ lớn: Để chụp tim mạch qua cathete thường dùng liều đơn 30 - 45 ml.<br />Trẻ sơ sinh và trẻ nhỏ: Liều đơn khoảng 1,5 ml/kg (tứ 1 - 2 ml/kg). Tổng liều thường không vượt quá 5 ml/kg.</td></tr><tr><td>Chụp động mạch vành chọn lọc có hoặc không có chụp thất trái</td><td>Liều thường dùng ở người lớn để chụp mạch vành trái là 8 ml (tứ 2 - 14 ml) và chụp mạch vành phải là 5 ml (tứ 1 - 10 ml). Có thể nhắc lại liều nếu cần đến tổng liều 150 ml. Để chụp thất trái, liều thường dùng ở người lớn là liều đơn 45 ml (tứ 35 - 45 ml) và nhắc lại nếu cần. Tổng liều chụp mạch vành chọn lọc và chụp thất trái không quá 250 ml.</td></tr><tr><td>Chụp động mạch ngoại biên</td><td>Liều đơn ở người lớn để đánh giá dòng chảy chủ - chiều là 45 ml (tứ 20 - 80 ml). Liều đơn người lớn chụp động mạch chiều chung, động mạch chiều ngoài và động mạch đùi là 30 ml (tứ 10 - 50 ml). Có thể lặp lại nếu cần. Với động mạch ở chi trên, liều đơn thường dùng ở người lớn là 20 ml (tứ 15 - 30 ml), nhắc lại nếu cần. Tổng liều không vượt quá 250 ml.</td></tr><tr><td>Chụp động mạch chủ và chụp chọn lọc động mạch tạng</td><td>Liều thường dùng tiêm vào động mạch chủ là 25 - 50 ml, động mạch thân tạng là 40 ml, động mạch mạc treo tràng trên là 20 - 40 ml, động mạch mạc treo tràng dưới là 8 - 15 ml. Có thể lặp lại nếu cần. Tổng liều không vượt quá 250 ml.</td></tr><tr><td>Chụp mạch não</td><td rowspan=\"2\">Liều thường dùng thay đổi theo vị trí và kỹ thuật tiêm, tuổi và tình trạng bệnh nhân.<br />Ở người lớn, liều thường dùng là 9 ml (6 - 12 ml) với động mạch cảnh chung và 8 ml (5 - 12 ml) với động mạch đốt sống. Có thể tiêm thêm nếu có chỉ định. Khi tiêm vào cung động mạch kết hợp chụp mạch não, liều thường dùng là 40 ml (30 - 50 ml). Tổng liều không vượt quá 150 ml.<br />Thể tích và nồng độ thuốc dùng trong chụp số hóa xóa nền (đường động mạch) là 50% trở xuống so với các quy trình chụp thông thường. Nồng độ thường được dùng nhất là pha loãng tỷ lệ 1:1 với nước cất pha tiêm tạo thành dung dịch chứa 160 mg iod/ml và đẳng trương.<br />Thể tích thuốc gợi ý dùng để tiêm vào các vị trí như sau:<br />Động mạch cảnh: 6 - 10 ml.<br />Động mạch đốt sống: 4 - 8 ml.<br />Động mạch chủ: 25 - 50 ml.<br />Động mạch dưới đòn và động mạch cánh tay: 2 - 20 ml.<br />Các nhánh chính của động mạch chủ bụng: 2 - 20 ml.<br />Có thể lặp "
+    },
+    {
+      "index": 4,
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0148_036",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0148.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0148_crop_036_Table.png",
+      "crop_dimensions": [
+        568,
+        1556
+      ],
+      "latency_sec": 5.94,
+      "old_ocr_metrics": {
+        "char_count": 3905,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 26,
+        "dosage_examples": [
+          "5 ml",
+          "150 ml",
+          "45 ml",
+          "45 ml",
+          "45 ml",
+          "30\nml",
+          "20 ml",
+          "30 ml"
+        ]
+      },
+      "llamaparse_metrics": {
+        "char_count": 3373,
+        "has_structured_table": true,
+        "table_rows": 8,
+        "dosage_tokens": 40,
+        "dosage_examples": [
+          "45 ml",
+          "1,5 ml",
+          "2 ml",
+          "5 ml",
+          "8 ml",
+          "14 ml",
+          "5 ml",
+          "10 ml"
+        ]
+      },
+      "old_ocr_snippet": "DTQGVN 3\nAcid ioxaglic\n149\nkhỉ me phaỉ\nTảc dpng không mong muón (ADR)\nADR\nthuờng\nmày day cam thẩy\nIre\nsinh\nnho\ndun\nkhoang\n1,5 mlkg (tỉr\n2 mVkg)\nlicu\ndur doun\nvanh\nChup\nmach vành\nlà 5 ml (tử\nchon loc có\nđến tổng lỉều 150 ml Để chup thất trái, liêu thuờng\nc6\nlớn là liêu don 45 ml (tử 35\n45 ml)\nchup thất trái\nlỉều chup mach vảnh chon\ngiac\nloc và chup thất trái\nbuon\nLiêu don ở\nlớn để dánh giá\nchảy chủ\nchậu là 45 ml (từ 20\nqua\nlớn   chup\nmach\nchậu chung,  dộng mạch\nTai.tien dinh: giảm thỉnh luc,\nMat\nChup\nchậu ngoài và dộng mạch đủi là 30\nml (từ 10\nTim: nỏỉ\nnhip tim, nhip tim nhanh, ngừng tim; nhồi máu cơ\nmach ngoai\nmach\ntimcon dau thãt ngực.\nbiên\nở chi trên, liêu dơn\nthường\nngười lớn là\nMạch: suy",
+      "llamaparse_markdown": "<table><thead><tr><th>Chỉ định</th><th>Liều lượng và cách dùng</th></tr></thead><tbody><tr><td colspan=\"2\">Có thể đưa thuốc vào buồng tim hoặc mạch máu lớn bằng cathete.<br />Trẻ lớn: Để chụp tim mạch qua cathete thường dùng liều đơn 30 - 45 ml.<br />Trẻ sơ sinh và trẻ nhỏ: Liều đơn khoảng 1,5 ml/kg (tứ 1 - 2 ml/kg). Tổng liều thường không vượt quá 5 ml/kg.<br />Liều thường dùng ở người lớn để chụp mạch vành trái là 8 ml (tứ 2 - 14 ml) và chụp mạch vành phải là 5 ml (tứ 1 - 10 ml). Có thể nhắc lại liều nếu cần đến tổng liều 150 ml. Để chụp thất trái, liều thường dùng ở người lớn là liều đơn 45 ml (tứ 35 - 45 ml) và nhắc lại nếu cần. Tổng liều chụp mạch vành chọn lọc và chụp thất trái không quá 250 ml.</td></tr><tr><td>Chụp tim mạch ở trẻ em<br />Chụp động mạch vành chọn lọc có hoặc không có chụp thất trái</td><td></td></tr><tr><td>Chụp động mạch ngoại biên</td><td>Liều đơn ở người lớn để đánh giá dòng chảy chủ - phụ là 45 ml (tứ 20 - 80 ml). Liều đơn người lớn chụp động mạch chủ chung, động mạch chủ ngoài và động mạch đùi là 30 ml (tứ 10 - 50 ml). Có thể lặp lại nếu cần. Với động mạch ở chi trên, liều đơn thường dùng ở người lớn là 20 ml (tứ 15 - 30 ml), nhắc lại nếu cần. Tổng liều không vượt quá 250 ml.</td></tr><tr><td>Chụp động mạch chủ và chụp chọn lọc động mạch tạng</td><td>Liều thường dùng tiêm vào động mạch chủ là 25 - 50 ml, động mạch thân tạng là 40 ml, động mạch mạc treo tràng trên là 20 - 40 ml, động mạch mạc treo tràng dưới là 8 - 15 ml. Có thể lặp lại nếu cần. Tổng liều không vượt quá 250 ml.</td></tr><tr><td>Chụp mạch não</td><td>Liều thường dùng thay đổi theo vị trí và kỹ thuật tiêm, tuổi và tình trạng bệnh nhân.<br />Ở người lớn, liều thường dùng là 9 ml (6 - 12 ml) với động mạch cảnh chung và 8 ml (5 - 12 ml) với động mạch đốt sống. Có thể tiêm thêm nếu có chỉ định. Khi tiêm vào cung động mạch kết hợp chụp mạch não, liều thường dùng là 40 ml (30 - 50 ml). Tổng liều không vượt quá 150 ml.</td></tr><tr><td>Chụp mạch số hóa xóa nền (tiêm thuốc vào động mạch)</td><td>Thể tích và nồng độ thuốc dùng trong chụp số hóa xóa nền (đường động mạch) là 50% trở xuống so với các quy trình chụp thông thường. Nồng độ thường được dùng nhất là pha loãng tỷ lệ 1:1 với nước cất pha tiêm tạo thành dung dịch chứa 160 mg iod/ml và đẳng trương.<br />Thể tích thuốc gợi ý dùng để tiêm vào các vị trí như sau:<br />Động mạch cảnh: 6 - 10 ml.<br />Động mạch đốt sống: 4 - 8 ml.<br />Động mạch chủ: 25 - 50 ml.<br />Động mạch dưới đòn và động mạch cánh tay: 2 - 20 ml.<br "
+    },
+    {
+      "index": 5,
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0149_003",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0149.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0149_crop_003_Table.png",
+      "crop_dimensions": [
+        565,
+        1560
+      ],
+      "latency_sec": 5.87,
+      "old_ocr_metrics": {
+        "char_count": 3678,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 20,
+        "dosage_examples": [
+          "200 mg",
+          "150 ml",
+          "0.25 g",
+          "0,5 g",
+          "1,0g",
+          "68 kg",
+          "68 kg",
+          "150 ml"
+        ]
+      },
+      "llamaparse_metrics": {
+        "char_count": 3107,
+        "has_structured_table": true,
+        "table_rows": 10,
+        "dosage_tokens": 41,
+        "dosage_examples": [
+          "30 ml",
+          "20 ml",
+          "25 ml",
+          "100 ml",
+          "200 mg",
+          "320 mg",
+          "0,6 ml",
+          "150 ml"
+        ]
+      },
+      "old_ocr_snippet": "Sưu tầm và chia sẻ bởi\n150\nAcid ioraglic\nTâm Thuốc Central Pharmacy\ntrungtamthuoc.com\nDTQGVN 3\nDo su suy\nchửc nẵng ở\nphải đánh giá\nChỉ dịnh\nbênh. Thn trong khi\nKch\nhuoc cho\ntinh\nChur\ntinh mach\nnên\ntinh mach canh\ncho\n30 tinh mach)\nTuong tac thuóc\nXem chuyên luận Diatrizoat.\nLnu\nTurong kỵ\ntrộn acid\nioxaglic vởỉ bẩt kỷ thuổc nào khác.\nChur tinh\nCohe\ndvthap hon (200 mg iodml)\nmh naw\nXem chuyên luận Diatrizoat.\n150 ml. Sau đó. tỉêm\nCập nhật lần cuói: 2018\nthuoe can quang.\nACID NALIDIXIC\nLicu\ndùng\nlon\nlà   50\n75\nTên\nquóc tế: Nalidixic acid.\n1,0 mlkg)\nlicu thường tỉêm trong\nMã ATC: JOIMBO2\nqu\ndumng tinh\n30 - 90 gỉây. Có thê\nLoại thuốc: Kháng sinh nhóm quinolon.\nmach\nLieu\ntre\nsinh\ntre\nDưởi\nthing tuo",
+      "llamaparse_markdown": "<table><thead><tr><th>Chi định</th><th>Liều lượng và cách dùng</th></tr></thead><tbody><tr><td>Chụp mạch sô hóa xoa nên (tiêm thuốc vào tĩnh mạch)</td><td>Tốc độ tiêm phụ thuộc vào vị trí đặt cathete và kích thước mạch máu. Tốc độ tiêm vào cathete ở tĩnh mạch trung tâm từ 10 - 30 ml/giây, ở tĩnh mạch ngoại biên từ 12 - 20 ml/giây. Khi tiêm thuốc cân quang có thể còn lại ở tĩnh mạch cánh tay thêm một thời gian nữa nên có thể tiêm thêm 20 - 25 ml dextrose 5% hoặc nước muối sinh lý ngay sau khi tiêm thuốc cân quang.</td></tr><tr><td>Chụp tĩnh mạch ngoại biên</td><td>Liều đơn thường dùng cho người lớn từ 50 - 100 ml. Liều có thể thay đổi tùy vào trọng lượng và tình trạng bệnh nhân, kỹ thuật thực hiện. Có thể dùng nồng độ thấp hơn (200 mg iod/ml) bằng cách pha mỗi ml thuốc (320 mg iod/ml) với 0,6 ml nước muối sinh lý hoặc glucose 5% và dùng với liều thông thường là 75 - 150 ml. Sau đó, tiêm tĩnh mạch bằng các dung môi nói trên để làm sạch thuốc cân quang.</td></tr><tr><td>Chụp hệ tiết niệu đưa thuốc qua đường tĩnh mạch</td><td>Sau khi tiêm tĩnh mạch thuốc cân quang sẽ nhanh chóng được thải trừ bởi thận. Liều thường dùng ở người lớn là 50 - 75 ml (0,7 - 1,0 ml/kg). Tổng liều thường tiêm trong vòng 30 - 90 giây. Có thể dùng liều cao hơn nếu cần. Liều dùng ở trẻ sơ sinh và trẻ em: Dưới 6 tháng tuổi: 3 ml/kg, trên 6 tháng tuổi: 2 ml/kg. Tổng liều không quá 5 ml/kg.</td></tr><tr><td>Chụp cắt lớp vi tính vùng đầu có dùng thuốc cân quang</td><td>Người lớn cân nặng đến 68 kg, liều thường dùng khoảng 2 ml/kg. Nếu cân nặng hơn 68 kg thường dùng đến liều 135 ml nhưng không quá 150 ml.</td></tr><tr><td>Chụp cắt lớp vi tính cơ thể có dùng thuốc cân quang</td><td>Có thể tiêm liều nạp hoặc truyền nhanh hoặc kết hợp cả hai. Tùy vào vùng chụp, có thể dùng liều 30 - 150 ml. Nếu cần kéo dài có thể dùng đến liều 150 ml, thường dùng liều nạp 25 - 50 ml sau đó truyền nhanh phần còn lại.</td></tr><tr><td>Chụp khớp</td><td>Chụp khớp thường được thực hiện sau khi gây tê tại chỗ. Lượng thuốc cân quang phụ thuộc vào kích thước khớp và kỹ thuật chụp. Liều thường dùng gợi ý cho các khớp ở người lớn như sau: Khớp gối, khớp hông: 5 - 15 ml. Khớp vai, khớp mắt cổ chân: 5 - 20 ml. Khớp thái dương hàm: 0,5 - 0,7 ml. Liều này có thể thay đổi tùy vào khớp.</td></tr><tr><td>Chụp tử cung - vòi trứng</td><td>Tổng liều thay đổi tùy vào thay đổi về giải phẫu và tiến trình bệnh. Liều thường dùng từ 5 - 15 ml, tiêm chậm dưới hướng dẫn của màn huỳnh quang.</td></tr><tr><td>Chụp hệ tiêu hóa</td><td><em>Ch"
+    },
+    {
+      "index": 6,
+      "crop_id": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0166_044",
+      "source_page": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0166.png",
+      "crop_filename": "duoc_thu_quoc_gia_viet_nam_2022_quyen_1_trungtamthuoc_page_0166_crop_044_Table.png",
+      "crop_dimensions": [
+        561,
+        421
+      ],
+      "latency_sec": 4.56,
+      "old_ocr_metrics": {
+        "char_count": 4236,
+        "has_structured_table": false,
+        "table_rows": 0,
+        "dosage_tokens": 22,
+        "dosage_examples": [
+          "6 mg",
+          "12 mg",
+          "20 ml",
+          "5 ml",
+          "4 lần",
+          "50 kg",
+          "12 mg",
+          "24 giờ"
+        ]
+      },
+      "llamaparse_metrics": {
+        "char_count": 630,
+        "has_structured_table": true,
+        "table_rows": 13,
+        "dosage_tokens": 1,
+        "dosage_examples": [
+          "0,84 mg"
+        ]
+      },
+      "old_ocr_snippet": "16s\nAdenosin\nDTQGVN }\nlỉều 6 mg\nliêu 12 mg sau mỗi 1\n2 phút nếu cẩn.\nTim\nhinh co tỉm:\ntinh\nliên tục với liêu\nmicrogam kpphủt trong 6\nliều là 0,84 mgkg.\nkhi bắt đầu truyền 3 phút\nThin\ntrinh truyen adenosin, ví du, sau\ntĩnh mach adenosin dya vào\nInin\nhê:\nngUC\nTôc độ\nMat : nhin m.\ntruyên djch\n(mVphút)\nNong độ adenosin (3 mgml)\nVí du:\nTóc độ djch truyền\ncanh tay hojc lung. cảm giảc khó chju\nyếudau:\nluong cơ thể\n(mVphút trong 6\nvới\n(kg)\nliêu 0,84 mgkg)\nTim mach: rung nhĩ nhip tỉm chậm\ntrong\n'được đỉều\n45\n49\nchinh\nkich\n50 - 54\n2,3\n55 - 59\n2,6\n60 - 64\n2,8\nHô hảp: co thẳt phể quản.\n65\n69\n3,0\nthuốc: phản\ntai vị trí tiêm.\n70 - 74\n3,3\n75 - 79\n3,5\nHệ miễn dịch: phản\nphản vệ (bao gom phù mạch và các phản",
+      "llamaparse_markdown": "Ví dụ:\n\n<table><thead><tr><th>Trọng lượng cơ thể<br />(kg)</th><th>Tốc độ dịch truyền<br />(ml/phút trong 6 phút với<br />tổng liều 0,84 mg/kg)</th></tr></thead><tbody><tr><td>45 - 49</td><td>2,1</td></tr><tr><td>50 - 54</td><td>2,3</td></tr><tr><td>55 - 59</td><td>2,6</td></tr><tr><td>60 - 64</td><td>2,8</td></tr><tr><td>65 - 69</td><td>3,0</td></tr><tr><td>70 - 74</td><td>3,3</td></tr><tr><td>75 - 79</td><td>3,5</td></tr><tr><td>80 - 84</td><td>3,8</td></tr><tr><td>85 - 89</td><td>4,0</td></tr><tr><td>90 - 94</td><td>4,2</td></tr><tr><td>95 - 99</td><td>4,4</td></tr><tr><td>100 - 104</td><td>4,7</td></tr></tbody></table>"
+    }
+  ]
+}

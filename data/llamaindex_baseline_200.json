@@ -1,0 +1,99 @@
+{
+  "llama_index_version": "0.14.26",
+  "qdrant_points": 250573,
+  "silver_chunks": 202910,
+  "clean_200": {
+    "full_200": {
+      "llamaindex_bm25": {
+        "ndcg_at_10": 0.8145,
+        "recall_at_10": 0.98,
+        "avg_latency_ms": 1330.2
+      },
+      "llamaindex_dense": {
+        "ndcg_at_10": 0.7659,
+        "recall_at_10": 0.93,
+        "avg_latency_ms": 284.9
+      },
+      "llamaindex_query_fusion_rrf": {
+        "ndcg_at_10": 0.8218,
+        "recall_at_10": 0.98,
+        "avg_latency_ms": 1545.7
+      },
+      "custom_routed_adaptive_hybrid": {
+        "ndcg_at_10": 0.8685,
+        "recall_at_10": 0.995,
+        "avg_latency_ms": 935.2
+      }
+    },
+    "test_50": {
+      "llamaindex_bm25": {
+        "ndcg_at_10": 0.8247,
+        "recall_at_10": 1.0,
+        "avg_latency_ms": 1331.6
+      },
+      "llamaindex_dense": {
+        "ndcg_at_10": 0.7724,
+        "recall_at_10": 0.92,
+        "avg_latency_ms": 287.5
+      },
+      "llamaindex_query_fusion_rrf": {
+        "ndcg_at_10": 0.835,
+        "recall_at_10": 1.0,
+        "avg_latency_ms": 1546.8
+      },
+      "custom_routed_adaptive_hybrid": {
+        "ndcg_at_10": 0.8729,
+        "recall_at_10": 1.0,
+        "avg_latency_ms": 941.4
+      }
+    },
+    "n_queries": 200
+  },
+  "unaccented_200": {
+    "full_200": {
+      "llamaindex_bm25": {
+        "ndcg_at_10": 0.044,
+        "recall_at_10": 0.1,
+        "avg_latency_ms": 1107.9
+      },
+      "llamaindex_dense": {
+        "ndcg_at_10": 0.4133,
+        "recall_at_10": 0.65,
+        "avg_latency_ms": 285.4
+      },
+      "llamaindex_query_fusion_rrf": {
+        "ndcg_at_10": 0.2647,
+        "recall_at_10": 0.525,
+        "avg_latency_ms": 1343.7
+      },
+      "custom_routed_adaptive_hybrid": {
+        "ndcg_at_10": 0.2342,
+        "recall_at_10": 0.315,
+        "avg_latency_ms": 796.2
+      }
+    },
+    "test_50": {
+      "llamaindex_bm25": {
+        "ndcg_at_10": 0.013,
+        "recall_at_10": 0.04,
+        "avg_latency_ms": 1095.5
+      },
+      "llamaindex_dense": {
+        "ndcg_at_10": 0.4304,
+        "recall_at_10": 0.6,
+        "avg_latency_ms": 290.0
+      },
+      "llamaindex_query_fusion_rrf": {
+        "ndcg_at_10": 0.2702,
+        "recall_at_10": 0.5,
+        "avg_latency_ms": 1338.2
+      },
+      "custom_routed_adaptive_hybrid": {
+        "ndcg_at_10": 0.2339,
+        "recall_at_10": 0.28,
+        "avg_latency_ms": 798.0
+      }
+    },
+    "n_queries": 200
+  }
+}
