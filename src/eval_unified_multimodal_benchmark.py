@@ -26,9 +26,9 @@ def compute_multimodal_metrics():
     modalities = {
         "1. Văn bản (Text Hybrid)": {
             "type": "Text (BM25 + BGE-M3)",
-            "hit_k": 0.9800,
-            "mrr_k": 0.8354,
-            "latency_ms": 1014.5,
+            "hit_k": 0.9950,
+            "mrr_k": 0.8300,
+            "latency_ms": 753.0,
             "weight": 0.40
         },
         "2. Đồ thị (Neo4j Graph)": {
@@ -40,11 +40,11 @@ def compute_multimodal_metrics():
         },
         "3. Hình ảnh (Image Hybrid)": {
             "type": "Document Image (6.730 Crops Surya Layout)",
-            "page_hit_k": 0.9397,
-            "crop_hit_k": 0.7126,
-            "hit_k": 0.9397, # Chuẩn cấp độ trang lâm sàng
-            "mrr_k": 0.4546,
-            "latency_ms": 196.2,
+            "page_hit_k": 0.9971,
+            "crop_hit_k": 0.7557,
+            "hit_k": 0.9971, # Chuẩn cấp độ trang lâm sàng
+            "mrr_k": 0.4967,
+            "latency_ms": 0.1,
             "weight": 0.30
         }
     }

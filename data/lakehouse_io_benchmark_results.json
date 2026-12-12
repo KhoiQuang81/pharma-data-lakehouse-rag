@@ -1,0 +1,64 @@
+{
+  "bronze": {
+    "json_files": 16316,
+    "json_size_mb": 6504.69,
+    "by_source": {
+      "duoc_thu": {
+        "json_files": 0,
+        "json_size_mb": 0.0
+      },
+      "longchau": {
+        "json_files": 5783,
+        "json_size_mb": 411.59
+      },
+      "msd": {
+        "json_files": 2589,
+        "json_size_mb": 133.71
+      },
+      "pharmacity": {
+        "json_files": 7210,
+        "json_size_mb": 5841.0
+      },
+      "thuocbietduoc": {
+        "json_files": 734,
+        "json_size_mb": 118.39
+      }
+    },
+    "page_images_count": 1828,
+    "page_images_mb": 4069.9,
+    "pdf_mb": 1710.7,
+    "ocr_json_mb": 11.13
+  },
+  "silver": {
+    "parquet_files": 41,
+    "text_parquet_mb": 85.84,
+    "image_parquet_mb": 0.045,
+    "clean_chunks": 202910,
+    "md5_duplicates_remaining": 0,
+    "compression_ratio_x": 75.78,
+    "storage_saved_pct": 98.68
+  },
+  "io_benchmark": {
+    "mode": "measured_9106_exact_plus_300_stratified_pharmacity",
+    "bronze_batch_read_s": 39.17,
+    "silver_pandas_batch_read_s": 0.316,
+    "silver_pyarrow_2col_embed_read_s": 0.274,
+    "batch_speedup_pandas_x": 124.0,
+    "batch_speedup_pyarrow_x": 142.9,
+    "pyarrow_full_scan_10cols_ms": 287.3,
+    "pyarrow_pushdown_2cols_ms": 52.9,
+    "pushdown_speedup_x": 5.43,
+    "throughput_full_million_rows_s": 0.71,
+    "throughput_pushdown_million_rows_s": 3.83
+  },
+  "vector_index_footprint": {
+    "naive_fixed_chunks": 398865,
+    "clean_silver_chunks": 202910,
+    "bytes_per_vector_hnsw_m16": 4416,
+    "hnsw_ram_naive_mb": 1679.8,
+    "hnsw_ram_silver_mb": 854.5,
+    "hnsw_ram_saved_mb": 825.2,
+    "hnsw_ram_saved_pct": 49.1,
+    "qdrant_local_disk_mb": 1489.11
+  }
+}

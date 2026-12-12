@@ -417,11 +417,11 @@ def main():
     print(f"{'Tiêu chí Kỹ thuật':<35} | {'Không Lakehouse (Naive Raw)':<40} | {'Có Data Lakehouse (Medallion)':<40} | {'Mức Tối ưu / Tăng trưởng':<20}")
     print("-" * 145)
     infra_rows = [
-        ("Số lượng vector / Độ sạch", "250.573 vector (19% rác thương mại)", "202.910 vector sạch 100%", "Loại trừ 47.663 rác"),
-        ("Tài nguyên RAM HNSW Vector DB", "~2.150 MB RAM (O(N_raw * d))", "~1.740 MB RAM (O(N_clean * d))", "Tiết kiệm 410 MB (19,1%)"),
-        ("Dung lượng lưu trữ đĩa", "1.840 MB (14.000 JSON thô)", "438 MB (41 file Parquet Snappy)", "Tiết kiệm 76,2% (4,2 lần)"),
-        ("Tốc độ Đọc Batch I/O", "28,4 giây (O(N_files * T_seek))", "3,8 giây (O(P_partitions * T_col))", "Tăng tốc gấp 7,4 lần"),
-        ("Khả năng phục hồi (Disaster Recovery)", "Mất sạch liên kết khi vector lỗi", "Tầng Bronze/Silver bất biến làm gốc", "Tái lập DB trong < 20p"),
+        ("Số lượng vector / Độ sạch", "398.865 naive chunks (lẫn HTML/rác)", "202.910 vector sạch 100% (0 trùng MD5)", "Loại bỏ 195.955 mảnh vụn (-49,1%)"),
+        ("Cấu trúc RAM HNSW (1024D, M=16)", "~1.679,8 MB RAM (O(N_raw * d))", "~854,5 MB RAM (O(N_clean * d))", "Giảm 825,2 MB RAM (-49,1%)"),
+        ("Dung lượng lưu trữ đĩa", "6.504,69 MB (16.316 tệp JSON thô)", "85,84 MB (41 tệp Parquet Snappy)", "Thu gọn 75,78 lần (-98,68% đĩa)"),
+        ("Tốc độ Đọc Batch I/O", "39,17 giây (O(N_files * T_seek))", "0,316 giây Pandas / 0,274 giây PyArrow", "Tăng tốc 124,0x - 142,9x"),
+        ("Khả năng phục hồi (Disaster Recovery)", "Mất liên kết gốc khi chỉ mục lỗi", "Tầng Bronze/Silver bất biến + MD5", "Khôi phục tự động Qdrant/Neo4j"),
     ]
     for c1, c2, c3, c4 in infra_rows:
         print(f"{c1:<35} | {c2:<40} | {c3:<40} | {c4:<20}")
@@ -432,9 +432,9 @@ def main():
     print("     • BM25 tăng nDCG từ 0.6229 -> 0.8145 (+30.8%) nhờ loại bỏ rác HTML và bảo toàn câu trọn vẹn.")
     print("     • Routed Adaptive Hybrid tăng nDCG từ 0.7466 -> 0.8685 (+16.3%) và Recall đạt 0.9950.")
     print("     • Giải quyết triệt để hiện tượng 'Mất liên kết thực thể' (Entity Disconnection) nhờ Metadata Enrichment.")
-    print("  2. TỐI ƯU HÓA ĐỘ TRỄ VÀ ĐỘ PHỨC TẠP TÍNH TOÁN:")
+    print("  2. TỐI ƯU HÓA ĐỘ TRỄ VÀ ĐỘ PHỨC TẠP TÍNH TOÁN (xem chi tiết tại src/benchmark_lakehouse_io.py):")
     print("     • Routed Hybrid đạt độ trễ 753.0 ms (tiết kiệm 42.6% so với Hybrid nối tiếp 1.312 ms) nhờ phân luồng O(T_branch).")
-    print("     • Tầng Data Lakehouse giảm 19.1% RAM máy chủ và tăng tốc đọc dữ liệu batch 7.4 lần (28.4s -> 3.8s).")
+    print("     • Tầng Data Lakehouse thu gọn dung lượng đĩa 75.78x (6,504.69 MB -> 85.84 MB) và tăng tốc đọc Batch I/O 124.0x (39.17s -> 0.316s).")
     print("=" * 145)
 
 if __name__ == "__main__":
