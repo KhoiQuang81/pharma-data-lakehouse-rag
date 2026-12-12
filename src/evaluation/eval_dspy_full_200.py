@@ -23,8 +23,8 @@ from typing import List, Dict, Any
 import requests
 import dspy
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-from dspy_pharma_rag import (
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from src.dspy_module.dspy_pharma_rag import (
     BASE_DIR,
     DATA_DIR,
     EVAL_PATH,

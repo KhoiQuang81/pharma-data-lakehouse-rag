@@ -22,8 +22,8 @@ if sys.platform == "win32":
         sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 
 BASE_DIR = Path(r"E:\TLCN\RAG")
-sys.path.insert(0, str(BASE_DIR / "src"))
-from dspy_pharma_rag import regex_classify_intent
+sys.path.insert(0, str(BASE_DIR))
+from src.dspy_module.dspy_pharma_rag import regex_classify_intent
 
 GATEWAY = "http://127.0.0.1:8001"
 OUT_JSON = BASE_DIR / "data" / "demo_dspy_live_result.json"

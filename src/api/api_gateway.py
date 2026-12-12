@@ -137,13 +137,13 @@ def resolve_brand_mapping(query: str) -> Dict[str, Any]:
 
 # Import PageStitcher & PageAnnotator
 try:
-    from src.page_stitcher import page_stitcher
+    from src.multimodal_graph.page_stitcher import page_stitcher
 except Exception as e:
     logger.warning(f"⚠️ Không thể import page_stitcher: {e}")
     page_stitcher = None
 
 try:
-    from src.page_annotator import page_annotator
+    from src.multimodal_graph.page_annotator import page_annotator
 except Exception as e:
     logger.warning(f"⚠️ Không thể import page_annotator: {e}")
     page_annotator = None
@@ -865,10 +865,10 @@ def _ensure_dspy_loaded():
         return
     try:
         import dspy
-        src_dir = str(Path(__file__).resolve().parent)
-        if src_dir not in sys.path:
-            sys.path.insert(0, src_dir)
-        from dspy_pharma_rag import (
+        root_dir = str(Path(__file__).resolve().parents[2])
+        if root_dir not in sys.path:
+            sys.path.insert(0, root_dir)
+        from src.dspy_module.dspy_pharma_rag import (
             configure_lm,
             PharmaRouterModule,
             PharmaGroundedAnswer,
@@ -961,7 +961,7 @@ def dspy_grounded_answer(req: DSPyAnswerRequest):
 
     # 3. Sinh câu trả lời qua DSPy & chấm Faithfulness định lượng
     _ensure_dspy_loaded()
-    from dspy_pharma_rag import extract_chunk_ids_from_context, extract_dosage_numbers
+    from src.dspy_module.dspy_pharma_rag import extract_chunk_ids_from_context, extract_dosage_numbers
 
     gen_pred = _dspy_state["generator"](intent=route_res.intent, context=context_list, question=req.query)
     answer_text = str(getattr(gen_pred, "answer", "") or "")

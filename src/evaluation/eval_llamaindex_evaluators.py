@@ -22,8 +22,8 @@ from llama_index.llms.ollama import Ollama
 from llama_index.core.evaluation import FaithfulnessEvaluator, RelevancyEvaluator
 from llama_index.core.prompts import PromptTemplate
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-from dspy_pharma_rag import (
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from src.dspy_module.dspy_pharma_rag import (
     DATA_DIR,
     EVAL_PATH,
     GATEWAY_URL,

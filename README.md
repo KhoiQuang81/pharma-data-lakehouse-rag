@@ -20,7 +20,7 @@ Hệ thống tổ chức dữ liệu dược phẩm đa nguồn (Dược thư Qu
    - **Neo4j:** Đồ thị tri thức 2 tầng (`46` hoạt chất trọng điểm, `20` nhóm bệnh lý, `1.335` cạnh) hỗ trợ suy luận chống chỉ định/tương tác và truy ngược trực tiếp về `chunk_id` / trang nguồn.
    - **Inverted Index + MinIO:** Tra cứu ảnh trang Dược thư gốc và tự động khoanh đỏ vùng đối chiếu (Bounding Box).
 3. **Tầng ứng dụng (Dify, LLM & DSPy):**
-   - **FastAPI Gateway** (`src/api_gateway.py`) cung cấp OpenAPI Tool cho **Dify**.
+   - **FastAPI Gateway** ([src/api/api_gateway.py](src/api/api_gateway.py)) cung cấp OpenAPI Tool cho **Dify**.
    - **DSPy Few-shot Router** chạy theo cơ chế tầng dự phòng (*Cascading Fallback*): Regex xử lý câu có dấu trong `0,02 ms`, tự động chuyển sang DSPy Few-shot (`k=5`) để cứu câu hỏi tiếng Việt bỏ dấu/tự nhiên (`20% → 100%`).
 
 ---
@@ -29,29 +29,44 @@ Hệ thống tổ chức dữ liệu dược phẩm đa nguồn (Dược thư Qu
 
 ```text
 .
-├── src/                                    # Mã nguồn lõi hệ thống & thực nghiệm
-│   ├── api_gateway.py                      # FastAPI Gateway (Text, Graph, Image, Hybrid-All, DSPy)
-│   ├── dify_tool_schema.json               # OpenAPI Tool Schema tích hợp Dify
-│   ├── silver_pipeline.py                  # ETL Bronze -> Silver (làm sạch HTML, semantic chunking)
-│   ├── upgrade_silver_llamaparse_55.py     # Khôi phục 55 bảng Dược thư khó bằng LlamaParse v2
-│   ├── gold_text_pipeline.py               # Mã hóa BGE-M3 & nạp vector vào Qdrant
-│   ├── gold_image_pipeline.py              # Đóng gói metadata vùng ảnh tầng Gold
-│   ├── sync_knowledge_graph_layer2.py      # Xây dựng & đồng bộ Đồ thị tri thức 2 tầng Neo4j
-│   ├── build_multimodal_image_index.py     # Xây dựng chỉ mục ngược vùng ảnh (Inverted Index)
-│   ├── page_annotator.py                   # Khoanh đỏ Bounding Box trên ảnh trang Dược thư gốc
-│   ├── dspy_pharma_rag.py                  # Module DSPy (Signature, BootstrapFewShot, Faithfulness)
-│   ├── demo_dspy_live.py                   # Kịch bản Live Demo 3 bước (Trước vs. Sau DSPy)
-│   ├── eval_sota_models_adaptive.py        # Đánh giá Routed Adaptive Hybrid (RRF + ACAF)
-│   ├── eval_dspy_full_200.py               # Đánh giá DSPy Router (200 câu) & RAG (50 câu Test)
-│   ├── eval_llamaindex_200_fair.py         # Đối chuẩn công bằng 200 câu với LlamaIndex
-│   ├── eval_llamaindex_evaluators.py       # Chấm chéo Faithfulness/Relevancy bằng LLM-Judge
-│   └── benchmark_lakehouse_io.py           # Đo đạc hiệu năng lưu trữ & I/O tầng Lakehouse
+├── src/
+│   ├── lakehouse/                          # 1. Tầng ETL Data Lakehouse (Bronze -> Silver -> Gold)
+│   │   ├── upload_to_minio.py              # Nạp tài liệu gốc tầng Bronze lên MinIO
+│   │   ├── silver_pipeline.py              # Làm sạch HTML & Semantic Chunking -> Silver Parquet
+│   │   ├── upgrade_silver_llamaparse_55.py # Khôi phục 55 bảng Dược thư khó bằng LlamaParse v2
+│   │   ├── gold_text_pipeline.py           # Mã hóa BGE-M3 (1.024D) & nạp Qdrant tầng Gold
+│   │   └── gold_image_pipeline.py          # Đóng gói metadata vùng ảnh tầng Gold
+│   ├── multimodal_graph/                   # 2. Đồ thị 2 tầng Neo4j & Chỉ mục ngược Ảnh (BBox)
+│   │   ├── sync_knowledge_graph_layer2.py  # Đồ thị tri thức y khoa tầng 2 (Neo4j)
+│   │   ├── sync_multimodal_to_neo4j.py     # Đồ thị neo ngữ cảnh tài liệu tầng 1 (Neo4j)
+│   │   ├── build_multimodal_image_index.py # Chỉ mục ngược vùng ảnh (Inverted Index)
+│   │   ├── page_annotator.py               # Khoanh đỏ Bounding Box trên trang Dược thư gốc
+│   │   └── page_stitcher.py                # Ghép trang & vùng cắt Dược thư
+│   ├── api/                                # 3. API Gateway & Tích hợp Dify
+│   │   ├── api_gateway.py                  # FastAPI Gateway (Text, Graph, Image, Hybrid-All, DSPy)
+│   │   ├── dify_tool_schema.json           # OpenAPI Tool Schema cho Dify
+│   │   └── app.py                          # Giao diện Web thử nghiệm cục bộ
+│   ├── dspy_module/                        # 4. Module DSPy (Signature, Few-shot & Live Demo)
+│   │   ├── dspy_pharma_rag.py              # Signature, BootstrapFewShot, Metric F = 0.5C + 0.5D
+│   │   └── demo_dspy_live.py               # Kịch bản Live Demo 3 bước (Trước vs. Sau DSPy)
+│   ├── evaluation/                         # 5. Thực nghiệm & Đối chuẩn SOTA / LlamaIndex
+│   │   ├── eval_sota_models_adaptive.py    # Routed Adaptive Hybrid (RRF + ACAF, nDCG = 0,8685)
+│   │   ├── eval_sota_models_non_lakehouse.py # Đối chứng Ablation không có Lakehouse
+│   │   ├── eval_graphrag.py                # Đánh giá đồ thị tri thức Neo4j 2 tầng
+│   │   ├── eval_image_retrieval_real_v3.py # Đánh giá truy xuất ảnh 348 câu (Page/Crop Hit@5)
+│   │   ├── eval_dspy_full_200.py           # Đánh giá DSPy Router (200 câu) & RAG (50 câu Test)
+│   │   ├── eval_llamaindex_200_fair.py     # Đối chuẩn công bằng 200 câu với LlamaIndex
+│   │   ├── eval_llamaindex_evaluators.py   # Chấm chéo Faithfulness/Relevancy bằng LLM-Judge
+│   │   └── benchmark_lakehouse_io.py       # Đo đạc hiệu năng lưu trữ & I/O tầng Lakehouse
+│   ├── scrapers/                           # Thu thập dữ liệu MSD Manuals & Pharmacity
+│   └── duoc_thu/                           # Pipeline xử lý riêng Dược thư Quốc gia
 ├── unified_eval/                           # Bộ đánh giá hợp nhất 1 file (548 bản ghi)
 │   ├── unified_benchmark.jsonl             # 200 câu văn bản/đồ thị + 348 truy vấn ảnh 3 mức
 │   ├── unified_loader.py                   # Bộ nạp dữ liệu thống nhất theo track/group
 │   └── verify_unified_parity.py            # Kiểm chứng tương đương 100% với bộ đánh giá tách rời
 ├── image_pipeline/                         # Tách 2 cột Dược thư bằng Vertical Projection Profile (VPP)
 ├── pipeline_xu_ly_va_danh_gia_anh/         # Pipeline 12 bước phân đoạn ảnh & đánh giá thị giác
+├── notebooks/                              # Colab/Kaggle notebooks (OCR, Surya, BGE-M3, ColPali)
 ├── data/                                   # Dữ liệu đánh giá, DSPy compiled JSON & log thực nghiệm
 ├── docs/                                   # Tài liệu kiến trúc, hướng dẫn Dify & ghi chú kỹ thuật
 ├── docker-compose.yml                      # Triển khai Qdrant, Neo4j, MinIO
@@ -66,10 +81,10 @@ Tất cả số liệu đều đo trực tiếp trên bộ đánh giá hợp nh�
 
 | Hạng mục đánh giá | Phương pháp / Mô hình | Kết quả chính | Log / Script |
 | :--- | :--- | :--- | :--- |
-| **Truy xuất văn bản (200 câu)** | Routed Adaptive Hybrid (lõi tự xây) | **nDCG@10 = 0,8685**, Hit@10 = **99,5%** | [eval_sota_models_adaptive.py](src/eval_sota_models_adaptive.py) |
-| **Đối chứng Lakehouse (Ablation)** | Không Lakehouse → Có Lakehouse | nDCG@10 **+16,3%** (`0,7466 → 0,8685`), độ trễ **−47,7%** | [eval_sota_models_non_lakehouse.py](src/eval_sota_models_non_lakehouse.py) |
-| **Đồ thị tri thức Neo4j 2 tầng** | Suy luận & truy vết nguồn (200 câu) | Độ phủ **97,5%**, truy vết nguồn **99,0%** (`198/200`) | [eval_graphrag.py](src/eval_graphrag.py) |
-| **Truy xuất hình ảnh (348 câu)** | Chỉ mục ngược BBox (6.730 vùng ảnh) | **Page Hit@5 = 99,71%**, **Crop Hit@5 = 75,57%** | [eval_image_retrieval_real_v3.py](src/eval_image_retrieval_real_v3.py) |
+| **Truy xuất văn bản (200 câu)** | Routed Adaptive Hybrid (lõi tự xây) | **nDCG@10 = 0,8685**, Hit@10 = **99,5%** | [eval_sota_models_adaptive.py](src/evaluation/eval_sota_models_adaptive.py) |
+| **Đối chứng Lakehouse (Ablation)** | Không Lakehouse → Có Lakehouse | nDCG@10 **+16,3%** (`0,7466 → 0,8685`), độ trễ **−47,7%** | [eval_sota_models_non_lakehouse.py](src/evaluation/eval_sota_models_non_lakehouse.py) |
+| **Đồ thị tri thức Neo4j 2 tầng** | Suy luận & truy vết nguồn (200 câu) | Độ phủ **97,5%**, truy vết nguồn **99,0%** (`198/200`) | [eval_graphrag.py](src/evaluation/eval_graphrag.py) |
+| **Truy xuất hình ảnh (348 câu)** | Chỉ mục ngược BBox (6.730 vùng ảnh) | **Page Hit@5 = 99,71%**, **Crop Hit@5 = 75,57%** | [eval_image_retrieval_real_v3.py](src/evaluation/eval_image_retrieval_real_v3.py) |
 | **Khôi phục 55 bảng Dược thư khó** | OCR cũ → **LlamaParse v2 (agentic)** | Giữ cấu trúc bảng: **0/55 → 53/55 (96,4%)**, **578** dòng sạch | [llamaparse_55_tables_results.json](data/llamaparse_55_tables_results.json) |
 | **Định tuyến câu bỏ dấu (DSPy)** | Regex → **DSPy Few-shot (`k=5`)** | Độ chính xác: **20% → 100%** (`50/50` câu bỏ dấu) | [dspy_full_router_200.json](data/dspy_full_router_200.json) |
 | **Đối chuẩn công bằng LlamaIndex** | QueryFusion RRF vs. Lõi tự xây (200 câu) | Lõi tự xây vượt **+5,68% nDCG@10** (`0,8685` vs. `0,8218`), nhanh hơn **39,5%** | [llamaindex_baseline_200.json](data/llamaindex_baseline_200.json) |
@@ -86,7 +101,7 @@ docker compose up -d
 ### 4.2. Cài đặt môi trường & chạy FastAPI Gateway (cổng 8001)
 ```bash
 pip install -r requirements.txt
-uvicorn src.api_gateway:app --host 0.0.0.0 --port 8001
+uvicorn src.api.api_gateway:app --host 0.0.0.0 --port 8001
 ```
 Kiểm tra trạng thái các tầng DB tại `http://localhost:8001/health` hoặc tài liệu Swagger tại `http://localhost:8001/docs`.  
 Xem thêm hướng dẫn kết nối giao diện chatbot Dify tại [docs/notes/HUONG_DAN_MO_CHATBOT_DIFY.md](docs/notes/HUONG_DAN_MO_CHATBOT_DIFY.md).
@@ -97,10 +112,10 @@ Xem thêm hướng dẫn kết nối giao diện chatbot Dify tại [docs/notes/
 python unified_eval/verify_unified_parity.py
 
 # Demo trực tiếp 3 bước DSPy (Trước vs. Sau DSPy trên Gateway 8001)
-python src/demo_dspy_live.py
+python src/dspy_module/demo_dspy_live.py
 
 # Đối chuẩn công bằng 200 câu với LlamaIndex (chuẩn + bỏ dấu)
-python src/eval_llamaindex_200_fair.py
+python src/evaluation/eval_llamaindex_200_fair.py
 ```
 
 > **Lưu ý bảo mật:** API key cho LlamaParse (`LLAMA_CLOUD_API_KEY`) được nạp từ tệp `.env` cục bộ (đã loại trừ trong `.gitignore`), không lưu cứng trong mã nguồn.

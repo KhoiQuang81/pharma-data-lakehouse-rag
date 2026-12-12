@@ -24,9 +24,9 @@ import requests
 import dspy
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-sys.path.insert(0, r"E:\TLCN\RAG\src")
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from unified_loader import load_text_graph_eval
-from dspy_pharma_rag import (
+from src.dspy_module.dspy_pharma_rag import (
     BASE_DIR,
     DATA_DIR,
     EVAL_PATH,
