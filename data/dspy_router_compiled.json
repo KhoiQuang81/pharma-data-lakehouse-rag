@@ -1,0 +1,49 @@
+{
+  "classify": {
+    "traces": [],
+    "train": [],
+    "demos": [
+      {
+        "question": "Uống Aspirin có thể gây tương tác thuốc với những loại nào?",
+        "intent": "Tương tác thuốc"
+      },
+      {
+        "question": "Các tác dụng phụ của Amoxicillin mà bệnh nhân cần phải lưu ý?",
+        "intent": "Tác dụng phụ"
+      },
+      {
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Metformin?",
+        "intent": "Chống chỉ định"
+      },
+      {
+        "question": "Thuốc Bisoprolol có chỉ định dùng để điều trị những bệnh gì?",
+        "intent": "Chỉ định"
+      },
+      {
+        "question": "Nên sử dụng liều lượng thuốc Methylprednisolone như thế nào là hợp lý?",
+        "intent": "Liều dùng"
+      }
+    ],
+    "signature": {
+      "instructions": "Phân loại câu hỏi dược lâm sàng tiếng Việt (kể cả thiếu dấu hoặc diễn đạt tự nhiên) vào DUY NHẤT 1 nhãn chính.",
+      "fields": [
+        {
+          "prefix": "Question:",
+          "description": "Câu hỏi của bác sĩ, dược sĩ hoặc người bệnh về thuốc."
+        },
+        {
+          "prefix": "Intent:",
+          "description": "CHỈ trả về DUY NHẤT 1 trong 5 chuỗi sau, không giải thích thêm: Chỉ định, Liều dùng, Tác dụng phụ, Chống chỉ định, Tương tác thuốc."
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.13",
+      "dspy": "3.5.0",
+      "cloudpickle": "3.1"
+    }
+  }
+}

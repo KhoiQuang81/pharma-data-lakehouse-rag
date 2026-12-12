@@ -651,6 +651,23 @@ def retrieve_hybrid_all(req: UnifiedQueryRequest):
     # Xây dựng Formatted Context cho LLM Dify đọc
     context_lines = []
 
+    # 0a. Phân loại ý định lâm sàng 2 tầng (Regex Fast-Path + DSPy Few-Shot Fallback cho câu không dấu/lỗi gõ)
+    try:
+        fast_intent = _regex_fast_intent(req.query)
+        if fast_intent is not None:
+            detected_intent = fast_intent
+            route_engine_used = "regex_fast_path"
+        else:
+            _ensure_dspy_loaded()
+            detected_intent = str(_dspy_state["router"](question=req.query).intent)
+            route_engine_used = f"dspy_fewshot ({_dspy_state['model']})"
+        context_lines.append(
+            f"### 🧭 PHÂN LOẠI Ý ĐỊNH LÂM SÀNG (DSPY HYBRID ROUTER):\n"
+            f"- Nhóm ý định: **{detected_intent}** (Bộ định tuyến: `{route_engine_used}`)\n"
+        )
+    except Exception as _route_err:
+        logger.warning(f"⚠️ DSPy Router fallback bỏ qua: {_route_err}")
+
     # 0. Xác nhận đối soát Biệt dược -> Hoạt chất chính quy
     mapping = resolve_brand_mapping(req.query)
     if mapping["has_mapping"]:
@@ -782,6 +799,197 @@ def retrieve_hybrid_all(req: UnifiedQueryRequest):
         clinical_facts=graph_res.facts_found,
         referenced_images=image_res.images,
         citations=list(set(citations))
+    )
+
+
+# ==============================================================================
+# DSPY INTEGRATION ENDPOINTS (TẦNG ĐỊNH TUYẾN LAI & SINH CÂU TRẢ LỜI CÓ FAITHFULNESS)
+# ==============================================================================
+
+_dspy_state: Dict[str, Any] = {
+    "initialized": False,
+    "router": None,
+    "generator": None,
+    "model": None,
+    "error": None,
+}
+
+class DSPyRouteRequest(BaseModel):
+    query: str = Field(..., description="Câu hỏi lâm sàng cần phân loại ý định (hỗ trợ cả không dấu/lỗi gõ).")
+    force_dspy: bool = Field(False, description="True = bắt buộc gọi DSPy Few-Shot; False = dùng kiến trúc lai Regex Fast-Path + DSPy Fallback.")
+
+class DSPyRouteResponse(BaseModel):
+    query: str
+    intent: str
+    route_engine: str
+    latency_ms: float
+
+class DSPyAnswerRequest(BaseModel):
+    query: str = Field(..., description="Câu hỏi dược phẩm cần tổng hợp câu trả lời có kiểm định Faithfulness.")
+    top_k_text: int = Field(3, description="Số đoạn văn bản sạch trích xuất từ Lakehouse/Qdrant.")
+    top_k_images: int = Field(1, description="Số ảnh bảng biểu Dược thư đính kèm.")
+    force_dspy_router: bool = Field(False, description="Bắt buộc dùng DSPy cho bước phân loại ý định.")
+
+class DSPyAnswerResponse(BaseModel):
+    query: str
+    intent: str
+    route_engine: str
+    answer: str
+    faithfulness_score: float
+    citation_grounding: float
+    dosage_grounding: float
+    safety_alert: Optional[str] = None
+    referenced_images: List[ImageResult] = []
+    citations: List[str] = []
+    model_used: str
+    latency_ms: float
+
+def _regex_fast_intent(question: str) -> Optional[str]:
+    """Tầng 1 (Fast-Path): Khớp từ khóa tiếng Việt có dấu chuẩn trong <0.05ms; trả None nếu không chắc chắn để chuyển sang DSPy."""
+    ql = question.lower()
+    if any(k in ql for k in ["tương tác", "uống chung", "dùng cùng", "kết hợp", "phối hợp", "uống với", "ảnh hưởng"]):
+        return "Tương tác thuốc"
+    if any(k in ql for k in ["chống chỉ định", "không được dùng", "cấm dùng", "không nên dùng", "ai không nên"]):
+        return "Chống chỉ định"
+    if any(k in ql for k in ["tác dụng phụ", "phản ứng phụ", "ngộ độc", "độc tính", "dị ứng", "tai biến", "tác hại"]):
+        return "Tác dụng phụ"
+    if any(k in ql for k in ["liều", "uống bao nhiêu", "hàm lượng", "cách dùng", "uống như thế nào"]):
+        return "Liều dùng"
+    if any(k in ql for k in ["chỉ định", "điều trị", "chữa bệnh", "công dụng", "dùng để làm gì"]):
+        return "Chỉ định"
+    return None
+
+def _ensure_dspy_loaded():
+    """Lazy-load DSPy 3.5.0 + module đã biên dịch (dspy_router_compiled.json) để không làm chậm khởi động Gateway."""
+    if _dspy_state["initialized"]:
+        return
+    try:
+        import dspy
+        src_dir = str(Path(__file__).resolve().parent)
+        if src_dir not in sys.path:
+            sys.path.insert(0, src_dir)
+        from dspy_pharma_rag import (
+            configure_lm,
+            PharmaRouterModule,
+            PharmaGroundedAnswer,
+            COMPILED_ROUTER_PATH,
+        )
+
+        model_name = os.environ.get("DSPY_MODEL", "ollama_chat/qwen2.5:3b")
+        api_base = os.environ.get("DSPY_API_BASE", "http://localhost:11434/v1" if model_name.startswith("ollama") else "")
+        api_key = os.environ.get("DSPY_API_KEY", os.environ.get("OPENAI_API_KEY", "ollama" if model_name.startswith("ollama") else ""))
+        configure_lm(model=model_name, api_base=api_base, api_key=api_key, temperature=0.0, max_tokens=384)
+
+        router_mod = PharmaRouterModule(use_cot=False)
+        if COMPILED_ROUTER_PATH.exists():
+            router_mod.load(str(COMPILED_ROUTER_PATH))
+            logger.info(f"✅ DSPy: Đã nạp Router Few-Shot biên dịch từ {COMPILED_ROUTER_PATH}")
+
+        gen_mod = dspy.Predict(PharmaGroundedAnswer)
+        _dspy_state.update({
+            "initialized": True,
+            "router": router_mod,
+            "generator": gen_mod,
+            "model": model_name,
+            "error": None,
+        })
+    except Exception as e:
+        _dspy_state["error"] = str(e)
+        logger.error(f"❌ Không thể khởi tạo DSPy: {e}")
+        raise HTTPException(status_code=500, detail=f"Lỗi khởi tạo DSPy: {e}")
+
+@app.post("/api/v1/dspy/route", response_model=DSPyRouteResponse, summary="DSPy Hybrid Router (Regex Fast-Path + DSPy Few-Shot Fallback)")
+def dspy_route_intent(req: DSPyRouteRequest):
+    """Phân loại ý định 2 tầng: Câu tiếng Việt có dấu đi Regex (<0.05ms); câu không dấu/lỗi gõ tự động chuyển DSPy Few-Shot."""
+    import time as _t
+    t0 = _t.time()
+
+    if not req.force_dspy:
+        fast = _regex_fast_intent(req.query)
+        if fast is not None:
+            return DSPyRouteResponse(
+                query=req.query,
+                intent=fast,
+                route_engine="regex_fast_path",
+                latency_ms=round((_t.time() - t0) * 1000, 2),
+            )
+
+    _ensure_dspy_loaded()
+    pred = _dspy_state["router"](question=req.query)
+    return DSPyRouteResponse(
+        query=req.query,
+        intent=str(pred.intent),
+        route_engine=f"dspy_fewshot ({_dspy_state['model']})",
+        latency_ms=round((_t.time() - t0) * 1000, 1),
+    )
+
+@app.post("/api/v1/dspy/answer", response_model=DSPyAnswerResponse, summary="DSPy End-to-End Grounded Answer kèm kiểm định Faithfulness")
+def dspy_grounded_answer(req: DSPyAnswerRequest):
+    """Thực thi trọn luồng: Hybrid Router -> Qdrant + Neo4j + MinIO Bounding Box -> DSPy Grounded Answer -> Chấm Faithfulness."""
+    import time as _t
+    t0 = _t.time()
+
+    # 1. Định tuyến ý định (2 tầng)
+    route_res = dspy_route_intent(DSPyRouteRequest(query=req.query, force_dspy=req.force_dspy_router))
+
+    # 2. Truy xuất nội bộ trực tiếp (in-process, không gọi vòng HTTP)
+    text_res = retrieve_text(TextQueryRequest(query=req.query, top_k=req.top_k_text))
+    graph_res = retrieve_graph(GraphQueryRequest(query=req.query))
+    image_res = retrieve_image(ImageQueryRequest(query=req.query, top_k=req.top_k_images))
+
+    context_list: List[str] = []
+    citations: List[str] = []
+    safety_alert = None
+
+    if graph_res.warning_flag and graph_res.facts_found:
+        alert_parts = [
+            f"⚠️ CẢNH BÁO ({f.severity}): {f.subject} -> {f.relation} -> {f.object}. {f.clinical_evidence}"
+            for f in graph_res.facts_found
+        ]
+        safety_alert = "\n".join(alert_parts)
+        context_list.append(f"[NEO4J_ALERT] {safety_alert[:450]}")
+
+    for idx, t in enumerate(text_res.results, start=1):
+        cid = t.chunk_id or f"C{idx}"
+        src = t.source_name or t.source_title or "Lakehouse"
+        context_list.append(f"[{cid}] ({src}): {t.content[:550]}")
+        if t.source_url:
+            citations.append(f"{src}: {t.source_url}")
+
+    for img in image_res.images:
+        citations.append(f"Dược thư Quốc gia Việt Nam 2022 - Trang {img.page_number} (Ảnh scan gốc khoanh đỏ)")
+
+    # 3. Sinh câu trả lời qua DSPy & chấm Faithfulness định lượng
+    _ensure_dspy_loaded()
+    from dspy_pharma_rag import extract_chunk_ids_from_context, extract_dosage_numbers
+
+    gen_pred = _dspy_state["generator"](intent=route_res.intent, context=context_list, question=req.query)
+    answer_text = str(getattr(gen_pred, "answer", "") or "")
+
+    ctx_ids = extract_chunk_ids_from_context(context_list)
+    cited_ids = set(re.findall(r"\[([^\]]+)\]", answer_text))
+    valid_cited = {c.strip() for c in cited_ids if c.strip() in ctx_ids}
+    hallucinated_cited = {c.strip() for c in cited_ids if c.strip() not in ctx_ids and not c.strip().startswith("Ảnh")}
+    cite_ok = 1.0 if (len(valid_cited) > 0 and len(hallucinated_cited) == 0) else (0.5 if len(valid_cited) > 0 else 0.0)
+
+    ans_nums = extract_dosage_numbers(answer_text)
+    ctx_nums = extract_dosage_numbers(" ".join(context_list))
+    num_ok = 1.0 if not ans_nums else round(sum(1 for n in ans_nums if n in ctx_nums) / len(ans_nums), 4)
+    faith_score = round(0.5 * cite_ok + 0.5 * num_ok, 4)
+
+    return DSPyAnswerResponse(
+        query=req.query,
+        intent=route_res.intent,
+        route_engine=route_res.route_engine,
+        answer=answer_text,
+        faithfulness_score=faith_score,
+        citation_grounding=cite_ok,
+        dosage_grounding=num_ok,
+        safety_alert=safety_alert,
+        referenced_images=image_res.images,
+        citations=list(set(citations)),
+        model_used=str(_dspy_state["model"]),
+        latency_ms=round((_t.time() - t0) * 1000, 1),
     )
 
 

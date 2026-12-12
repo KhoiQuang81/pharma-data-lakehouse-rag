@@ -1,0 +1,85 @@
+{
+  "timestamp": "2026-12-10 09:30:12",
+  "gateway": "http://127.0.0.1:8001",
+  "health": {
+    "status": "healthy",
+    "qdrant_connected": true,
+    "neo4j_connected": true,
+    "embedding_loaded": false,
+    "macro_images_available": true,
+    "total_macro_crops": 3609
+  },
+  "step1_clean_fastpath": {
+    "query": "Paracetamol có tương tác với thuốc nào?",
+    "response": {
+      "query": "Paracetamol có tương tác với thuốc nào?",
+      "intent": "Tương tác thuốc",
+      "route_engine": "regex_fast_path",
+      "latency_ms": 0.01
+    },
+    "latency_ms": 21.86
+  },
+  "step2_unaccented_before_after": [
+    {
+      "query": "paracetamol co tuong tac voi thuoc nao?",
+      "expected": "Tương tác thuốc",
+      "before_regex": "Chỉ định",
+      "before_ok": false,
+      "after_intent": "Tương tác thuốc",
+      "after_source": "dspy_fewshot",
+      "after_ok": true,
+      "after_latency_ms": 89919.2
+    },
+    {
+      "query": "benh nhan suy gan nang co duoc dung paracetamol khong?",
+      "expected": "Chống chỉ định",
+      "before_regex": "Chỉ định",
+      "before_ok": false,
+      "after_intent": "Chống chỉ định",
+      "after_source": "dspy_fewshot",
+      "after_ok": true,
+      "after_latency_ms": 1292.2
+    },
+    {
+      "query": "lieu dung paracetamol cho nguoi lon la bao nhieu?",
+      "expected": "Liều dùng",
+      "before_regex": "Chỉ định",
+      "before_ok": false,
+      "after_intent": "Liều dùng",
+      "after_source": "dspy_fewshot",
+      "after_ok": true,
+      "after_latency_ms": 1194.7
+    }
+  ],
+  "step3_grounded_answer": {
+    "query": "paracetamol co tuong tac voi thuoc nao?",
+    "wall_sec": 117.38,
+    "response": {
+      "query": "paracetamol co tuong tac voi thuoc nao?",
+      "intent": "Tương tác thuốc",
+      "route_engine": "dspy_fewshot (ollama_chat/qwen2.5:3b)",
+      "answer": "Bằng cách sử dụng liều lượng phù hợp, paracetamol có thể thay thế aspirin trong việc giảm đau và hạ sốt. Tuy nhiên, paracetamol không có tác dụng điều trị viêm như aspirin. Paracetamol không gây tác dụng phụ như kích ứng, xước hoặc chảy máu dạ dày như khi dùng salicylat, vì paracetamol không tác dụng như aspirin. Paracetamol với liều điều trị ít tác động đến hệ tim mạch và hô hấp, không làm thay đổi cân bằng acid - base, không gây kích ứng, xước hoặc chảy máu dạ dày như khi dùng salicylat. (NEO4J_ALERT)",
+      "faithfulness_score": 0.5,
+      "citation_grounding": 0.0,
+      "dosage_grounding": 1.0,
+      "safety_alert": null,
+      "referenced_images": [
+        {
+          "image_id": "p1271_paracetamol_chuyen_luan_trang_1271",
+          "image_url": "http://localhost:8001/images/annotated/annotated_p1271_paracetamol_chuyen_luan_trang_1271.png",
+          "page_number": 1271,
+          "caption": "Trang Dược thư số 1271 - VÙNG TRÍCH XUẤT: CHUYÊN LUẬN PARACETAMOL (TRANG 1271 - TẬP 2)",
+          "score": 0.98
+        }
+      ],
+      "citations": [
+        "Dược thư Quốc gia Việt Nam 2022 - Trang 1271 (Ảnh scan gốc khoanh đỏ)",
+        "thuocbietduoc: https://thuocbietduoc.com.vn/thuoc-52255/pharbacol.aspx",
+        "longchau: https://nhathuoclongchau.com.vn/thuoc/panactol-250mg-khapharco-48-goi-x-15g-37384.html",
+        "longchau: https://nhathuoclongchau.com.vn/thuoc/panactol-150mg-khapharco-48-goi-x-15g-37387.html"
+      ],
+      "model_used": "ollama_chat/qwen2.5:3b",
+      "latency_ms": 117371.6
+    }
+  }
+}

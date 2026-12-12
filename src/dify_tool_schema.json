@@ -6,6 +6,22 @@
     "version": "1.0.0"
   },
   "paths": {
+    "/reconnect": {
+      "get": {
+        "summary": "Reconnect",
+        "operationId": "reconnect_reconnect_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
     "/health": {
       "get": {
         "summary": "Kiểm tra trạng thái kết nối các tầng DB",
@@ -103,7 +119,7 @@
     "/api/v1/retrieve/image": {
       "post": {
         "summary": "Dify Tool: Lấy ảnh bảng liều / sơ đồ Dược thư",
-        "description": "Trả về danh sách URL ảnh Macro Crops (bảng biểu, sơ đồ liều dùng) để hiển thị trong khung chat Dify.",
+        "description": "BẢN GHÉP THÔNG MINH (SMART STITCHED COMPOSITE):\nTự động ghép Tiêu đề + Cột 1 (trái) + Cột 2 (phải) thành 1 TẤM ẢNH DUY NHẤT\nchuẩn bố cục báo chí 2 cột, chữ to nét căng, loại bỏ hoàn toàn viền scan đen mờ.",
         "operationId": "retrieve_image_api_v1_retrieve_image_post",
         "requestBody": {
           "content": {
@@ -177,6 +193,84 @@
           }
         }
       }
+    },
+    "/api/v1/dspy/route": {
+      "post": {
+        "summary": "DSPy Hybrid Router (Regex Fast-Path + DSPy Few-Shot Fallback)",
+        "description": "Phân loại ý định 2 tầng: Câu tiếng Việt có dấu đi Regex (<0.05ms); câu không dấu/lỗi gõ tự động chuyển DSPy Few-Shot.",
+        "operationId": "dspy_route_intent_api_v1_dspy_route_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DSPyRouteRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DSPyRouteResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/dspy/answer": {
+      "post": {
+        "summary": "DSPy End-to-End Grounded Answer kèm kiểm định Faithfulness",
+        "description": "Thực thi trọn luồng: Hybrid Router -> Qdrant + Neo4j + MinIO Bounding Box -> DSPy Grounded Answer -> Chấm Faithfulness.",
+        "operationId": "dspy_grounded_answer_api_v1_dspy_answer_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DSPyAnswerRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DSPyAnswerResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {
@@ -219,6 +313,166 @@
           "clinical_evidence"
         ],
         "title": "ClinicalFact"
+      },
+      "DSPyAnswerRequest": {
+        "properties": {
+          "query": {
+            "type": "string",
+            "title": "Query",
+            "description": "Câu hỏi dược phẩm cần tổng hợp câu trả lời có kiểm định Faithfulness."
+          },
+          "top_k_text": {
+            "type": "integer",
+            "title": "Top K Text",
+            "description": "Số đoạn văn bản sạch trích xuất từ Lakehouse/Qdrant.",
+            "default": 3
+          },
+          "top_k_images": {
+            "type": "integer",
+            "title": "Top K Images",
+            "description": "Số ảnh bảng biểu Dược thư đính kèm.",
+            "default": 1
+          },
+          "force_dspy_router": {
+            "type": "boolean",
+            "title": "Force Dspy Router",
+            "description": "Bắt buộc dùng DSPy cho bước phân loại ý định.",
+            "default": false
+          }
+        },
+        "type": "object",
+        "required": [
+          "query"
+        ],
+        "title": "DSPyAnswerRequest"
+      },
+      "DSPyAnswerResponse": {
+        "properties": {
+          "query": {
+            "type": "string",
+            "title": "Query"
+          },
+          "intent": {
+            "type": "string",
+            "title": "Intent"
+          },
+          "route_engine": {
+            "type": "string",
+            "title": "Route Engine"
+          },
+          "answer": {
+            "type": "string",
+            "title": "Answer"
+          },
+          "faithfulness_score": {
+            "type": "number",
+            "title": "Faithfulness Score"
+          },
+          "citation_grounding": {
+            "type": "number",
+            "title": "Citation Grounding"
+          },
+          "dosage_grounding": {
+            "type": "number",
+            "title": "Dosage Grounding"
+          },
+          "safety_alert": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Safety Alert"
+          },
+          "referenced_images": {
+            "items": {
+              "$ref": "#/components/schemas/ImageResult"
+            },
+            "type": "array",
+            "title": "Referenced Images",
+            "default": []
+          },
+          "citations": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Citations",
+            "default": []
+          },
+          "model_used": {
+            "type": "string",
+            "title": "Model Used"
+          },
+          "latency_ms": {
+            "type": "number",
+            "title": "Latency Ms"
+          }
+        },
+        "type": "object",
+        "required": [
+          "query",
+          "intent",
+          "route_engine",
+          "answer",
+          "faithfulness_score",
+          "citation_grounding",
+          "dosage_grounding",
+          "model_used",
+          "latency_ms"
+        ],
+        "title": "DSPyAnswerResponse"
+      },
+      "DSPyRouteRequest": {
+        "properties": {
+          "query": {
+            "type": "string",
+            "title": "Query",
+            "description": "Câu hỏi lâm sàng cần phân loại ý định (hỗ trợ cả không dấu/lỗi gõ)."
+          },
+          "force_dspy": {
+            "type": "boolean",
+            "title": "Force Dspy",
+            "description": "True = bắt buộc gọi DSPy Few-Shot; False = dùng kiến trúc lai Regex Fast-Path + DSPy Fallback.",
+            "default": false
+          }
+        },
+        "type": "object",
+        "required": [
+          "query"
+        ],
+        "title": "DSPyRouteRequest"
+      },
+      "DSPyRouteResponse": {
+        "properties": {
+          "query": {
+            "type": "string",
+            "title": "Query"
+          },
+          "intent": {
+            "type": "string",
+            "title": "Intent"
+          },
+          "route_engine": {
+            "type": "string",
+            "title": "Route Engine"
+          },
+          "latency_ms": {
+            "type": "number",
+            "title": "Latency Ms"
+          }
+        },
+        "type": "object",
+        "required": [
+          "query",
+          "intent",
+          "route_engine",
+          "latency_ms"
+        ],
+        "title": "DSPyRouteResponse"
       },
       "GraphQueryRequest": {
         "properties": {
@@ -404,6 +658,28 @@
             ],
             "title": "Source Title"
           },
+          "source_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source Url"
+          },
+          "source_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source Name"
+          },
           "score": {
             "type": "number",
             "title": "Score"
@@ -490,8 +766,8 @@
           "top_k_images": {
             "type": "integer",
             "title": "Top K Images",
-            "description": "Số lượng bảng biểu/ảnh.",
-            "default": 2
+            "description": "Số lượng ảnh minh chứng toàn trang kèm Bounding Box (khuyên dùng 1 ảnh).",
+            "default": 1
           }
         },
         "type": "object",
@@ -594,5 +870,11 @@
         "title": "ValidationError"
       }
     }
-  }
+  },
+  "servers": [
+    {
+      "url": "http://host.docker.internal:8001",
+      "description": "MRAG FastAPI Gateway (Host Windows)"
+    }
+  ]
 }

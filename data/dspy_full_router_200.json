@@ -1,0 +1,108 @@
+{
+  "model": "ollama_chat/qwen2.5:3b",
+  "dspy_version": "3.5.0",
+  "seed": 42,
+  "test_50_clean": {
+    "n": 50,
+    "regex": {
+      "correct": 50,
+      "accuracy": 1.0,
+      "latency_ms": 0.0
+    },
+    "dspy_zeroshot": {
+      "correct": 43,
+      "accuracy": 0.86,
+      "latency_ms": 1622.9
+    },
+    "dspy_fewshot_k5": {
+      "correct": 50,
+      "accuracy": 1.0,
+      "latency_ms": 1125.2
+    },
+    "per_class_fs": {
+      "Chỉ định": {
+        "total": 10,
+        "regex": 10,
+        "fs": 10
+      },
+      "Liều dùng": {
+        "total": 10,
+        "regex": 10,
+        "fs": 10
+      },
+      "Tác dụng phụ": {
+        "total": 10,
+        "regex": 10,
+        "fs": 10
+      },
+      "Chống chỉ định": {
+        "total": 10,
+        "regex": 10,
+        "fs": 10
+      },
+      "Tương tác thuốc": {
+        "total": 10,
+        "regex": 10,
+        "fs": 10
+      }
+    }
+  },
+  "test_50_unaccented_stress": {
+    "n": 50,
+    "regex": {
+      "correct": 10,
+      "accuracy": 0.2,
+      "latency_ms": 0.02
+    },
+    "dspy_zeroshot": {
+      "correct": 30,
+      "accuracy": 0.6,
+      "latency_ms": 1210.8
+    },
+    "dspy_fewshot_k5": {
+      "correct": 50,
+      "accuracy": 1.0,
+      "latency_ms": 1816.0
+    },
+    "per_class_fs": {
+      "Chỉ định": {
+        "total": 10,
+        "regex": 10,
+        "fs": 10
+      },
+      "Liều dùng": {
+        "total": 10,
+        "regex": 0,
+        "fs": 10
+      },
+      "Tác dụng phụ": {
+        "total": 10,
+        "regex": 0,
+        "fs": 10
+      },
+      "Chống chỉ định": {
+        "total": 10,
+        "regex": 0,
+        "fs": 10
+      },
+      "Tương tác thuốc": {
+        "total": 10,
+        "regex": 0,
+        "fs": 10
+      }
+    }
+  },
+  "full_200_clean": {
+    "n": 200,
+    "regex": {
+      "correct": 200,
+      "accuracy": 1.0,
+      "latency_ms": 0.01
+    },
+    "dspy_fewshot_k5": {
+      "correct": 200,
+      "accuracy": 1.0,
+      "latency_ms": 955.9
+    }
+  }
+}

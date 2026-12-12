@@ -1,0 +1,56 @@
+{
+  "generate": {
+    "traces": [],
+    "train": [],
+    "demos": [
+      {
+        "intent": "Chỉ định",
+        "context": [
+          "[00022739_zentobiso-10mg-niche-2x14-23061_23ca23a1.json_8] (longchau): \\n\\n Hỏi ý kiến bác sĩ trước khi dùng các thuốc sau đây với bisoprolol, bác sĩ có thể phải kiểm tra tình trạng của bệnh nhân thường xuyên hơn. \\n\\n Một số loại thuốc được sử dụng để điều trị rối loạn nhịp tim (amiodaron). \\n\\n Thuốc nhỏ mắt timolol và các thuốc liên quan đến điều trị tăng nhãn áp. \\n\\n Một số thuốc điều trị Alzheimer hoặc tăng nhãn áp (như tacrin hoặc carbachol) hoặc các loại thuốc điều trị các bệnh tim cấp tính như isoprenalin và dobutamin. \\n\\n Các thuốc điều trị đái tháo đường bao gồm insulin. \\n\\n Các tác nhân gây mê như tr",
+          "[00001332_bisoloc-25mg-4482_76037487.json_6] (longchau): ', 'usage': ' Chỉ định \\n\\n Thuốc Bisoloc 2,5 mg \\xa0chỉ định điều trị suy tim mạn ổn định từ vừa đến nặng cho bệnh nhân giảm chức năng tâm thu thất (phân suất tống máu < 35%, dựa trên siêu âm tim) kết hợp với thuốc ức chế men chuyển và lợi tiểu, và các Glycoside trợ tim nếu cần. \\n\\n Dược lực học \\n\\n Bisoprolol là thuốc ức chế chọn lọc trên thụ thể β1 - adrenergic, không có hoạt tính ổn định màng và không có hoạt tính kích thích giao cảm nội tại. Bisoprolol ít có ái lực với thụ thể β2 trên cơ trơn phế quản và thành mạch cũng như lên sự chuyển"
+        ],
+        "question": "Thuốc Bisoprolol có chỉ định dùng để điều trị những bệnh gì?",
+        "answer": "Dựa trên tài liệu y khoa truy xuất được, thông tin về Bisoprolol (Chỉ định): [00022739_zentobiso-10mg-niche-2x14-23061_23ca23a1.json_8] (longchau): \\n\\n Hỏi ý kiến bác sĩ trước khi dùng các thuốc sau đây với bisoprolol, bác sĩ có thể phải kiểm tra tình trạng của bệnh nhân thường xuyên hơn. \\n\\n M [00022739_zentobiso-10mg-niche-2x14-23061_23ca23a1.json_8]."
+      },
+      {
+        "intent": "Chống chỉ định",
+        "context": [
+          "[NEO4J_ALERT] CẢNH BÁO (Strict): Metformin -> CONTRAINDICATED_IN -> Suy thận nặng (eGFR < 30). Tích lũy metformin không đào thải được, dẫn đến nhiễm toan acid lactic gây tử vong cao.",
+          "[00030056_metformin-1000mg-stella-6x10-30260_5b40210a.json_3] (longchau): \\n\\n Chống chỉ định \\n\\n Thuốc Metformin\\xa0chống chỉ định trong các trường hợp sau: \\n\\n \\n\\t Quá mẫn với bất kỳ thành phần nào của thuốc. \\n\\t Phụ nữ có thai. \\n\\t Trạng thái dị hóa cấp tính, nhiễm khuẩn, chấn thương (phải được điều trị đái tháo đường bằng insulin). \\n\\t Bệnh nhân giảm chức năng thận do bệnh thận, hoặc rối loạn chức năng thận (creatinine huyết thanh ≥ 1,5 mg/dl ở nam, hoặc ≥ 1,4 mg/dl ở nữ) hoặc có thể do bệnh lý khác. \\n\\t Bệnh nhân nhiễm acid chuyển hóa cấp tính hoặc mạn tính, có hoặc không có hôn mê (kể cả nhiễm acid – cet",
+          "[00004875_metformin-850mg-stada-3037_1692ff2c.json_8] (longchau): \\n\\n Chống chỉ định \\n\\n \\n\\t Bệnh nhân đã có tiền sử quá mẫn với metformin hoặc bất kỳ tá dược nào của thuốc. \\n\\t Người bệnh có trạng thái dị hóa cấp tính, nhiễm khuẩn, chấn thương (phải được điều trị đái tháo đường bằng insulin). \\n\\t Giảm chức năng thận do bệnh thận, hoặc rối loạn chức năng thận (creatinin huyết thanh lớn hơn hoặc bằng 1,5mg/dL ở nam giới, hoặc lớn hơn hoặc bằng 1,5mg/dL ở phụ nữ), hoặc có thể do những tình trạng bệnh lý như trụy tim mạch, nhồi máu cơ tim cấp tính và nhiễm khuẩn huyết gây nên. \\n\\t Bệnh nhân suy thận nặng ("
+        ],
+        "question": "Những đối tượng nào bị chống chỉ định sử dụng Metformin?",
+        "answer": "Dựa trên tài liệu y khoa truy xuất được, thông tin về Metformin (Chống chỉ định): [NEO4J_ALERT] CẢNH BÁO (Strict): Metformin -> CONTRAINDICATED_IN -> Suy thận nặng (eGFR < 30). Tích lũy metformin không đào thải được, dẫn đến nhiễm toan acid lactic gây tử vong cao. [NEO4J_ALERT]."
+      }
+    ],
+    "signature": {
+      "instructions": "Trả lời câu hỏi dược phẩm bằng tiếng Việt CHỈ dựa trên ngữ cảnh được cung cấp.\nBẮT BUỘC trích dẫn mã nguồn dạng [chunk_id] (ví dụ [NEO4J_ALERT] hoặc mã trong ngoặc vuông đầu mỗi đoạn ngữ cảnh) ngay sau mỗi ý quan trọng.\nTuyệt đối KHÔNG tự suy đoán con số liều lượng ngoài ngữ cảnh. Nếu thiếu thông tin, nói rõ không đủ dữ liệu.",
+      "fields": [
+        {
+          "prefix": "Intent:",
+          "description": "Nhóm ý định câu hỏi đã phân loại."
+        },
+        {
+          "prefix": "Context:",
+          "description": "Danh sách các đoạn ngữ cảnh sạch từ Data Lakehouse và Neo4j kèm mã [chunk_id]."
+        },
+        {
+          "prefix": "Question:",
+          "description": "Câu hỏi dược lâm sàng cần trả lời."
+        },
+        {
+          "prefix": "Answer:",
+          "description": "Câu trả lời tiếng Việt ngắn gọn, chính xác lâm sàng, BẮT BUỘC có trích dẫn dạng [chunk_id]."
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.13",
+      "dspy": "3.5.0",
+      "cloudpickle": "3.1"
+    }
+  }
+}

@@ -1,0 +1,841 @@
+{
+  "model": "ollama_chat/qwen2.5:3b",
+  "dspy_version": "3.5.0",
+  "seed": 42,
+  "test_size": 50,
+  "baseline_zeroshot": {
+    "n": 50,
+    "avg_faithfulness": 0.7,
+    "avg_citation_grounding": 0.4,
+    "avg_dosage_grounding": 1.0,
+    "perfect_count": 20,
+    "avg_latency_ms": 15044.4,
+    "per_class_faithfulness": {
+      "Chỉ định": 0.8,
+      "Liều dùng": 0.75,
+      "Tác dụng phụ": 0.7,
+      "Chống chỉ định": 0.6,
+      "Tương tác thuốc": 0.65
+    },
+    "records": [
+      {
+        "id": "Q172",
+        "type": "Liều dùng",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 12183.8
+      },
+      {
+        "id": "Q147",
+        "type": "Liều dùng",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 23850.4
+      },
+      {
+        "id": "Q52",
+        "type": "Liều dùng",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 24354.1
+      },
+      {
+        "id": "Q71",
+        "type": "Chỉ định",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 7230.4
+      },
+      {
+        "id": "Q29",
+        "type": "Chống chỉ định",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 8652.8
+      },
+      {
+        "id": "Q26",
+        "type": "Chỉ định",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 16339.9
+      },
+      {
+        "id": "Q86",
+        "type": "Chỉ định",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 23280.5
+      },
+      {
+        "id": "Q124",
+        "type": "Chống chỉ định",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 16944.4
+      },
+      {
+        "id": "Q122",
+        "type": "Liều dùng",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 34195.6
+      },
+      {
+        "id": "Q5",
+        "type": "Tương tác thuốc",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 24184.8
+      },
+      {
+        "id": "Q37",
+        "type": "Liều dùng",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 23964.9
+      },
+      {
+        "id": "Q136",
+        "type": "Chỉ định",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 15710.6
+      },
+      {
+        "id": "Q48",
+        "type": "Tác dụng phụ",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 12300.0
+      },
+      {
+        "id": "Q39",
+        "type": "Chống chỉ định",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 6527.1
+      },
+      {
+        "id": "Q174",
+        "type": "Chống chỉ định",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 7147.4
+      },
+      {
+        "id": "Q40",
+        "type": "Tương tác thuốc",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 24104.5
+      },
+      {
+        "id": "Q160",
+        "type": "Tương tác thuốc",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 9087.2
+      },
+      {
+        "id": "Q163",
+        "type": "Tác dụng phụ",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 24297.8
+      },
+      {
+        "id": "Q87",
+        "type": "Liều dùng",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 15659.3
+      },
+      {
+        "id": "Q17",
+        "type": "Liều dùng",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 12486.1
+      },
+      {
+        "id": "Q120",
+        "type": "Tương tác thuốc",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 18050.7
+      },
+      {
+        "id": "Q38",
+        "type": "Tác dụng phụ",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 15656.7
+      },
+      {
+        "id": "Q28",
+        "type": "Tác dụng phụ",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 9338.1
+      },
+      {
+        "id": "Q36",
+        "type": "Chỉ định",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 36921.6
+      },
+      {
+        "id": "Q55",
+        "type": "Tương tác thuốc",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 11100.2
+      },
+      {
+        "id": "Q105",
+        "type": "Tương tác thuốc",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 11376.7
+      },
+      {
+        "id": "Q84",
+        "type": "Chống chỉ định",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 7799.2
+      },
+      {
+        "id": "Q10",
+        "type": "Tương tác thuốc",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 23392.4
+      },
+      {
+        "id": "Q98",
+        "type": "Tác dụng phụ",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 9535.5
+      },
+      {
+        "id": "Q145",
+        "type": "Tương tác thuốc",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 4088.1
+      },
+      {
+        "id": "Q31",
+        "type": "Chỉ định",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 6352.3
+      },
+      {
+        "id": "Q175",
+        "type": "Tương tác thuốc",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 23421.1
+      },
+      {
+        "id": "Q170",
+        "type": "Tương tác thuốc",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 5230.9
+      },
+      {
+        "id": "Q76",
+        "type": "Chỉ định",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 4166.8
+      },
+      {
+        "id": "Q18",
+        "type": "Tác dụng phụ",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 11394.1
+      },
+      {
+        "id": "Q53",
+        "type": "Tác dụng phụ",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 15636.4
+      },
+      {
+        "id": "Q191",
+        "type": "Chỉ định",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 10227.9
+      },
+      {
+        "id": "Q23",
+        "type": "Tác dụng phụ",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 10772.9
+      },
+      {
+        "id": "Q114",
+        "type": "Chống chỉ định",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 7499.3
+      },
+      {
+        "id": "Q138",
+        "type": "Tác dụng phụ",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 14982.7
+      },
+      {
+        "id": "Q77",
+        "type": "Liều dùng",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 16475.2
+      },
+      {
+        "id": "Q89",
+        "type": "Chống chỉ định",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 16916.7
+      },
+      {
+        "id": "Q199",
+        "type": "Chống chỉ định",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 14885.7
+      },
+      {
+        "id": "Q72",
+        "type": "Liều dùng",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 10644.7
+      },
+      {
+        "id": "Q149",
+        "type": "Chống chỉ định",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 17512.1
+      },
+      {
+        "id": "Q41",
+        "type": "Chỉ định",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 24098.9
+      },
+      {
+        "id": "Q102",
+        "type": "Liều dùng",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 21875.0
+      },
+      {
+        "id": "Q6",
+        "type": "Chỉ định",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 4860.5
+      },
+      {
+        "id": "Q14",
+        "type": "Chống chỉ định",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 7954.9
+      },
+      {
+        "id": "Q123",
+        "type": "Tác dụng phụ",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 17550.7
+      }
+    ]
+  },
+  "dspy_fewshot_k2": {
+    "n": 50,
+    "avg_faithfulness": 0.68,
+    "avg_citation_grounding": 0.36,
+    "avg_dosage_grounding": 1.0,
+    "perfect_count": 18,
+    "avg_latency_ms": 18079.7,
+    "per_class_faithfulness": {
+      "Chỉ định": 0.65,
+      "Liều dùng": 0.6,
+      "Tác dụng phụ": 0.6,
+      "Chống chỉ định": 0.9,
+      "Tương tác thuốc": 0.65
+    },
+    "records": [
+      {
+        "id": "Q172",
+        "type": "Liều dùng",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 22656.9
+      },
+      {
+        "id": "Q147",
+        "type": "Liều dùng",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 25503.2
+      },
+      {
+        "id": "Q52",
+        "type": "Liều dùng",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 26083.2
+      },
+      {
+        "id": "Q71",
+        "type": "Chỉ định",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 15786.6
+      },
+      {
+        "id": "Q29",
+        "type": "Chống chỉ định",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 10177.4
+      },
+      {
+        "id": "Q26",
+        "type": "Chỉ định",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 18185.6
+      },
+      {
+        "id": "Q86",
+        "type": "Chỉ định",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 26253.7
+      },
+      {
+        "id": "Q124",
+        "type": "Chống chỉ định",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 25314.4
+      },
+      {
+        "id": "Q122",
+        "type": "Liều dùng",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 26044.9
+      },
+      {
+        "id": "Q5",
+        "type": "Tương tác thuốc",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 20362.7
+      },
+      {
+        "id": "Q37",
+        "type": "Liều dùng",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 15154.8
+      },
+      {
+        "id": "Q136",
+        "type": "Chỉ định",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 15203.0
+      },
+      {
+        "id": "Q48",
+        "type": "Tác dụng phụ",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 25741.1
+      },
+      {
+        "id": "Q39",
+        "type": "Chống chỉ định",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 17825.4
+      },
+      {
+        "id": "Q174",
+        "type": "Chống chỉ định",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 19197.1
+      },
+      {
+        "id": "Q40",
+        "type": "Tương tác thuốc",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 16760.3
+      },
+      {
+        "id": "Q160",
+        "type": "Tương tác thuốc",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 11929.7
+      },
+      {
+        "id": "Q163",
+        "type": "Tác dụng phụ",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 16663.6
+      },
+      {
+        "id": "Q87",
+        "type": "Liều dùng",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 16931.1
+      },
+      {
+        "id": "Q17",
+        "type": "Liều dùng",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 11562.2
+      },
+      {
+        "id": "Q120",
+        "type": "Tương tác thuốc",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 16897.9
+      },
+      {
+        "id": "Q38",
+        "type": "Tác dụng phụ",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 15473.1
+      },
+      {
+        "id": "Q28",
+        "type": "Tác dụng phụ",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 15940.9
+      },
+      {
+        "id": "Q36",
+        "type": "Chỉ định",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 19176.2
+      },
+      {
+        "id": "Q55",
+        "type": "Tương tác thuốc",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 10907.3
+      },
+      {
+        "id": "Q105",
+        "type": "Tương tác thuốc",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 22376.1
+      },
+      {
+        "id": "Q84",
+        "type": "Chống chỉ định",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 13104.2
+      },
+      {
+        "id": "Q10",
+        "type": "Tương tác thuốc",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 21259.4
+      },
+      {
+        "id": "Q98",
+        "type": "Tác dụng phụ",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 15895.6
+      },
+      {
+        "id": "Q145",
+        "type": "Tương tác thuốc",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 13722.5
+      },
+      {
+        "id": "Q31",
+        "type": "Chỉ định",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 7650.3
+      },
+      {
+        "id": "Q175",
+        "type": "Tương tác thuốc",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 16269.9
+      },
+      {
+        "id": "Q170",
+        "type": "Tương tác thuốc",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 17207.8
+      },
+      {
+        "id": "Q76",
+        "type": "Chỉ định",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 9708.8
+      },
+      {
+        "id": "Q18",
+        "type": "Tác dụng phụ",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 10585.1
+      },
+      {
+        "id": "Q53",
+        "type": "Tác dụng phụ",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 19605.2
+      },
+      {
+        "id": "Q191",
+        "type": "Chỉ định",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 11597.2
+      },
+      {
+        "id": "Q23",
+        "type": "Tác dụng phụ",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 54354.5
+      },
+      {
+        "id": "Q114",
+        "type": "Chống chỉ định",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 17573.1
+      },
+      {
+        "id": "Q138",
+        "type": "Tác dụng phụ",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 21542.8
+      },
+      {
+        "id": "Q77",
+        "type": "Liều dùng",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 11016.0
+      },
+      {
+        "id": "Q89",
+        "type": "Chống chỉ định",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 19863.7
+      },
+      {
+        "id": "Q199",
+        "type": "Chống chỉ định",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 10235.2
+      },
+      {
+        "id": "Q72",
+        "type": "Liều dùng",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 17502.1
+      },
+      {
+        "id": "Q149",
+        "type": "Chống chỉ định",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 16847.3
+      },
+      {
+        "id": "Q41",
+        "type": "Chỉ định",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 22839.6
+      },
+      {
+        "id": "Q102",
+        "type": "Liều dùng",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 17601.4
+      },
+      {
+        "id": "Q6",
+        "type": "Chỉ định",
+        "faithfulness": 0.5,
+        "cite_ok": 0.0,
+        "num_ok": 1.0,
+        "latency_ms": 21712.8
+      },
+      {
+        "id": "Q14",
+        "type": "Chống chỉ định",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 13495.7
+      },
+      {
+        "id": "Q123",
+        "type": "Tác dụng phụ",
+        "faithfulness": 1.0,
+        "cite_ok": 1.0,
+        "num_ok": 1.0,
+        "latency_ms": 18688.2
+      }
+    ]
+  },
+  "delta_faithfulness": -0.02
+}
