@@ -34,8 +34,7 @@ Hệ thống tổ chức dữ liệu dược phẩm đa nguồn (Dược thư Qu
 │   │   ├── upload_to_minio.py              # Nạp tài liệu gốc tầng Bronze lên MinIO
 │   │   ├── silver_pipeline.py              # Làm sạch HTML & Semantic Chunking -> Silver Parquet
 │   │   ├── upgrade_silver_llamaparse_55.py # Khôi phục 55 bảng Dược thư khó bằng LlamaParse v2
-│   │   ├── gold_text_pipeline.py           # Mã hóa BGE-M3 (1.024D) & nạp Qdrant tầng Gold
-│   │   └── gold_image_pipeline.py          # Đóng gói metadata vùng ảnh tầng Gold
+│   │   └── gold_text_pipeline.py           # Mã hóa BGE-M3 (1.024D) & nạp Qdrant tầng Gold
 │   ├── multimodal_graph/                   # 2. Đồ thị 2 tầng Neo4j & Chỉ mục ngược Ảnh (BBox)
 │   │   ├── sync_knowledge_graph_layer2.py  # Đồ thị tri thức y khoa tầng 2 (Neo4j)
 │   │   ├── sync_multimodal_to_neo4j.py     # Đồ thị neo ngữ cảnh tài liệu tầng 1 (Neo4j)
