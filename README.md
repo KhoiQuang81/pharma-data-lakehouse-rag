@@ -40,7 +40,8 @@ Hệ thống tổ chức dữ liệu dược phẩm đa nguồn (Dược thư Qu
 │   │   ├── sync_knowledge_graph_layer2.py  # Đồ thị tri thức y khoa tầng 2 (Neo4j)
 │   │   ├── sync_qdrant_to_neo4j.py         # Đồng bộ liên kết Qdrant <-> Neo4j
 │   │   └── audit_all_edges.py              # Kiểm định cạnh đồ thị Neo4j
-│   ├── image/                              # 3. Luồng Hình ảnh (Silver -> Gold Chỉ mục ngược -> BBox)
+│   ├── image/                              # 3. Luồng Hình ảnh (PDF -> Silver -> Gold Chỉ mục ngược -> BBox)
+│   │   ├── pdf_to_images.py                # Tách 2 tập PDF Dược thư thành 1.828 ảnh trang PNG
 │   │   ├── migrate_images.py               # Chuẩn hóa & quản lý ảnh trang tầng Silver
 │   │   ├── build_multimodal_image_index.py # Dựng Chỉ mục ngược BBox, TOC, OOV tầng Gold
 │   │   ├── page_stitcher.py                # Ghép trang & vùng cắt Dược thư liền mạch
@@ -61,8 +62,7 @@ Hệ thống tổ chức dữ liệu dược phẩm đa nguồn (Dược thư Qu
 │   │   ├── eval_llamaindex_200_fair.py     # Đối chuẩn công bằng 200 câu với LlamaIndex
 │   │   ├── eval_llamaindex_evaluators.py   # Chấm chéo Faithfulness/Relevancy bằng LLM-Judge
 │   │   └── benchmark_lakehouse_io.py       # Đo đạc hiệu năng lưu trữ & I/O tầng Lakehouse
-│   ├── scrapers/                           # Thu thập dữ liệu MSD Manuals & Pharmacity
-│   └── duoc_thu/                           # Pipeline xử lý riêng Dược thư Quốc gia
+│   └── scrapers/                           # Thu thập dữ liệu MSD Manuals & Pharmacity
 ├── unified_eval/                           # Bộ đánh giá hợp nhất 1 file (548 bản ghi)
 │   ├── unified_benchmark.jsonl             # 200 câu văn bản/đồ thị + 348 truy vấn ảnh 3 mức
 │   ├── unified_loader.py                   # Bộ nạp dữ liệu thống nhất theo track/group
