@@ -111,7 +111,7 @@ pip install -r requirements.txt
 uvicorn src.api.api_gateway:app --host 0.0.0.0 --port 8001
 ```
 Kiểm tra trạng thái các tầng DB tại `http://localhost:8001/health` hoặc tài liệu Swagger tại `http://localhost:8001/docs`.  
-Xem thêm hướng dẫn kết nối giao diện chatbot Dify tại [docs/notes/HUONG_DAN_MO_CHATBOT_DIFY.md](docs/notes/HUONG_DAN_MO_CHATBOT_DIFY.md).
+Xem thêm hướng dẫn kết nối giao diện chatbot Dify tại [docs/notes/HUONG_DAN_MO_CHATBOT_DIFY.md](docs/notes/HUONG_DAN_MO_CHATBOT_DIFY.md) và **hướng dẫn đóng gói dữ liệu lên Google Drive & cài đặt trên máy mới** tại [docs/HUONG_DAN_DONG_GOI_VA_CAI_DAT_MAY_MOI.md](docs/HUONG_DAN_DONG_GOI_VA_CAI_DAT_MAY_MOI.md).
 
 ### 4.3. Chạy lại các thực nghiệm chính
 ```bash
