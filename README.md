@@ -48,8 +48,7 @@ Hệ thống tổ chức dữ liệu dược phẩm đa nguồn (Dược thư Qu
 │   │   └── page_annotator.py               # Khoanh đỏ Bounding Box trên trang Dược thư gốc
 │   ├── api/                                # 4. API Gateway & Tích hợp Dify
 │   │   ├── api_gateway.py                  # FastAPI Gateway (Text, Graph, Image, Hybrid-All, DSPy)
-│   │   ├── dify_tool_schema.json           # OpenAPI Tool Schema cho Dify
-│   │   └── app.py                          # Giao diện Web thử nghiệm cục bộ
+│   │   └── dify_tool_schema.json           # OpenAPI Tool Schema cho Dify
 │   ├── dspy_module/                        # 5. Module DSPy (Signature, Few-shot & Live Demo)
 │   │   ├── dspy_pharma_rag.py              # Signature, BootstrapFewShot, Metric F = 0.5C + 0.5D
 │   │   └── demo_dspy_live.py               # Kịch bản Live Demo 3 bước (Trước vs. Sau DSPy)
@@ -68,8 +67,8 @@ Hệ thống tổ chức dữ liệu dược phẩm đa nguồn (Dược thư Qu
 │   ├── unified_loader.py                   # Bộ nạp dữ liệu thống nhất theo track/group
 │   └── verify_unified_parity.py            # Kiểm chứng tương đương 100% với bộ đánh giá tách rời
 ├── image_pipeline/                         # Tách 2 cột Dược thư bằng Vertical Projection Profile (VPP)
-├── pipeline_xu_ly_va_danh_gia_anh/         # Pipeline 12 bước phân đoạn ảnh & đánh giá thị giác
-├── notebooks/                              # Colab/Kaggle notebooks (OCR, Surya, BGE-M3, ColPali)
+├── surya_layout/                           # Phân tích bố cục & cắt 6.730 vùng ảnh Dược thư (Surya)
+├── notebooks/                              # Colab/Kaggle notebooks (OCR, Surya, BGE-M3)
 ├── data/                                   # Dữ liệu đánh giá, DSPy compiled JSON & log thực nghiệm
 ├── docs/                                   # Tài liệu kiến trúc, hướng dẫn Dify & ghi chú kỹ thuật
 ├── docker-compose.yml                      # Triển khai Qdrant, Neo4j, MinIO
