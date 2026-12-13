@@ -40,9 +40,13 @@ Hệ thống tổ chức dữ liệu dược phẩm đa nguồn (Dược thư Qu
 │   │   ├── sync_knowledge_graph_layer2.py  # Đồ thị tri thức y khoa tầng 2 (Neo4j)
 │   │   ├── sync_qdrant_to_neo4j.py         # Đồng bộ liên kết Qdrant <-> Neo4j
 │   │   └── audit_all_edges.py              # Kiểm định cạnh đồ thị Neo4j
-│   ├── image/                              # 3. Luồng Hình ảnh (PDF -> Silver -> Gold Chỉ mục ngược -> BBox)
+│   ├── image/                              # 3. Luồng Hình ảnh (PDF -> Làm sạch -> VPP/Surya -> Gold BBox -> Dify)
 │   │   ├── pdf_to_images.py                # Tách 2 tập PDF Dược thư thành 1.828 ảnh trang PNG
-│   │   ├── migrate_images.py               # Chuẩn hóa & quản lý ảnh trang tầng Silver
+│   │   ├── preprocess_page.py              # Tẩy watermark đỏ HSV, chuẩn hóa nền 255 & phục hồi nét chữ
+│   │   ├── split_columns_vpp.py            # Tách 2 cột Dược thư bằng Vertical Projection Profile (VPP)
+│   │   ├── run_surya_layout.py             # Chạy thử Surya Layout phát hiện bố cục trên 1 trang mẫu
+│   │   ├── batch_surya_segmentation.py     # Chạy batch Surya cắt 6.730 vùng ảnh kèm tọa độ BBox
+│   │   ├── migrate_images.py               # Chuẩn hóa & quản lý bảng con trỏ ảnh tầng Silver
 │   │   ├── build_multimodal_image_index.py # Dựng Chỉ mục ngược BBox, TOC, OOV tầng Gold
 │   │   ├── page_stitcher.py                # Ghép trang & vùng cắt Dược thư liền mạch
 │   │   └── page_annotator.py               # Khoanh đỏ Bounding Box trên trang Dược thư gốc
@@ -66,8 +70,9 @@ Hệ thống tổ chức dữ liệu dược phẩm đa nguồn (Dược thư Qu
 │   ├── unified_benchmark.jsonl             # 200 câu văn bản/đồ thị + 348 truy vấn ảnh 3 mức
 │   ├── unified_loader.py                   # Bộ nạp dữ liệu thống nhất theo track/group
 │   └── verify_unified_parity.py            # Kiểm chứng tương đương 100% với bộ đánh giá tách rời
-├── image_pipeline/                         # Tách 2 cột Dược thư bằng Vertical Projection Profile (VPP)
-├── surya_layout/                           # Phân tích bố cục & cắt 6.730 vùng ảnh Dược thư (Surya)
+├── image_pipeline/                         # Dữ liệu đầu ra tách cột VPP (3.609 vùng) & ảnh khoanh đỏ BBox
+├── surya_layout/                           # Dữ liệu đầu ra Surya Layout (6.730 vùng cắt & metadata BBox)
+├── image_preprocessing_pipeline/           # Ảnh minh họa 3 bước tẩy watermark & làm sạch trang scan
 ├── notebooks/                              # Colab/Kaggle notebooks (OCR, Surya, BGE-M3)
 ├── data/                                   # Dữ liệu đánh giá, DSPy compiled JSON & log thực nghiệm
 ├── docs/                                   # Tài liệu kiến trúc, hướng dẫn Dify & ghi chú kỹ thuật

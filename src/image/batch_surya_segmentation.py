@@ -1,6 +1,5 @@
 """
 Production Batch Surya Layout Segmentation & Cropping Pipeline
-Toi uu tao Dataset huan luyen / fine-tune cho ColQwen2.
 
 Dac diem:
 - Chay Surya 2.0 voi engine local llama-server.exe
@@ -16,6 +15,7 @@ import json
 import time
 from pathlib import Path
 from PIL import Image
+
 
 # 1. Cau hinh moi truong & duong dan
 SURYA_DIR = r"e:\TLCN\RAG\surya_layout"
