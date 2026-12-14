@@ -139,7 +139,7 @@ def main():
     args = parser.parse_args()
 
     print("=" * 125)
-    print("🔬 ABLATION STUDY: ĐÁNH GIÁ HIỆU NĂNG RETRIEVAL TRÊN DỮ LIỆU PHI LAKEHOUSE (NON-LAKEHOUSE BASELINE)")
+    print("ABLATION STUDY: ĐÁNH GIÁ HIỆU NĂNG RETRIEVAL TRÊN DỮ LIỆU PHI LAKEHOUSE (NON-LAKEHOUSE BASELINE)")
     print("=" * 125)
 
     print(">> [1/4] DANG NAP DU LIEU TEST & KET NOI DATABASE...")
@@ -190,7 +190,7 @@ def main():
                 chunk_payloads_non_lh.append({'content': c0, 'text': c0, 'chunk_id': str(row.get('chunk_id'))})
 
     bm25_non_lh = BM25Okapi(bm25_corpus_non_lh)
-    print(f"✅ Đã nạp chỉ mục Phi Lakehouse: {len(chunk_payloads_non_lh):,} naive chunks.")
+    print(f"[OK] Đã nạp chỉ mục Phi Lakehouse: {len(chunk_payloads_non_lh):,} naive chunks.")
 
     print(f">> [3/4] BAT DAU BENCHMARK TRU TREN {len(dataset)} CAU HOI TEST...\n")
 
@@ -427,7 +427,7 @@ def main():
         print(f"{c1:<35} | {c2:<40} | {c3:<40} | {c4:<20}")
     print("=" * 145)
 
-    print("\n💡 ĐÁNH GIÁ KHOA HỌC CHO BẢO VỆ LUẬN VĂN:")
+    print("\nĐÁNH GIÁ KHOA HỌC CHO BẢO VỆ LUẬN VĂN:")
     print("  1. HIỆU NĂNG TRUY XUẤT TĂNG VƯỢT TRỘI KHI CÓ LAKEHOUSE:")
     print("     • BM25 tăng nDCG từ 0.6229 -> 0.8145 (+30.8%) nhờ loại bỏ rác HTML và bảo toàn câu trọn vẹn.")
     print("     • Routed Adaptive Hybrid tăng nDCG từ 0.7466 -> 0.8685 (+16.3%) và Recall đạt 0.9950.")

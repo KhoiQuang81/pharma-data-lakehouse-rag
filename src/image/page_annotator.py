@@ -83,18 +83,18 @@ class PageAnnotator:
             try:
                 with open(INDEX_PATH, "r", encoding="utf-8") as f:
                     self.inverted_index = json.load(f)
-                logger.info(f"✅ PageAnnotator: Đã nạp Inverted Index ({len(self.inverted_index)} từ khóa)")
+                logger.info(f"[OK] PageAnnotator: Đã nạp Inverted Index ({len(self.inverted_index)} từ khóa)")
             except Exception as e:
-                logger.warning(f"⚠️ Lỗi nạp inverted index: {e}")
+                logger.warning(f"[WARN] Lỗi nạp inverted index: {e}")
 
         # 2. Nạp OCR data
         if OCR_PATH.exists():
             try:
                 with open(OCR_PATH, "r", encoding="utf-8") as f:
                     self.ocr_data = json.load(f)
-                logger.info(f"✅ PageAnnotator: Đã nạp OCR data ({len(self.ocr_data)} trang)")
+                logger.info(f"[OK] PageAnnotator: Đã nạp OCR data ({len(self.ocr_data)} trang)")
             except Exception as e:
-                logger.warning(f"⚠️ Lỗi nạp OCR data: {e}")
+                logger.warning(f"[WARN] Lỗi nạp OCR data: {e}")
 
         # 3. Nạp Surya Crops Metadata
         if SURYA_CROPS_PATH.exists():
@@ -108,9 +108,9 @@ class PageAnnotator:
                                 if sp not in self.surya_metadata:
                                     self.surya_metadata[sp] = []
                                 self.surya_metadata[sp].append(d)
-                logger.info(f"✅ PageAnnotator: Đã nạp Surya layout metadata ({len(self.surya_metadata)} trang)")
+                logger.info(f"[OK] PageAnnotator: Đã nạp Surya layout metadata ({len(self.surya_metadata)} trang)")
             except Exception as e:
-                logger.warning(f"⚠️ Lỗi nạp Surya metadata: {e}")
+                logger.warning(f"[WARN] Lỗi nạp Surya metadata: {e}")
 
         # 4. Nạp font chữ tiêu chuẩn Arial
         try:
@@ -366,7 +366,7 @@ class PageAnnotator:
                 draw.rectangle([x1 + 4, y1 + 4, x2 - 4, y2 - 4], outline=(255, 255, 255), width=1)
 
             # 5. Vẽ Badge Tag trên đầu khung
-            badge_text = f" 🔍 {badge_label} "
+            badge_text = f" {badge_label} "
             badge_h = 28
             badge_w = min(w - x1 - 10, len(badge_text) * 11 + 20)
             tag_y1 = max(0, y1 - badge_h)
@@ -377,7 +377,7 @@ class PageAnnotator:
 
             # 6. Lưu ảnh
             annotated_img.save(str(out_path), format="PNG", optimize=True)
-            logger.info(f"✅ Đã tạo ảnh minh chứng Bounding Box: {out_filename} ({w}x{h})")
+            logger.info(f"[OK] Đã tạo ảnh minh chứng Bounding Box: {out_filename} ({w}x{h})")
 
             port = os.getenv("API_PORT", "8001")
             return {

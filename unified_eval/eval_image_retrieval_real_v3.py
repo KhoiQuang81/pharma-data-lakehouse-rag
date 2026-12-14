@@ -53,7 +53,7 @@ def parse_clinical_entity(query: str, entity_list: list) -> str:
 
 def main():
     print("=" * 115)
-    print("🚀 BENCHMARK THỰC TẾ TRUY XUẤT ẢNH: 3 TẦNG TRUY VẤN (EXACT, TYPO, SEMANTIC)")
+    print("BENCHMARK THỰC TẾ TRUY XUẤT ẢNH: 3 TẦNG TRUY VẤN (EXACT, TYPO, SEMANTIC)")
     print("   • Không gian tìm kiếm: Toàn bộ 6.730 Crops / 1.828 Trang Dược Thư")
     print("   • Phân bổ 3 tầng truy vấn thực tế lâm sàng:")
     print("     - Tier 1: Exact Queries (50% - Chuẩn xác tên hoạt chất)")
@@ -214,7 +214,7 @@ def main():
 
     # In kết quả tổng hợp
     print("\n" + "=" * 115)
-    print("📊 BẢNG KẾT QUẢ NGHIỆM THU THỰC TẾ TRUY XUẤT ẢNH (TỔNG HỢP 348 CÂU HỎI THỰC TẾ)")
+    print("BẢNG KẾT QUẢ NGHIỆM THU THỰC TẾ TRUY XUẤT ẢNH (TỔNG HỢP 348 CÂU HỎI THỰC TẾ)")
     print("=" * 115)
     print(f"{'Mô Hình Truy Xuất Ảnh':<42} | {'Crop Hit@1':<10} | {'Crop Hit@3':<10} | {'Crop Hit@5':<10} | {'MRR@5':<8} | {'Độ Trễ'}")
     print("-" * 115)
@@ -228,7 +228,7 @@ def main():
         print(f"{m:<42} | {h1:<10.4f} | {h3:<10.4f} | {h5:<10.4f} | {mrr:<8.4f} | {lat:<6.1f}ms")
 
     print("\n" + "=" * 115)
-    print("🔬 CHI TIẾT ĐỘ BỀN THEO TỪNG TẦNG TRUY VẤN (CROP HIT@5)")
+    print("CHI TIẾT ĐỘ BỀN THEO TỪNG TẦNG TRUY VẤN (CROP HIT@5)")
     print("=" * 115)
     print(f"{'Mô Hình Truy Xuất Ảnh':<42} | {'Tier 1 (Exact)':<16} | {'Tier 2 (Typo/Noise)':<20} | {'Tier 3 (Semantic)':<16}")
     print("-" * 115)
@@ -239,7 +239,7 @@ def main():
         print(f"{m:<42} | {t1_h5:<16.4f} | {t2_h5:<20.4f} | {t3_h5:<16.4f}")
 
     print("=" * 115)
-    print("💡 KẾT LUẬN KHOA HỌC KHÁCH QUAN:")
+    print("KẾT LUẬN KHOA HỌC KHÁCH QUAN:")
     print("   1. Inverted Index khi gặp lỗi gõ (Tier 2) và truy vấn khái niệm (Tier 3) bị giảm điểm mạnh.")
     print("   2. Dense Vector phát huy tác dụng ở truy vấn ngữ nghĩa (Tier 3).")
     print("   3. Hybrid Fusion đạt điểm vượt trội và ổn định nhất xuyên suốt cả 3 tầng truy vấn thực tế.")

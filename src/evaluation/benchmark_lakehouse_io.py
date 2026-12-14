@@ -286,7 +286,7 @@ def main():
 
     with open(OUT_JSON, "w", encoding="utf-8") as f:
         json.dump(results, f, ensure_ascii=False, indent=2)
-    print(f"\n✅ Đã lưu kết quả kiểm định thực nghiệm tại: {OUT_JSON}", flush=True)
+    print(f"\n[OK] Đã lưu kết quả kiểm định thực nghiệm tại: {OUT_JSON}", flush=True)
 
 
 if __name__ == "__main__":

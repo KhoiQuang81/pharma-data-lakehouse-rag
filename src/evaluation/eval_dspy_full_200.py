@@ -220,7 +220,7 @@ def run_router_200():
     }
     with open(OUT_ROUTER_JSON, "w", encoding="utf-8") as f:
         json.dump(router_summary, f, ensure_ascii=False, indent=2)
-    print(f"\n✅ Đã lưu kết quả Router 200 câu tại: {OUT_ROUTER_JSON}")
+    print(f"\n[OK] Đã lưu kết quả Router 200 câu tại: {OUT_ROUTER_JSON}")
     return router_summary
 
 
@@ -339,7 +339,7 @@ def run_rag_test50():
     }
     with open(OUT_RAG_JSON, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=2)
-    print(f"\n✅ Đã lưu kết quả RAG 50 câu Test tại: {OUT_RAG_JSON}")
+    print(f"\n[OK] Đã lưu kết quả RAG 50 câu Test tại: {OUT_RAG_JSON}")
     return out
 
 

@@ -311,7 +311,7 @@ def main():
         "unaccented_200": unacc_res,
     }
     OUT_JSON.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"\n✅ Đã lưu log đầy đủ tại: {OUT_JSON}")
+    print(f"\n[OK] Đã lưu log đầy đủ tại: {OUT_JSON}")
     print("\n--- TÓM TẮT 200 CÂU CHUẨN ---")
     for m, v in clean_res["full_200"].items():
         print(f"  {m:32s}: nDCG@10={v['ndcg_at_10']:.4f} | Recall@10={v['recall_at_10']:.4f} | Latency={v['avg_latency_ms']:.1f} ms")

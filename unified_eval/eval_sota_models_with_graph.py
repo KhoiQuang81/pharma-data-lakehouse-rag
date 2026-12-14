@@ -182,7 +182,7 @@ def main():
     args = parser.parse_args()
 
     print("=" * 110)
-    print("🚀 HỆ THỐNG ĐÁNH GIÁ SOTA IR: SO SÁNH HYBRID VỚI ĐỒ THỊ 2 TẦNG (NEO4J)")
+    print("HỆ THỐNG ĐÁNH GIÁ SOTA IR: SO SÁNH HYBRID VỚI ĐỒ THỊ 2 TẦNG (NEO4J)")
     print("   Đảm bảo CÙNG ĐỘ ĐO CHUẨN HỌC THUẬT: Recall@10, nDCG@10, MRR@10, Latency (ms)")
     print("=" * 110)
 
@@ -214,7 +214,7 @@ def main():
         print(f">> [DB] Kết nối thành công Neo4j Graph Database tại: {NEO4J_URI}")
         print(f"       Đã nạp {len(graph_retriever.known_drugs)} thuốc và {len(graph_retriever.known_diseases)} bệnh lý từ Tầng 2.")
     except Exception as e:
-        print(f"❌ [LỖI] Không thể kết nối Neo4j: {e}")
+        print(f"[ERROR] [LỖI] Không thể kết nối Neo4j: {e}")
         return
 
     # 4. Nạp BM25 và tạo Index từ Silver Parquet
@@ -244,7 +244,7 @@ def main():
             chunk_list.append(payload)
 
     bm25 = BM25Okapi(bm25_corpus)
-    print(f"✅ Đã tạo chỉ mục BM25 hoàn tất: {len(chunk_list):,} chunks.")
+    print(f"[OK] Đã tạo chỉ mục BM25 hoàn tất: {len(chunk_list):,} chunks.")
 
     # 5. Khởi tạo kho lưu trữ Metrics
     models = {
@@ -383,7 +383,7 @@ def main():
     # IN BẢNG BÁO CÁO TỔNG HỢP CÙNG ĐỘ ĐO
     # -----------------
     print("\n" + "=" * 110)
-    print("📊 BẢNG TỔNG HỢP KẾT QUẢ NGHIỆM THU ĐỒ THỊ 2 TẦNG (CÙNG ĐƠN VỊ VỚI HYBRID)")
+    print("BẢNG TỔNG HỢP KẾT QUẢ NGHIỆM THU ĐỒ THỊ 2 TẦNG (CÙNG ĐƠN VỊ VỚI HYBRID)")
     print("=" * 110)
     print(f"{'Mô Hình / Phương Pháp Truy Xuất':<38} | {'Recall@10':<12} | {'nDCG@10':<12} | {'MRR@10':<12} | {'Latency (ms)':<12}")
     print("-" * 110)
@@ -397,7 +397,7 @@ def main():
         print(f"{m_name:<38} | {avg_rec:<12.4f} | {avg_ndcg:<12.4f} | {avg_mrr:<12.4f} | {avg_time:<10.1f}ms")
 
     print("=" * 110)
-    print("💡 KẾT LUẬN KHOA HỌC:")
+    print("KẾT LUẬN KHOA HỌC:")
     print("   1. Tất cả 5 mô hình đều đo lường trên cùng thang đo [0.0 - 1.0] (Recall, nDCG, MRR) và cùng kho 204k chunks.")
     print("   2. Nhánh Tri-Modal (cộng điểm Neo4j Graph vào Hybrid) đẩy Recall và nDCG vượt trội so với Hybrid đơn thuần.")
     print("=" * 110)

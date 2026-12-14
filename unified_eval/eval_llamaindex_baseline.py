@@ -181,7 +181,7 @@ def main():
                 "drug_name": str(row.get("drug_name", "")),
             })
     bm25 = BM25Okapi(bm25_corpus)
-    print(f"✅ Đã nạp BM25: {len(payloads):,} chunks.")
+    print(f"[OK] Đã nạp BM25: {len(payloads):,} chunks.")
 
     bm25_ret = SilverBM25Retriever(bm25=bm25, payloads=payloads, top_k=20)
     dense_ret = QdrantLiveDenseRetriever(client=qdrant_client, model=dense_model, top_k=20)
@@ -304,7 +304,7 @@ def main():
     }
     with open(OUT_JSON, "w", encoding="utf-8") as f:
         json.dump(out_payload, f, ensure_ascii=False, indent=2)
-    print(f"\n✅ Đã lưu log đối chứng LlamaIndex tại: {OUT_JSON}")
+    print(f"\n[OK] Đã lưu log đối chứng LlamaIndex tại: {OUT_JSON}")
 
 
 if __name__ == "__main__":

@@ -228,7 +228,7 @@ def main():
     print(f"TỔNG KẾT TEST 50 CÂU  : DSPy={s_test['dspy_deterministic_faithfulness']:.4f} | LI Faith={s_test['llamaindex_faithfulness_pass_rate']:.4f} ({s_test['llamaindex_faithfulness_passed']}/50) | LI Rel={s_test['llamaindex_relevancy_pass_rate']:.4f} ({s_test['llamaindex_relevancy_passed']}/50)")
     print(f"TỔNG KẾT TOÀN TẬP 200 : DSPy={s_all['dspy_deterministic_faithfulness']:.4f} | LI Faith={s_all['llamaindex_faithfulness_pass_rate']:.4f} ({s_all['llamaindex_faithfulness_passed']}/200) | LI Rel={s_all['llamaindex_relevancy_pass_rate']:.4f} ({s_all['llamaindex_relevancy_passed']}/200)")
     print("=" * 98)
-    print(f"✅ Đã lưu kết quả 200 câu tại: {OUT_JSON}")
+    print(f"[OK] Đã lưu kết quả 200 câu tại: {OUT_JSON}")
 
 
 if __name__ == "__main__":

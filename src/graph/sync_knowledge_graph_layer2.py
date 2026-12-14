@@ -115,7 +115,7 @@ INDICATIONS_DATA = [
 
 def main():
     print("=" * 80)
-    print("🚀 BẮT ĐẦU ĐỒNG BỘ TẦNG 2: CLINICAL KNOWLEDGE GRAPH (NEO4J)")
+    print("BẮT ĐẦU ĐỒNG BỘ TẦNG 2: CLINICAL KNOWLEDGE GRAPH (NEO4J)")
     print("=" * 80)
 
     driver = GraphDatabase.driver(NEO4J_URI, auth=NEO4J_AUTH)
@@ -179,7 +179,7 @@ def main():
         MERGE (drug)-[:EVIDENCE_FROM]->(c)
         RETURN count(DISTINCT drug) as linked_drugs
         """).single()
-        print(f"  ✅ Đã nối {bridge_res['linked_drugs']} thực thể (:Drug) với tài liệu và đoạn trích tầng 1!")
+        print(f"  [OK] Đã nối {bridge_res['linked_drugs']} thực thể (:Drug) với tài liệu và đoạn trích tầng 1!")
 
         # 7. Audit Tổng thể Hệ thống 2 Tầng
         print("\n>> [5/5] AUDIT TOÀN BỘ HỆ THỐNG ĐỒ THỊ NEO4J 2 TẦNG:")
@@ -214,7 +214,7 @@ def main():
 
     driver.close()
     print("\n" + "=" * 80)
-    print("🎉 HOÀN THÀNH ĐỒNG BỘ 2 TẦNG ĐỒ THỊ NEO4J CHUẨN KHOA HỌC CHO LUẬN VĂN!")
+    print("HOÀN THÀNH ĐỒNG BỘ 2 TẦNG ĐỒ THỊ NEO4J CHUẨN KHOA HỌC CHO LUẬN VĂN!")
     print("=" * 80)
 
 if __name__ == "__main__":

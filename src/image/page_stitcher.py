@@ -74,7 +74,7 @@ class PageStitcher:
                 if base not in index:
                     index[base] = {}
                 index[base][label] = str(f)
-        logger.info(f"✅ PageStitcher: Đã lập chỉ mục {len(index)} trang từ split_half_pages")
+        logger.info(f"[OK] PageStitcher: Đã lập chỉ mục {len(index)} trang từ split_half_pages")
         return index
 
     def find_page_key(self, search_pattern: str) -> Optional[str]:
@@ -186,7 +186,7 @@ class PageStitcher:
 
             # 5. Lưu ảnh ghép chất lượng cao
             canvas.save(str(out_path), format="PNG", optimize=True)
-            logger.info(f"✅ Đã ghép thành công trang {base_name} -> {out_filename} ({total_w}x{total_h})")
+            logger.info(f"[OK] Đã ghép thành công trang {base_name} -> {out_filename} ({total_w}x{total_h})")
             return out_filename
 
         except Exception as e:

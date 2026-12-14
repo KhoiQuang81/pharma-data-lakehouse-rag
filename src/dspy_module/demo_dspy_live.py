@@ -100,7 +100,7 @@ def run_demo():
         "step3_grounded_answer": {"query": q_e2e, "wall_sec": dt_ans, "response": r_ans},
     }
     OUT_JSON.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"\n✅ Đã lưu log Demo thật tại: {OUT_JSON}")
+    print(f"\n[OK] Đã lưu log Demo thật tại: {OUT_JSON}")
     render_visual_capture(result)
 
 
@@ -235,7 +235,7 @@ def render_visual_capture(res: dict):
         url,
     ]
     subprocess.run(cmd, check=True, capture_output=True, timeout=30)
-    print(f"✅ Đã chụp ảnh minh họa sắc nét tại: {OUT_PNG}")
+    print(f"[OK] Đã chụp ảnh minh họa sắc nét tại: {OUT_PNG}")
 
 
 if __name__ == "__main__":

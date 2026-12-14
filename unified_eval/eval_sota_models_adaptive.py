@@ -127,7 +127,7 @@ def main():
     args = parser.parse_args()
 
     print("=" * 105)
-    print("🚀 HE THONG BENCHMARK SOTA IR NANG CAO: ADAPTIVE CONFIDENCE-AWARE FUSION (ACAF)")
+    print("HE THONG BENCHMARK SOTA IR NANG CAO: ADAPTIVE CONFIDENCE-AWARE FUSION (ACAF)")
     print("=" * 105)
 
     print(">> [1/4] DANG NAP DU LIEU & KET NOI DATABASE...")
@@ -173,7 +173,7 @@ def main():
                 'drug_name': str(row.get('drug_name', ''))
             })
     bm25 = BM25Okapi(bm25_corpus)
-    print(f"✅ Đã nạp chỉ mục BM25: {len(chunk_payloads):,} chunks.")
+    print(f"[OK] Đã nạp chỉ mục BM25: {len(chunk_payloads):,} chunks.")
 
     print(f">> [3/4] BAT DAU BENCHMARK 5 PHUONG PHAP TREN {len(dataset)} CAU HOI TEST...\n")
 
@@ -356,7 +356,7 @@ def main():
     def avg(lst): return sum(lst) / len(lst) if lst else 0.0
 
     print("\n" + "=" * 80)
-    print("🎯 THỐNG KÊ PHÂN LUỒNG TRUY VẤN (QUERY ROUTER METRICS):")
+    print("THỐNG KÊ PHÂN LUỒNG TRUY VẤN (QUERY ROUTER METRICS):")
     print(f"  • Tuyến Lexical (BM25 độc lập)   : {route_counts['LEXICAL']:>3}/{len(dataset)} ({route_counts['LEXICAL']/len(dataset)*100:.1f}%)")
     print(f"  • Tuyến Dense (BGE-M3 độc lập)  : {route_counts['DENSE']:>3}/{len(dataset)} ({route_counts['DENSE']/len(dataset)*100:.1f}%)")
     print(f"  • Tuyến Hybrid (ACAF Fusion)    : {route_counts['HYBRID']:>3}/{len(dataset)} ({route_counts['HYBRID']/len(dataset)*100:.1f}%)")
@@ -389,7 +389,7 @@ def main():
     # -----------------------------------------------------------------
     if args.tune:
         print("\n" + "=" * 80)
-        print("🔍 ĐANG CHẠY VECTORIZED PARAMETER SWEEP TÌM BỘ THAM SỐ TỐI ƯU TOÀN CỤC...")
+        print("ĐANG CHẠY VECTORIZED PARAMETER SWEEP TÌM BỘ THAM SỐ TỐI ƯU TOÀN CỤC...")
         print("=" * 80)
         best_ndcg = -1.0
         best_cfg = None
@@ -431,8 +431,8 @@ def main():
                         best_ndcg = mean_ndcg
                         best_cfg = (a, k1, k2)
 
-        print(f"✅ Quét xong trong {time() - t_sweep:.2f} giây!")
-        print(f"🏆 CẤU HÌNH TỐI ƯU NHẤT CHO DƯỢC THƯ VIỆT NAM:")
+        print(f"[OK] Quét xong trong {time() - t_sweep:.2f} giây!")
+        print(f"CẤU HÌNH TỐI ƯU NHẤT CHO DƯỢC THƯ VIỆT NAM:")
         print(f"  • Trọng số BM25 (alpha*) : {best_cfg[0]:.2f}")
         print(f"  • Trọng số Dense (beta*)  : {1.0 - best_cfg[0]:.2f}")
         print(f"  • Constant k_BM25        : {best_cfg[1]}")

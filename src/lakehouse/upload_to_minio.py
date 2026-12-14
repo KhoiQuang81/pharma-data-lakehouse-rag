@@ -25,14 +25,14 @@ def create_bucket_if_not_exists(bucket_name):
     try:
         if not client.bucket_exists(bucket_name):
             client.make_bucket(bucket_name)
-            print(f"✅ Đã tạo Bucket mới: {bucket_name}")
+            print(f"[OK] Đã tạo Bucket mới: {bucket_name}")
         else:
-            print(f"ℹ️ Bucket '{bucket_name}' đã tồn tại.")
+            print(f"ℹBucket '{bucket_name}' đã tồn tại.")
     except S3Error as err:
         print(f"Lỗi: {err}")
 
 def upload_folder(bucket_name, folder_path, max_files=None):
-    print(f"🚀 Đang tải thư mục '{folder_path}' lên bucket '{bucket_name}'...")
+    print(f"Đang tải thư mục '{folder_path}' lên bucket '{bucket_name}'...")
     if not os.path.exists(folder_path):
         return
 
@@ -40,7 +40,7 @@ def upload_folder(bucket_name, folder_path, max_files=None):
     for root, _, files in os.walk(folder_path):
         for file in files:
             if max_files and success_count >= max_files:
-                print(f"⚠️ Đã đạt giới hạn {max_files} files (Để demo cho nhanh). Dừng tải thêm.")
+                print(f"[WARN] Đã đạt giới hạn {max_files} files (Để demo cho nhanh). Dừng tải thêm.")
                 return success_count
                 
             local_file_path = os.path.join(root, file)
@@ -53,7 +53,7 @@ def upload_folder(bucket_name, folder_path, max_files=None):
                 if success_count % 100 == 0:
                     print(f"  ... Đã tải {success_count} files ...")
             except S3Error as err:
-                print(f"  ❌ Lỗi {object_name}: {err}")
+                print(f"  [ERROR] Lỗi {object_name}: {err}")
     
     return success_count
 
@@ -63,12 +63,12 @@ if __name__ == "__main__":
     # 1. Xử lý Bronze Zone (Giới hạn 500 file để demo tránh treo máy)
     create_bucket_if_not_exists("bronze-zone")
     total_bronze = upload_folder("bronze-zone", BRONZE_DIR, max_files=500)
-    print(f"🎯 Hoàn tất Bronze: {total_bronze} files\n")
+    print(f"Hoàn tất Bronze: {total_bronze} files\n")
     
     # 2. Xử lý Silver Zone (Tải toàn bộ vì file Parquet rất ít và gộp sẵn)
     create_bucket_if_not_exists("silver-zone")
     total_silver = upload_folder("silver-zone", SILVER_DIR)
-    print(f"🎯 Hoàn tất Silver: {total_silver} files\n")
+    print(f"Hoàn tất Silver: {total_silver} files\n")
     
     print("=== HOÀN TẤT ===")
     print("Truy cập Web UI tại: http://127.0.0.1:9001 (minioadmin / minioadmin)")

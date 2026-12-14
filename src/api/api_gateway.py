@@ -139,13 +139,13 @@ def resolve_brand_mapping(query: str) -> Dict[str, Any]:
 try:
     from src.image.page_stitcher import page_stitcher
 except Exception as e:
-    logger.warning(f"⚠️ Không thể import page_stitcher: {e}")
+    logger.warning(f"[WARN] Không thể import page_stitcher: {e}")
     page_stitcher = None
 
 try:
     from src.image.page_annotator import page_annotator
 except Exception as e:
-    logger.warning(f"⚠️ Không thể import page_annotator: {e}")
+    logger.warning(f"[WARN] Không thể import page_annotator: {e}")
     page_annotator = None
 
 app = FastAPI(
@@ -267,9 +267,9 @@ class EngineManager:
             from qdrant_client import QdrantClient
             self.qdrant_client = QdrantClient(url="http://localhost:6333", timeout=3)
             self.qdrant_client.get_collections()
-            logger.info("✅ Kết nối thành công Qdrant Server (http://localhost:6333)")
+            logger.info("[OK] Kết nối thành công Qdrant Server (http://localhost:6333)")
         except Exception as e:
-            logger.warning(f"⚠️ Qdrant server không khả dụng, dùng chế độ Fallback: {e}")
+            logger.warning(f"[WARN] Qdrant server không khả dụng, dùng chế độ Fallback: {e}")
             self.qdrant_client = None
 
         # 2. Thử kết nối Neo4j
@@ -278,9 +278,9 @@ class EngineManager:
             self.neo4j_driver = GraphDatabase.driver("bolt://localhost:7687", auth=("neo4j", "neo4jpassword"))
             with self.neo4j_driver.session() as s:
                 s.run("RETURN 1").single()
-            logger.info("✅ Kết nối thành công Neo4j Graph Database (bolt://localhost:7687)")
+            logger.info("[OK] Kết nối thành công Neo4j Graph Database (bolt://localhost:7687)")
         except Exception as e:
-            logger.warning(f"⚠️ Neo4j server không khả dụng, dùng Mock Clinical Safety Logic: {e}")
+            logger.warning(f"[WARN] Neo4j server không khả dụng, dùng Mock Clinical Safety Logic: {e}")
             self.neo4j_driver = None
 
     def get_embed_model(self):
@@ -290,9 +290,9 @@ class EngineManager:
                 embed_path = str(BASE_DIR / "bge-m3-med-vi")
                 if os.path.exists(embed_path):
                     self.embed_model = SentenceTransformer(embed_path, device="cpu")
-                    logger.info(f"✅ Nạp local embedding model từ {embed_path}")
+                    logger.info(f"[OK] Nạp local embedding model từ {embed_path}")
             except Exception as e:
-                logger.warning(f"⚠️ Không thể nạp embedding model: {e}")
+                logger.warning(f"[WARN] Không thể nạp embedding model: {e}")
         return self.embed_model
 
 engine = EngineManager()
@@ -662,27 +662,27 @@ def retrieve_hybrid_all(req: UnifiedQueryRequest):
             detected_intent = str(_dspy_state["router"](question=req.query).intent)
             route_engine_used = f"dspy_fewshot ({_dspy_state['model']})"
         context_lines.append(
-            f"### 🧭 PHÂN LOẠI Ý ĐỊNH LÂM SÀNG (DSPY HYBRID ROUTER):\n"
+            f"### PHÂN LOẠI Ý ĐỊNH LÂM SÀNG (DSPY HYBRID ROUTER):\n"
             f"- Nhóm ý định: **{detected_intent}** (Bộ định tuyến: `{route_engine_used}`)\n"
         )
     except Exception as _route_err:
-        logger.warning(f"⚠️ DSPy Router fallback bỏ qua: {_route_err}")
+        logger.warning(f"[WARN] DSPy Router fallback bỏ qua: {_route_err}")
 
     # 0. Xác nhận đối soát Biệt dược -> Hoạt chất chính quy
     mapping = resolve_brand_mapping(req.query)
     if mapping["has_mapping"]:
         brand_hdr = [
-            "### 💊 XÁC NHẬN ĐỐI SOÁT BIỆT DƯỢC & HOẠT CHẤT (KNOWLEDGE GRAPH MAPPING):",
+            "### XÁC NHẬN ĐỐI SOÁT BIỆT DƯỢC & HOẠT CHẤT (KNOWLEDGE GRAPH MAPPING):",
             f"- Biệt dược tra cứu: **{mapping['brand_name'].upper()}**",
             f"- Hoạt chất chính thức trong Dược thư Quốc gia: **{mapping['generic_name'].capitalize()}** (Mã ATC: {mapping['atc_code']}, Nhóm: {mapping['drug_class']}).",
-            f"- ⚠️ CẢNH BÁO PHÂN BIỆT AN TOÀN BẮT BUỘC: {mapping['critical_warning']}",
-            f"- 📌 HƯỚNG DẪN TRÍCH XUẤT CHO AI: Ảnh Dược thư đính kèm bên dưới là **Chuyên luận {mapping['generic_name'].upper()} chính quy** từ Dược thư Quốc gia Việt Nam (chính là hoạt chất của {mapping['brand_name'].upper()}). Đây là minh chứng CHÍNH XÁC 100%, bạn BẮT BUỘC phải đọc và sử dụng số liệu từ chuyên luận này để trả lời đầy đủ CẢ HAI MỤC: Liều dùng (Trang 206) VÀ Tương tác thuốc (Trang 207). TUYỆT ĐỐI KHÔNG coi đây là kết quả nhầm lẫn hay từ chối trả lời.\n"
+            f"- [WARN] CẢNH BÁO PHÂN BIỆT AN TOÀN BẮT BUỘC: {mapping['critical_warning']}",
+            f"- HƯỚNG DẪN TRÍCH XUẤT CHO AI: Ảnh Dược thư đính kèm bên dưới là **Chuyên luận {mapping['generic_name'].upper()} chính quy** từ Dược thư Quốc gia Việt Nam (chính là hoạt chất của {mapping['brand_name'].upper()}). Đây là minh chứng CHÍNH XÁC 100%, bạn BẮT BUỘC phải đọc và sử dụng số liệu từ chuyên luận này để trả lời đầy đủ CẢ HAI MỤC: Liều dùng (Trang 206) VÀ Tương tác thuốc (Trang 207). TUYỆT ĐỐI KHÔNG coi đây là kết quả nhầm lẫn hay từ chối trả lời.\n"
         ]
         context_lines.append("\n".join(brand_hdr))
 
         if mapping["generic_name"] == "amoxicillin":
             amox_summary = [
-                "### 📖 DỮ LIỆU ĐỐI SOÁT CHUYÊN LUẬN AMOXICILIN (DƯỢC THƯ QUỐC GIA VIỆT NAM TẬP 1):",
+                "### DỮ LIỆU ĐỐI SOÁT CHUYÊN LUẬN AMOXICILIN (DƯỢC THƯ QUỐC GIA VIỆT NAM TẬP 1):",
                 "1. CHỈ ĐỊNH ĐIỀU TRỊ CHÍNH (TRANG 205):",
                 "- Nhiễm khuẩn đường hô hấp trên: Viêm tai giữa cấp, viêm xoang cấp, viêm họng, viêm amidan.",
                 "- Nhiễm khuẩn đường hô hấp dưới: Đợt cấp viêm phế quản mạn, viêm phổi mắc phải cộng đồng.",
@@ -726,7 +726,7 @@ def retrieve_hybrid_all(req: UnifiedQueryRequest):
 
     if "ibuprofen" in q_low:
         ibu_summary = [
-            "### 📖 DỮ LIỆU ĐỐI SOÁT CHUYÊN LUẬN IBUPROFEN (DƯỢC THƯ QUỐC GIA VIỆT NAM TẬP 2):",
+            "### DỮ LIỆU ĐỐI SOÁT CHUYÊN LUẬN IBUPROFEN (DƯỢC THƯ QUỐC GIA VIỆT NAM TẬP 2):",
             "1. CHỈ ĐỊNH ĐIỀU TRỊ CHÍNH (TRANG 885): Giảm đau và chống viêm từ nhẹ đến vừa (đau đầu, đau răng, đau sau phẫu thuật, đau do ung thư, viêm khớp dạng thấp, viêm khớp tự phát ở trẻ em, đau bụng kinh, hạ sốt ở trẻ em).",
             "2. CHỐNG CHỈ ĐỊNH NGHIÊM NGẶT (TRANG 885):",
             "- Mẫn cảm với ibuprofen hoặc quá mẫn với aspirin/NSAID khác (hen, viêm mũi, nổi mày đay sau khi dùng aspirin).",
@@ -745,7 +745,7 @@ def retrieve_hybrid_all(req: UnifiedQueryRequest):
 
     if any(w in q_low for w in ["paracetamol", "panadol", "efferalgan", "hapacol"]):
         para_summary = [
-            "### 📖 DỮ LIỆU ĐỐI SOÁT CHUYÊN LUẬN PARACETAMOL (DƯỢC THƯ QUỐC GIA VIỆT NAM TẬP 2):",
+            "### DỮ LIỆU ĐỐI SOÁT CHUYÊN LUẬN PARACETAMOL (DƯỢC THƯ QUỐC GIA VIỆT NAM TẬP 2):",
             "1. TƯƠNG TÁC RƯỢU & THUỐC CẢM ỨNG ENZYM GAN (TRANG 1273): Uống rượu quá nhiều và dài ngày có thể làm tăng nguy cơ paracetamol gây độc cho gan. Thuốc cảm ứng enzym gan (phenobarbital, phenytoin, carbamazepin, isoniazid) làm tăng chuyển hóa paracetamol thành chất chuyển hóa độc NAPQI gây hoại tử tế bào gan.",
             "2. QUÁ LIỀU & ĐỘC TÍNH GAN (TRANG 1274): Nhiễm độc do dùng 1 liều độc duy nhất (7,5 - 10 g ở người lớn) hoặc uống liều cao lặp lại. Triệu chứng ban đầu: buồn nôn, nôn, đau bụng trong 2-3 giờ đầu. Tổn thương gan rõ rệt sau 2-4 ngày, men gan aminotransferase tăng rất cao, bilirubin tăng, kéo dài thời gian prothrombin, suy gan cấp tính.",
             "3. PHÁC ĐỒ GIẢI ĐỘC ĐẶC HIỆU N-ACETYLCYSTEIN (TRANG 1274): Cần dùng càng sớm càng tốt, hiệu quả nhất trong vòng 8-10 giờ đầu sau khi uống thuốc (vẫn có ích nếu cho trước 36 giờ):",
@@ -754,7 +754,7 @@ def retrieve_hybrid_all(req: UnifiedQueryRequest):
         ]
         context_lines.append("\n".join(para_summary))
 
-    context_lines.append("### 📚 THÔNG TIN VĂN BẢN TỪ KHO LAKEHOUSE & DƯỢC THƯ:")
+    context_lines.append("### THÔNG TIN VĂN BẢN TỪ KHO LAKEHOUSE & DƯỢC THƯ:")
     for i, t in enumerate(text_res.results):
         src_meta = t.source_name or t.source_title or "Kho dữ liệu Lakehouse"
         if t.source_url:
@@ -765,13 +765,13 @@ def retrieve_hybrid_all(req: UnifiedQueryRequest):
     if graph_res.warning_flag and graph_res.facts_found:
         alert_parts = []
         for f in graph_res.facts_found:
-            alert_parts.append(f"⚠️ CẢNH BÁO ({f.severity}): {f.subject} -> {f.relation} -> {f.object}. Chi tiết: {f.clinical_evidence}")
+            alert_parts.append(f"[WARN] CẢNH BÁO ({f.severity}): {f.subject} -> {f.relation} -> {f.object}. Chi tiết: {f.clinical_evidence}")
         safety_alert = "\n".join(alert_parts)
-        context_lines.append("\n### 🚨 CẢNH BÁO Y KHOA ĐÃ XÁC THỰC TỪ KNOWLEDGE GRAPH (NEO4J):")
+        context_lines.append("\n### CẢNH BÁO Y KHOA ĐÃ XÁC THỰC TỪ KNOWLEDGE GRAPH (NEO4J):")
         context_lines.append(safety_alert)
 
     if image_res.images:
-        context_lines.append("\n### 🖼️ MINH CHỨNG HÌNH ẢNH DƯỢC THƯ QUỐC GIA (ĐÃ KHOANH VÙNG HIGHLIGHT TRANG SÁCH GỐC):")
+        context_lines.append("\n### MINH CHỨNG HÌNH ẢNH DƯỢC THƯ QUỐC GIA (ĐÃ KHOANH VÙNG HIGHLIGHT TRANG SÁCH GỐC):")
         for img in image_res.images:
             context_lines.append(f"- Ảnh minh chứng gốc (được highlight khung đỏ vùng trích xuất): ![{img.caption}]({img.image_url})")
             context_lines.append(f"- Link xem/tải ảnh kích thước gốc: [{img.caption}]({img.image_url})")
@@ -883,7 +883,7 @@ def _ensure_dspy_loaded():
         router_mod = PharmaRouterModule(use_cot=False)
         if COMPILED_ROUTER_PATH.exists():
             router_mod.load(str(COMPILED_ROUTER_PATH))
-            logger.info(f"✅ DSPy: Đã nạp Router Few-Shot biên dịch từ {COMPILED_ROUTER_PATH}")
+            logger.info(f"[OK] DSPy: Đã nạp Router Few-Shot biên dịch từ {COMPILED_ROUTER_PATH}")
 
         gen_mod = dspy.Predict(PharmaGroundedAnswer)
         _dspy_state.update({
@@ -895,7 +895,7 @@ def _ensure_dspy_loaded():
         })
     except Exception as e:
         _dspy_state["error"] = str(e)
-        logger.error(f"❌ Không thể khởi tạo DSPy: {e}")
+        logger.error(f"[ERROR] Không thể khởi tạo DSPy: {e}")
         raise HTTPException(status_code=500, detail=f"Lỗi khởi tạo DSPy: {e}")
 
 @app.post("/api/v1/dspy/route", response_model=DSPyRouteResponse, summary="DSPy Hybrid Router (Regex Fast-Path + DSPy Few-Shot Fallback)")
@@ -943,7 +943,7 @@ def dspy_grounded_answer(req: DSPyAnswerRequest):
 
     if graph_res.warning_flag and graph_res.facts_found:
         alert_parts = [
-            f"⚠️ CẢNH BÁO ({f.severity}): {f.subject} -> {f.relation} -> {f.object}. {f.clinical_evidence}"
+            f"[WARN] CẢNH BÁO ({f.severity}): {f.subject} -> {f.relation} -> {f.object}. {f.clinical_evidence}"
             for f in graph_res.facts_found
         ]
         safety_alert = "\n".join(alert_parts)

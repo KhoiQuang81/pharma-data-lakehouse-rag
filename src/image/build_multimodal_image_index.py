@@ -94,7 +94,7 @@ def build_hierarchical_toc(ocr_data, crops_by_page):
     with open(OUT_TOC, 'w', encoding='utf-8') as f:
         json.dump({'book': 'Dược Thư Quốc Gia Việt Nam 2022', 'total_sections': len(toc_tree), 'sections': toc_tree}, f, ensure_ascii=False, indent=2)
 
-    print(f"✅ Đã tạo Cây Mục Lục: {len(toc_tree)} chuyên đề / đầu mục trên {len(sorted_pages)} trang scan.")
+    print(f"[OK] Đã tạo Cây Mục Lục: {len(toc_tree)} chuyên đề / đầu mục trên {len(sorted_pages)} trang scan.")
     return page_topics
 
 # --------------------------------------------------------------------
@@ -148,7 +148,7 @@ def build_inverted_index(ocr_data, crops_by_page, page_topics):
     with open(OUT_INDEX, 'w', encoding='utf-8') as f:
         json.dump(inverted_index, f, ensure_ascii=False)
 
-    print(f"✅ Đã lập Chỉ Mục Ngược: {len(inverted_index):,} thuật ngữ độc nhất được lập bản đồ tọa độ pixel.")
+    print(f"[OK] Đã lập Chỉ Mục Ngược: {len(inverted_index):,} thuật ngữ độc nhất được lập bản đồ tọa độ pixel.")
     return inverted_index
 
 # --------------------------------------------------------------------
@@ -191,11 +191,11 @@ def detect_oov_medical_terms(inverted_index):
             'terms': oov_candidates[:500]  # Top 500 từ quan trọng nhất
         }, f, ensure_ascii=False, indent=2)
 
-    print(f"✅ Đã phát hiện {len(oov_candidates):,} thuật ngữ Y Dược bị băm nát (OOV).")
+    print(f"[OK] Đã phát hiện {len(oov_candidates):,} thuật ngữ Y Dược bị băm nát (OOV).")
     print(f"   Đã lưu Top 500 từ cần nạp Vocab & Fine-tune vào: {OUT_OOV}")
     
     # In mẫu 10 từ OOV điển hình
-    print("\n  🔍 MẪU 10 THUẬT NGỮ Y TẾ BỊ MÔ HÌNH BĂM VỤN CẦN FINE-TUNE:")
+    print("\n  MẪU 10 THUẬT NGỮ Y TẾ BỊ MÔ HÌNH BĂM VỤN CẦN FINE-TUNE:")
     for item in oov_candidates[:10]:
         print(f"    - '{item['term']}': bị băm thành {item['subwords']} (xuất hiện {item['frequency_in_corpus']} lần)")
 
@@ -204,7 +204,7 @@ def detect_oov_medical_terms(inverted_index):
 # --------------------------------------------------------------------
 def main():
     print("=" * 100)
-    print("🚀 KHỞI ĐỘNG PIPELINE BÓC TÁCH MỤC LỤC, CHỈ MỤC NGƯỢC & PHÁT HIỆN TỪ OOV")
+    print("KHỞI ĐỘNG PIPELINE BÓC TÁCH MỤC LỤC, CHỈ MỤC NGƯỢC & PHÁT HIỆN TỪ OOV")
     print("=" * 100)
 
     # 1. Nạp OCR data
@@ -227,7 +227,7 @@ def main():
     detect_oov_medical_terms(inverted_index)
 
     print("\n" + "=" * 100)
-    print("🎉 HOÀN TẤT TOÀN BỘ BƯỚC 2, 3, 4!")
+    print("HOÀN TẤT TOÀN BỘ BƯỚC 2, 3, 4!")
     print(f"  1. Cây Mục Lục:      {OUT_TOC}")
     print(f"  2. Chỉ Mục Ngược:    {OUT_INDEX}")
     print(f"  3. Danh sách OOV:    {OUT_OOV}")
