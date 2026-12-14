@@ -162,6 +162,67 @@ cd E:\TLCN\RAG
 
 ---
 
+## Bước 9 — Chạy lại Toàn bộ các File Đánh giá Thực nghiệm (Tái lập Bảng số liệu Chương 5)
+*(Đảm bảo Docker Qdrant + Neo4j, Ollama và FastAPI cổng `8001` đang chạy trước khi thực thi)*
+
+### 9.1. Nhóm đánh giá nhanh (~5 giây – 2 phút/file)
+```powershell
+cd E:\TLCN\RAG
+
+# 1. Truy xuất hình ảnh Chỉ mục ngược BBox trên 348 truy vấn / 6.730 vùng cắt (~5 giây)
+#    Kỳ vọng: Page Hit@5 = 99,71% | Crop Hit@5 = 75,57% | MRR@5 = 0,4967
+.venv\Scripts\python.exe src\evaluation\eval_image_retrieval_real_v3.py
+
+# 2. Đồ thị tri thức Neo4j 2 tầng trên 200 câu (~10 giây)
+#    Kỳ vọng: Độ phủ đường đi = 97,5% | Truy vết nguồn = 99,0% (198/200)
+.venv\Scripts\python.exe src\evaluation\eval_graphrag.py
+
+# 3. Hiệu năng I/O & lưu trữ tầng Data Lakehouse (~15 giây)
+#    Kỳ vọng: 202.910 đoạn Parquet, 85,84 MB (nén 75,78x)
+.venv\Scripts\python.exe src\evaluation\benchmark_lakehouse_io.py
+
+# 4. Truy xuất văn bản Routed Adaptive Hybrid (RRF + ACAF) trên 200 câu (~1–2 phút)
+#    Kỳ vọng: nDCG@10 = 0,8685 | Hit@10 = 99,5%
+.venv\Scripts\python.exe src\evaluation\eval_sota_models_adaptive.py
+
+# 5. Đối chứng Kết hợp Đồ thị Neo4j + Hybrid (~1–2 phút)
+.venv\Scripts\python.exe src\evaluation\eval_sota_models_with_graph.py
+
+# 6. Đối chứng Ablation Không có Data Lakehouse (~2 phút)
+#    Kỳ vọng: nDCG@10 = 0,7466 (thấp hơn 16,3% so với có Lakehouse)
+.venv\Scripts\python.exe src\evaluation\eval_sota_models_non_lakehouse.py
+```
+
+### 9.2. Nhóm đánh giá DSPy & LlamaIndex (chạy lâu hơn do gọi LLM / 200 câu)
+```powershell
+cd E:\TLCN\RAG
+
+# 7. Đối chuẩn công bằng 200 câu chuẩn + 200 câu bỏ dấu với LlamaIndex (~5–8 phút)
+#    Kỳ vọng: Lõi tự xây 0,8685 > LlamaIndex QueryFusion RRF 0,8218 (+5,68% nDCG, nhanh hơn 39,5%)
+.venv\Scripts\python.exe src\evaluation\eval_llamaindex_200_fair.py
+
+# 8. Đánh giá DSPy Router (200 câu có dấu + 50 câu bỏ dấu) & RAG Test 50 câu (~15–20 phút trên CPU)
+#    Kỳ vọng: Router bỏ dấu Regex 20% -> DSPy Few-shot 100% | RAG Zero-shot = 0,7000
+.venv\Scripts\python.exe src\evaluation\eval_dspy_full_200.py
+
+# 9. Chấm chéo Faithfulness & Relevancy bằng LlamaIndex LLM-Judge qua Ollama (~30–45 phút cho 200 câu)
+.venv\Scripts\python.exe src\evaluation\eval_llamaindex_evaluators.py
+```
+
+### 9.3. Chạy bản hợp nhất đọc từ duy nhất 1 tệp `unified_eval/unified_benchmark.jsonl` (548 câu)
+Nếu muốn chạy lại đúng bộ đánh giá dùng chung 1 tệp duy nhất (Mục 5.2 báo cáo):
+```powershell
+cd E:\TLCN\RAG
+.venv\Scripts\python.exe unified_eval\eval_image_retrieval_real_v3.py
+.venv\Scripts\python.exe unified_eval\eval_graphrag.py
+.venv\Scripts\python.exe unified_eval\eval_sota_models_adaptive.py
+.venv\Scripts\python.exe unified_eval\eval_sota_models_with_graph.py
+.venv\Scripts\python.exe unified_eval\eval_dspy_full_200.py
+.venv\Scripts\python.exe unified_eval\eval_llamaindex_baseline.py
+```
+
+---
+
 ## Bảng tóm tắt nghiệm thu nhanh
 | Bước | Hạng mục kiểm tra | Tiêu chí ĐẠT |
 | :---: | :--- | :--- |
@@ -173,3 +234,4 @@ cd E:\TLCN\RAG
 | 6 | DSPy Live Demo | Chạy sạch 3 bước, cứu đúng câu bỏ dấu |
 | 7 | Unified Benchmark 548 câu | `verify_unified_parity.py` khớp `100%` |
 | 8 | Chatbot Dify | Trả lời đủ 5 mục + hiện ảnh khoanh đỏ BBox trong khung chat |
+| 9 | Toàn bộ file đánh giá Chương 5 | Khớp mốc `nDCG 0,8685`, `Graph 97,5%`, `Page Hit@5 99,71%`, `DSPy 100%`, `LlamaIndex 0,8218` |
