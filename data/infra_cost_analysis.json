@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:56:22",
+  "generated_at": "2026-12-15T09:59:29",
   "pricing_assumptions": {
     "usd_to_vnd": 25500.0,
     "electricity_vnd_per_kwh": 3000.0,
@@ -33,10 +33,98 @@
     "dspy_router_output_tokens": 40
   },
   "live_docker_stats": {
-    "docker_running": false,
-    "reason": "Command '['docker', 'stats', '--no-stream', '--format', '{{.Name}}|{{.CPUPerc}}|{{.MemUsage}}']' returned non-zero exit status 1.",
-    "containers": [],
-    "total_ram_mb": 0.0
+    "docker_running": true,
+    "container_count": 17,
+    "total_ram_mb": 3030.0,
+    "rag_core_ram_mb": 694.6,
+    "dify_stack_ram_mb": 2335.4,
+    "containers": [
+      {
+        "name": "docker-api-1",
+        "cpu": "84.48%",
+        "ram_mb": 500.7
+      },
+      {
+        "name": "docker-worker_beat-1",
+        "cpu": "89.81%",
+        "ram_mb": 497.5
+      },
+      {
+        "name": "docker-worker-1",
+        "cpu": "87.78%",
+        "ram_mb": 495.4
+      },
+      {
+        "name": "docker-api_websocket-1",
+        "cpu": "81.73%",
+        "ram_mb": 480.0
+      },
+      {
+        "name": "mrag-neo4j",
+        "cpu": "135.82%",
+        "ram_mb": 473.8
+      },
+      {
+        "name": "mrag-qdrant",
+        "cpu": "0.35%",
+        "ram_mb": 138.9
+      },
+      {
+        "name": "docker-web-1",
+        "cpu": "0.00%",
+        "ram_mb": 88.0
+      },
+      {
+        "name": "mrag-minio",
+        "cpu": "0.07%",
+        "ram_mb": 81.9
+      },
+      {
+        "name": "docker-sandbox-1",
+        "cpu": "110.38%",
+        "ram_mb": 63.4
+      },
+      {
+        "name": "docker-weaviate-1",
+        "cpu": "0.53%",
+        "ram_mb": 52.9
+      },
+      {
+        "name": "docker-agent_backend-1",
+        "cpu": "100.98%",
+        "ram_mb": 40.0
+      },
+      {
+        "name": "docker-agent_ssrf_proxy-1",
+        "cpu": "0.04%",
+        "ram_mb": 38.1
+      },
+      {
+        "name": "docker-db_postgres-1",
+        "cpu": "14.04%",
+        "ram_mb": 32.6
+      },
+      {
+        "name": "docker-ssrf_proxy-1",
+        "cpu": "0.04%",
+        "ram_mb": 26.1
+      },
+      {
+        "name": "docker-nginx-1",
+        "cpu": "0.00%",
+        "ram_mb": 13.1
+      },
+      {
+        "name": "docker-redis-1",
+        "cpu": "0.17%",
+        "ram_mb": 7.6
+      },
+      {
+        "name": "docker-plugin_daemon-1",
+        "cpu": "0.00%",
+        "ram_mb": 0.0
+      }
+    ]
   },
   "local_disk_footprint": {
     "docker_volumes_qdrant_mb": 2127.6,
