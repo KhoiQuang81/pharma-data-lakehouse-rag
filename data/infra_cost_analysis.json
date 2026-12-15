@@ -1,0 +1,176 @@
+{
+  "generated_at": "2026-12-15T09:56:22",
+  "pricing_assumptions": {
+    "usd_to_vnd": 25500.0,
+    "electricity_vnd_per_kwh": 3000.0,
+    "capex_amortization_months": 36,
+    "cloud_llm_input_usd_per_1m": 0.1,
+    "cloud_llm_output_usd_per_1m": 0.4,
+    "s3_usd_per_gb_month": 0.023,
+    "ssd_usd_per_gb_month": 0.1
+  },
+  "measured_baseline": {
+    "bronze_json_count": 16316,
+    "bronze_json_mb": 6504.69,
+    "silver_parquet_files": 41,
+    "silver_parquet_mb": 85.84,
+    "silver_chunks": 202910,
+    "non_lakehouse_chunks": 398865,
+    "qdrant_points_total": 250573,
+    "qdrant_vector_dim": 1024,
+    "neo4j_nodes_layer1": 225705,
+    "neo4j_drugs": 46,
+    "neo4j_diseases": 20,
+    "neo4j_bridge_edges": 1335,
+    "vpp_macro_crops": 3609,
+    "surya_detail_crops": 6730,
+    "llamaparse_tables_upgraded": 55,
+    "llamaparse_credits_used": 550,
+    "avg_input_tokens_per_query": 2000,
+    "avg_output_tokens_per_query": 450,
+    "unaccented_dspy_fallback_ratio": 0.15,
+    "dspy_router_input_tokens": 350,
+    "dspy_router_output_tokens": 40
+  },
+  "live_docker_stats": {
+    "docker_running": false,
+    "reason": "Command '['docker', 'stats', '--no-stream', '--format', '{{.Name}}|{{.CPUPerc}}|{{.MemUsage}}']' returned non-zero exit status 1.",
+    "containers": [],
+    "total_ram_mb": 0.0
+  },
+  "local_disk_footprint": {
+    "docker_volumes_qdrant_mb": 2127.6,
+    "docker_volumes_neo4j_mb": 1195.4,
+    "docker_volumes_minio_mb": 1000.4,
+    "silver_text_parquet_mb": 85.8,
+    "silver_llamaparse_55_mb": 0.0,
+    "gold_inverted_index_mb": 1563.0,
+    "bge_m3_model_mb": 2181.9,
+    "image_pipeline_mb": 1453.4,
+    "surya_layout_mb": 129.7,
+    "total_runtime_disk_gb": 9.51
+  },
+  "lakehouse_savings": {
+    "qdrant_ram_lakehouse_fp32_gb": 1.16,
+    "qdrant_ram_non_lakehouse_fp32_gb": 2.28,
+    "qdrant_ram_lakehouse_int8_gb": 0.29,
+    "qdrant_ram_reduction_pct": 49.1,
+    "text_disk_bronze_mb": 6504.69,
+    "text_disk_silver_mb": 85.84,
+    "text_compression_ratio": 75.78,
+    "text_disk_reduction_pct": 98.68
+  },
+  "deployment_scenarios": [
+    {
+      "tier_id": "tier1_clinic",
+      "tier_name": "Cap 1: Phong kham / Nha thuoc nho",
+      "queries_per_day": 500,
+      "queries_per_month": 15000,
+      "concurrent_users": 5,
+      "llm_api_usd_month": 5.81,
+      "on_premise_local": {
+        "recommended_hardware": "Workstation 8C/16T, 32 GB RAM DDR5, 1 TB NVMe, GPU RTX 3060 12 GB",
+        "recommended_llm": "Ollama qwen2.5:7b (Q4_K_M, ~2-3s/cau tren GPU 12 GB)",
+        "capex_vnd": 26000000,
+        "opex_vnd_month": 494400,
+        "amortized_vnd_month": 1216622,
+        "tco_1y_vnd": 31932800,
+        "tco_3y_vnd": 43798400,
+        "cost_per_1000_queries_vnd": 81108,
+        "breakeven_vs_cloud_months": 5.8
+      },
+      "hybrid_onprem_cloud_llm": {
+        "recommended_hardware": "Mini-Server 6C/12T, 32 GB RAM, 512 GB NVMe (khong GPU) + Cloud LLM API",
+        "capex_vnd": 15500000,
+        "opex_vnd_month": 368355,
+        "amortized_vnd_month": 798911,
+        "tco_1y_vnd": 19920260,
+        "tco_3y_vnd": 28760780,
+        "cost_per_1000_queries_vnd": 53261
+      },
+      "full_cloud_managed": {
+        "recommended_architecture": "VPS/VM 8 vCPU, 32 GB RAM + Qdrant Cloud 2 GB + Neo4j Aura Pro + S3",
+        "capex_vnd": 0,
+        "opex_usd_month": 195.81,
+        "opex_vnd_month": 4993155,
+        "tco_1y_vnd": 59917860,
+        "tco_3y_vnd": 179753580,
+        "cost_per_1000_queries_vnd": 332877
+      }
+    },
+    {
+      "tier_id": "tier2_district_hospital",
+      "tier_name": "Cap 2: Benh vien tuyen quan / Chuoi nha thuoc vua",
+      "queries_per_day": 5000,
+      "queries_per_month": 150000,
+      "concurrent_users": 30,
+      "llm_api_usd_month": 58.15,
+      "on_premise_local": {
+        "recommended_hardware": "Rack Server 16C/32T, 64 GB RAM ECC, 2 TB NVMe RAID-1, GPU RTX 4090 24 GB",
+        "recommended_llm": "vLLM / Ollama qwen2.5:14b (AWQ/Q4, phuc vu dong thoi ~30 bac si)",
+        "capex_vnd": 92000000,
+        "opex_vnd_month": 1604800,
+        "amortized_vnd_month": 4160356,
+        "tco_1y_vnd": 111257600,
+        "tco_3y_vnd": 149772800,
+        "cost_per_1000_queries_vnd": 27736,
+        "breakeven_vs_cloud_months": 7.3
+      },
+      "hybrid_onprem_cloud_llm": {
+        "recommended_hardware": "Server 12C/24T, 64 GB RAM ECC, 1 TB NVMe (khong GPU) + Cloud LLM API",
+        "capex_vnd": 42000000,
+        "opex_vnd_month": 2184425,
+        "amortized_vnd_month": 3351092,
+        "tco_1y_vnd": 68213100,
+        "tco_3y_vnd": 120639300,
+        "cost_per_1000_queries_vnd": 22341
+      },
+      "full_cloud_managed": {
+        "recommended_architecture": "Cloud VM 16 vCPU, 64 GB RAM + Qdrant Cloud 8 GB + Neo4j Aura 8 GB + S3",
+        "capex_vnd": 0,
+        "opex_usd_month": 558.15,
+        "opex_vnd_month": 14232825,
+        "tco_1y_vnd": 170793900,
+        "tco_3y_vnd": 512381700,
+        "cost_per_1000_queries_vnd": 94886
+      }
+    },
+    {
+      "tier_id": "tier3_general_hospital",
+      "tier_name": "Cap 3: He thong Benh vien da khoa / Chuoi lon",
+      "queries_per_day": 20000,
+      "queries_per_month": 600000,
+      "concurrent_users": 100,
+      "llm_api_usd_month": 232.59,
+      "on_premise_local": {
+        "recommended_hardware": "Dual-CPU Server 32C/64T, 128 GB RAM ECC, 4 TB NVMe RAID-10, 2x GPU L40S 48 GB",
+        "recommended_llm": "vLLM qwen2.5:32b / 72b (Tensor Parallel, HA + Redis Semantic Cache)",
+        "capex_vnd": 360000000,
+        "opex_vnd_month": 5052000,
+        "amortized_vnd_month": 15052000,
+        "tco_1y_vnd": 420624000,
+        "tco_3y_vnd": 541872000,
+        "cost_per_1000_queries_vnd": 25087,
+        "breakeven_vs_cloud_months": 12.0
+      },
+      "hybrid_onprem_cloud_llm": {
+        "recommended_hardware": "Cum 2 Server 16C/32T, 64 GB RAM ECC (HA, khong GPU) + Cloud LLM API",
+        "capex_vnd": 110000000,
+        "opex_vnd_month": 8079045,
+        "amortized_vnd_month": 11134601,
+        "tco_1y_vnd": 206948540,
+        "tco_3y_vnd": 400845620,
+        "cost_per_1000_queries_vnd": 18558
+      },
+      "full_cloud_managed": {
+        "recommended_architecture": "Managed K8s (2x 16 vCPU/64 GB) + Qdrant Cloud HA + Neo4j Aura HA + S3",
+        "capex_vnd": 0,
+        "opex_usd_month": 1372.59,
+        "opex_vnd_month": 35001045,
+        "tco_1y_vnd": 420012540,
+        "tco_3y_vnd": 1260037620,
+        "cost_per_1000_queries_vnd": 58335
+      }
+    }
+  ]
+}
