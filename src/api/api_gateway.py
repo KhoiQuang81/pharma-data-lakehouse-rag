@@ -241,6 +241,9 @@ class UnifiedQueryRequest(BaseModel):
 
 class UnifiedQueryResponse(BaseModel):
     query: str
+    crag_status: str = "CORRECT"
+    top_score: float = 0.0
+    refusal_message: Optional[str] = None
     safety_alert: Optional[str] = None
     formatted_context: str
     clinical_facts: List[ClinicalFact]
@@ -624,11 +627,124 @@ def retrieve_image(req: ImageQueryRequest):
         images=images
     )
 
+def _ollama_sufficient_context_check(query: str, text_res: TextQueryResponse) -> Optional[bool]:
+    """
+    Sufficient Context Autorater (Joren et al., ICLR 2025) chay 100% cuc bo tren Ollama qwen2.5:3b.
+    Khong dung danh sach tu cam hay luat viet hoa: doi chieu truc tiep (Cau hoi, Top-3 ngu canh)
+    de quyet dinh YES (du bang chung ve dung doi tuong) hoac NO (thieu bang chung / ngoai pham vi).
+    """
+    import urllib.request
+    snippets = []
+    for idx, t in enumerate(text_res.results[:2], start=1):
+        title = (t.source_title or t.source_url or "").strip()[:80]
+        body = (t.content or "").strip().replace("\n", " ")[:160]
+        snippets.append(f"[{idx}] {title}: {body}")
+    ctx_preview = "\n".join(snippets) if snippets else "(Rỗng)"
+
+    sys_prompt = (
+        "Kiểm tra NGỮ CẢNH có nói trực tiếp về ĐÚNG tên thuốc/vấn đề trong CÂU HỎI không. "
+        "Nếu hỏi tên thuốc/tên riêng không có trong ngữ cảnh hoặc ngoài y dược -> trả lời NO. "
+        "Chỉ trả lời đúng 1 từ: YES hoặc NO."
+    )
+    user_prompt = f"CÂU HỎI: {query}\nNGỮ CẢNH:\n{ctx_preview}\nĐÁP ÁN (YES/NO):"
+
+    payload = json.dumps({
+        "model": "qwen2.5:3b",
+        "stream": False,
+        "keep_alive": "10m",
+        "messages": [
+            {"role": "system", "content": sys_prompt},
+            {"role": "user", "content": user_prompt},
+        ],
+        "options": {"temperature": 0.0, "num_predict": 4},
+    }).encode("utf-8")
+
+    try:
+        req = urllib.request.Request(
+            "http://localhost:11434/api/chat",
+            data=payload,
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=25) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        verdict = (data.get("message", {}).get("content") or "").strip().upper()
+        logger.info(f"[SUFFICIENT-CTX] query='{query[:50]}' -> verdict='{verdict}'")
+        if verdict.startswith("YES"):
+            return True
+        if verdict.startswith("NO"):
+            return False
+        return "YES" in verdict and "NO" not in verdict
+    except Exception as e:
+        logger.warning(f"[WARN] Sufficient Context Verifier loi ket noi Ollama: {e}")
+        return None
+
+
+def _evaluate_crag_relevance(
+    query: str,
+    text_res: TextQueryResponse,
+    graph_res: GraphQueryResponse,
+    mapping: Dict[str, Any],
+) -> tuple:
+    """
+    CRAG 3-Zone Retrieval Evaluator (Yan et al., 2024) + Sufficient Context Autorater (ICLR 2025):
+    - Tang 1 (0.01s Fast Bypass): Neo4j hoac Bang biet duoc khop truc tiep -> CORRECT.
+    - Tang 2 (Sufficient Context Autorater): Ollama qwen2.5:3b cham cap (Cau hoi, Top-3 ngu canh)
+      sinh 1 token YES/NO — hoan toan khong phu thuoc luat tay hay danh sach tu cam.
+    """
+    top_score = max((t.score for t in text_res.results), default=0.0)
+    graph_matched = bool(
+        graph_res.facts_found
+        or graph_res.entities_detected
+        or mapping.get("has_mapping")
+    )
+
+    # Tang 1: Neo4j / Brand mapping da xac thuc truc tiep
+    if graph_matched:
+        return "CORRECT", round(top_score, 4), None
+
+    # Tang 2: Sufficient Context Verifier (1-token YES/NO tren Ollama qwen2.5:3b)
+    is_sufficient = _ollama_sufficient_context_check(query, text_res)
+    if is_sufficient is True:
+        return "CORRECT", round(top_score, 4), None
+
+    # Fallback neu Ollama khong phan hoi
+    if is_sufficient is None and top_score >= 0.62:
+        return "CORRECT", round(top_score, 4), None
+
+    # Khi INSUFFICIENT: chia AMBIGUOUS (goi y chinh ta neu diem cao >= 0.60) vs INCORRECT (tu choi)
+    if top_score >= 0.60:
+        suggestions = []
+        for t in text_res.results[:3]:
+            label = (t.source_title or "").strip()
+            if not label and t.content:
+                label = t.content.strip().splitlines()[0][:80]
+            if label and label not in suggestions:
+                suggestions.append(label)
+        sug_md = "\n".join(f"- {s}" for s in suggestions[:3]) if suggestions else "- (Chưa xác định rõ chuyên luận)"
+        msg = (
+            f"Hệ thống chưa có đủ bằng chứng khớp trực tiếp cho **\"{query}\"** trong Dược thư Quốc gia Việt Nam.\n\n"
+            f"Các chuyên mục gần nhất trong cơ sở dữ liệu:\n{sug_md}\n\n"
+            f"Vui lòng kiểm tra lại chính tả hoặc nhập rõ **tên hoạt chất / biệt dược** cùng câu hỏi y dược cụ thể."
+        )
+        return "AMBIGUOUS", round(top_score, 4), msg
+
+    msg = (
+        f"Xin lỗi, hệ thống **không có đủ bằng chứng trực tiếp cho \"{query}\"** trong Dược thư Quốc gia Việt Nam "
+        "và cơ sở dữ liệu dược phẩm nội bộ.\n\n"
+        "Để đảm bảo an toàn y khoa, trợ lý không tự suy đoán hoặc thay thế bằng thông tin của thuốc khác. "
+        "Vui lòng nhập rõ **tên hoạt chất, biệt dược hoặc câu hỏi y dược cụ thể** "
+        "(ví dụ: *Paracetamol có chống chỉ định gì?* hoặc *Liều dùng Amoxicillin cho trẻ em*)."
+    )
+    return "INCORRECT", round(top_score, 4), msg
+
+
 @app.post("/api/v1/retrieve/hybrid-all", response_model=UnifiedQueryResponse, summary="Dify All-in-One: Hợp nhất Text + Graph + Image")
 def retrieve_hybrid_all(req: UnifiedQueryRequest):
     """
     ENDPOINT TỐI ƯU NHẤT CHO DIFY:
     Chỉ cần 1 node HTTP Request trên Dify Workflow là nạp đủ toàn bộ tri thức:
+    - Đánh giá độ liên quan 3 vùng theo CRAG (CORRECT / AMBIGUOUS / INCORRECT) để chống ảo giác OOD.
     - Text context sạch từ Lakehouse.
     - Cảnh báo an toàn (Safety Alert) từ Neo4j Graph.
     - Link ảnh bảng liều để Dify tự động render ảnh vào câu trả lời.
@@ -637,6 +753,23 @@ def retrieve_hybrid_all(req: UnifiedQueryRequest):
     text_res = retrieve_text(TextQueryRequest(query=req.query, top_k=req.top_k_text))
     # 2. Gọi Graph
     graph_res = retrieve_graph(GraphQueryRequest(query=req.query))
+    # 2b. Kiểm tra đối soát biệt dược & đánh giá CRAG 3 vùng trước khi gọi DSPy / Image
+    mapping = resolve_brand_mapping(req.query)
+    crag_status, top_score, refusal_msg = _evaluate_crag_relevance(req.query, text_res, graph_res, mapping)
+    if crag_status != "CORRECT":
+        logger.info(f"[CRAG-{crag_status}] Chặn sớm truy vấn '{req.query}' (top_score={top_score})")
+        return UnifiedQueryResponse(
+            query=req.query,
+            crag_status=crag_status,
+            top_score=top_score,
+            refusal_message=refusal_msg,
+            safety_alert=None,
+            formatted_context="",
+            clinical_facts=[],
+            referenced_images=[],
+            citations=[],
+        )
+
     # 3. Gọi Image (Tự động phát hiện câu hỏi đa mục tiêu liều + tương tác để lấy cả 2 trang)
     top_k_img = req.top_k_images
     q_low = req.query.lower()
@@ -668,8 +801,7 @@ def retrieve_hybrid_all(req: UnifiedQueryRequest):
     except Exception as _route_err:
         logger.warning(f"[WARN] DSPy Router fallback bỏ qua: {_route_err}")
 
-    # 0. Xác nhận đối soát Biệt dược -> Hoạt chất chính quy
-    mapping = resolve_brand_mapping(req.query)
+    # 0. Xác nhận đối soát Biệt dược -> Hoạt chất chính quy (đã tính ở bước CRAG phía trên)
     if mapping["has_mapping"]:
         brand_hdr = [
             "### XÁC NHẬN ĐỐI SOÁT BIỆT DƯỢC & HOẠT CHẤT (KNOWLEDGE GRAPH MAPPING):",
@@ -794,6 +926,9 @@ def retrieve_hybrid_all(req: UnifiedQueryRequest):
 
     return UnifiedQueryResponse(
         query=req.query,
+        crag_status=crag_status,
+        top_score=top_score,
+        refusal_message=None,
         safety_alert=safety_alert,
         formatted_context="\n".join(context_lines),
         clinical_facts=graph_res.facts_found,

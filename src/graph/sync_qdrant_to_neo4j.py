@@ -42,7 +42,7 @@ def main():
         if not records:
             break
             
-        # Nhoi 500 cuc vao cung 1 query (UNWIND) de dat toc do ban tho
+        # Nhoi 500 cuc vao cung 1 query (UNWIND) de dat toc do 
         query = '''
         UNWIND $batch AS row
         MERGE (s:Source {name: row.source_name})
